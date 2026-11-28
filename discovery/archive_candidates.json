@@ -1,5 +1,5 @@
 {
- "searched": "2026-11-28T08:21:59Z",
+ "searched": "2026-11-28T20:30:12Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,28 +8,30 @@
  ],
  "stats": {
   "searches": 1,
-  "results": 7,
-  "items_opened": 0,
+  "results": 10,
+  "items_opened": 1,
   "offtopic": 0,
   "rights": 0,
-  "size": 4,
+  "size": 5,
   "type": 0,
   "errors": [
-   "rate limited by loc.gov at Marcus Whitman Hotel; stopped searching, kept earlier finds"
+   "rate limited by loc.gov at Casa Cody; stopped searching, kept earlier finds"
   ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 3,
+  "other_collections": 4,
+  "tif_header_ok": 1,
   "tif_header_misses": [
-   "vices/master/pnp/highsm/55100/55195u.tif: HTTP 429",
-   "vices/master/pnp/highsm/55100/55143u.tif: HTTP 429",
-   "vices/master/pnp/highsm/55100/55197u.tif: HTTP 429",
-   "vices/master/pnp/highsm/55000/55053u.tif: HTTP 429"
+   "vices/master/pnp/highsm/50900/50963u.tif: HTTP 429",
+   "vices/master/pnp/highsm/50900/50964u.tif: HTTP 429",
+   "vices/master/pnp/highsm/50800/50814u.tif: HTTP 429",
+   "vices/master/pnp/highsm/50900/50999u.tif: HTTP 429",
+   "vices/master/pnp/highsm/50900/50968u.tif: HTTP 429"
   ],
   "rate_limited": true,
   "targets_tried": 2
  },
- "next_target": 48,
+ "next_target": 49,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1378,8 +1380,21 @@
    "city": "Walla Walla",
    "era": "1927",
    "notes": "Added 2026-11-16: Carol M. Highsmith, 2018, grand lobby (2018699165, 2018699166) and lobby mural (2018699201). Still welcoming guests per the item titles. Three frames; needs a fourth room.",
-   "candidates": [],
-   "count": 0
+   "candidates": [
+    {
+     "title": "Sculptor Avard Fairbanks's statue in Walla Walla, Washington, of Marcus Whitman, a local legend after whom both the city's landmark downtown hotel and its prestigious private university are named",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/50900/50966u.tif",
+     "width": 7007,
+     "height": 7332,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018699168/",
+     "provider": "Library of Congress"
+    }
+   ],
+   "count": 1
   },
   {
    "place": "Casa Cody",
