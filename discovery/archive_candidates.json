@@ -1,5 +1,5 @@
 {
- "searched": "2026-11-28T20:30:12Z",
+ "searched": "2026-11-29T07:55:31Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,31 +7,20 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 1,
-  "results": 10,
-  "items_opened": 1,
+  "searches": 6,
+  "results": 44,
+  "items_opened": 0,
   "offtopic": 0,
   "rights": 0,
-  "size": 5,
+  "size": 0,
   "type": 0,
-  "errors": [
-   "rate limited by loc.gov at Casa Cody; stopped searching, kept earlier finds"
-  ],
+  "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 4,
-  "tif_header_ok": 1,
-  "tif_header_misses": [
-   "vices/master/pnp/highsm/50900/50963u.tif: HTTP 429",
-   "vices/master/pnp/highsm/50900/50964u.tif: HTTP 429",
-   "vices/master/pnp/highsm/50800/50814u.tif: HTTP 429",
-   "vices/master/pnp/highsm/50900/50999u.tif: HTTP 429",
-   "vices/master/pnp/highsm/50900/50968u.tif: HTTP 429"
-  ],
-  "rate_limited": true,
-  "targets_tried": 2
+  "other_collections": 44,
+  "targets_tried": 6
  },
- "next_target": 49,
+ "next_target": 2,
  "targets": [
   {
    "place": "Rainbow Room",
