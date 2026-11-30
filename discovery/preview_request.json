@@ -1,42 +1,409 @@
 {
  "sets": [
   {
-   "id": "check-0041",
+   "id": "www-joethomasphoto-com-newbury-boston",
    "urls": [
-    "https://www.islynstudio.com/wp-content/uploads/2025/03/Brass-Tusk-Bar75289-scaled-e1741804293786.jpg",
-    "https://www.islynstudio.com/wp-content/uploads/2025/03/Brass-Tusk-Bar75309-scaled-e1741804332247.jpg",
-    "https://www.islynstudio.com/wp-content/uploads/2025/03/Brass-Tusk-Bar75430-scaled-e1741804204535.jpg",
-    "https://www.islynstudio.com/wp-content/uploads/2025/03/Brass-Tusk-Bar74994-scaled-e1741804015934.jpg",
-    "https://www.islynstudio.com/wp-content/uploads/2025/03/Brass-Tusk-Bar75343-e1741804347582.jpg"
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103850438-NBQ1PV8W0F0LWGG2XC6I/Newbury-Hotel-Boston-JoeThomas-4.jpg",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103853040-45D9IQ3B7RNYW09TF009/Newbury-Hotel-Boston-JoeThomas-5.jpg",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103855771-7937YKN06MWJFAZNHR6A/Newbury-Hotel-Boston-JoeThomas-6.jpg",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103858716-MF3G2AA9XITPMLPP9MQL/Newbury-Hotel-Boston-JoeThomas-1.jpg",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103861395-CG756LBZ15CSOCMJJWWX/Newbury-Hotel-Boston-JoeThomas-7.jpg",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103863891-F4SWHQ645S7MCMYP6W2W/Newbury-Hotel-Boston-JoeThomas-2.jpg",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103986864-GPY01IVI761YB3PSSNEM/Newbury-Hotel-Boston-JoeThomas-3.jpg",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710115402-9YJAP75SXCOIXZTJUWAR/NewburyHotel-Lifestyle-JoeThomas-072024-8.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710117098-NV1V3VVV82IQZIFWRCS0/NewburyHotel-Lifestyle-JoeThomas-072024-16.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710120601-3M5FH3ZGROIZKB92329P/NewburyHotel-Lifestyle-JoeThomas-072024-35.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710119350-XIO8OLSWY1B51WHDAWIP/NewburyHotel-Lifestyle-JoeThomas-072024-34.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710118193-M37PESTFQUBH43KLFLG5/NewburyHotel-Lifestyle-JoeThomas-072024-23.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710117692-ONT4LE9C2SVZ1H42AMMR/NewburyHotel-Lifestyle-JoeThomas-072024-21.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710118680-W1DI363UEEQH1IHOXG25/NewburyHotel-Lifestyle-JoeThomas-072024-32.jpg?format=2500w"
    ]
   },
   {
-   "id": "check-0044",
+   "id": "www-robertmckinley-com-ruschmeyers",
+   "urls": [
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075463949-MSQ23O6J70A6IM0VCVS6/IMG_3412.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075463949-MSQ23O6J70A6IM0VCVS6/IMG_3412.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075469830-9EQ2DYUZRWSORU6YKI6T/IMG_3421.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075469830-9EQ2DYUZRWSORU6YKI6T/IMG_3421.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075478039-0RJNYPRENZG0OF0TTUPK/IMG_3487.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075478039-0RJNYPRENZG0OF0TTUPK/IMG_3487.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075501990-I3GBMEUE6WZ499KW7XM9/IMG_3524.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075501990-I3GBMEUE6WZ499KW7XM9/IMG_3524.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075417188-43VEOD0AKH0Y9C68YK3M/Driveway+Sign01.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075513063-DGMG1KB30MN8PP3DRI9S/Lobby+Exterior+Walkway01.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075507333-RPBNY6A39VG6KJV5KURE/Lobby+Walkway+Night03.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075522484-A7MSGHPHVRLHE1EQIAGA/LOBBY01.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075522759-DDABZF5IMUSQJAYLU9SZ/LOBBY02.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075530753-0INRXXBPQZX20EF2V4SL/LOBBY04.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075407205-JJ6O023P3ENVRSPZN19V/Door+Fronts03.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075543413-E3GI77GC4SUHISGRH3YV/ROOM+FIVE01.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075550933-8WMZG1Z6ZF17B4H7OH1K/ROOM+FIVE03.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075558811-U5GHIMHT37DZXQQWMAGH/RSHMYRS01.jpg?format=2500w"
+   ]
+  },
+  {
+   "id": "claytonkorte-com-project-the-albert-hote",
+   "urls": [
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_08-2.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_09.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_11.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_17.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_18.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_19-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_20.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_36.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_38.jpg",
+    "https://claytonkorte.com/wp-content/uploads/og-images/the-albert-hotel.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Ray-Castro_48.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_00-copy-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_03-copy.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Ray-Castro_42.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_37-copy.jpg"
+   ]
+  },
+  {
+   "id": "www-tihanydesign-com-projects-the-beverl",
+   "urls": [
+    "https://tihanydesign.com/wp-content/uploads/2023/11/Niall_Clutton-Beverly_Hills-1.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/Niall_Clutton-Beverly_Hills-5.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-108.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-12.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-38.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-6.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-170.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-171.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-172.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-29_BN.jpg"
+   ]
+  },
+  {
+   "id": "www-juliesoefer-com-hotels-hotel-montele",
+   "urls": [
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0150_240909_Monteleone.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0417_241126_BienvilleHouse.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0699_240909_Monteleone.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0916_240909_Monteleone.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0930_240909_Monteleone.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/9184_240909_Monteleone.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/9436_241126_BienvilleHouse.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0220.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1-scaled.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A1760.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9384.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9749.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/9626_241126_BienvilleHouse.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/DJI_0422.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Z94A1118.jpg"
+   ]
+  },
+  {
+   "id": "www-electricbowery-com-casa-cody",
    "urls": [
     "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_10.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_14.jpg",
     "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_15.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_17.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_18.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_19.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_2.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_22.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_23.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_27.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_3.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_32.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_36.jpg",
     "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_8.jpg",
-    "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_18.jpg"
+    "https://electricbowery.com/wp-content/uploads/2026/04/DSC00209.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/06/ElectricBowery_BigSur_ClearRidge_Card_0353.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/04/JolietLorraine15711Final.jpg"
    ]
   },
   {
-   "id": "check-0046",
+   "id": "www-electricbowery-com-wrightcrest",
    "urls": [
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/ae4cd47c-25c1-499d-b2a0-e43727dd27e6/bavel-hero.png?format=2500w",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_1.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_10.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_12.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_13.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_14.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_2.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_3.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_6.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_8.jpg",
+    "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_feature.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/04/DSC00209.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/06/ElectricBowery_BigSur_ClearRidge_Card_0353.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/04/JolietLorraine15711Final.jpg",
+    "https://electricbowery.com/wp-content/uploads/2025/03/MarcRose_CasaLoma_Part2_Card_0062.jpg",
+    "https://electricbowery.com/wp-content/uploads/2025/03/EB_Oak4890FinalV2.jpg",
+    "https://electricbowery.com/wp-content/uploads/2025/04/EB_Palms7155Final.jpg",
+    "https://electricbowery.com/wp-content/uploads/2024/04/Front-Hill_Feature.jpg",
+    "https://electricbowery.com/wp-content/uploads/2024/03/Trailborn_6.jpg"
+   ]
+  },
+  {
+   "id": "www-studiounltd-com-work-rose-mary",
+   "urls": [
+    "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/66a17eea63339536087d78b4/66e83ed974c13d6440215fa1/1728667059489/01_rosemary_april_2021_interiors17095_lo+res.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=1000w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=100w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=300w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=1000w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=100w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=300w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/8a8dfffb-f4d7-470a-92d0-876a9244a5c7/rm-03.jpg"
+   ]
+  },
+  {
+   "id": "www-studiounltd-com-work-bavel",
+   "urls": [
+    "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/66a17eea63339536087d78b4/66e77e06867f6839713f0fba/1728666714871/bavel-restaurant-tanveer-badal-3_hero.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=1000w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=100w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=300w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=750w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=1000w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=100w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=1500w",
     "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/d1d2fa9a-7fae-411d-8e43-6e31fdceef91/bavel-002.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=2500w"
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=300w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/625a8c42-c1ad-42ad-848f-c730ffd6633b/bavel-03.jpeg"
    ]
   },
   {
-   "id": "check-0048",
+   "id": "mbds-com-selected-works-fouquets-new-yor",
    "urls": [
+    "http://static1.squarespace.com/static/62d05e3e529a4114ea3388ef/6321b6818580b9135735f777/6357aa4b13f38224f630731d/1756736780557/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=1000w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=100w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=300w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=1000w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=100w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=300w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/d9dd235a-aba2-4cda-ace4-e1a2ef674fe8/2023-04-04-MBDS-ReadMcKendree-0077_V1-V2.jpg?format=2500w"
+   ]
+  },
+  {
+   "id": "www-festenarchitecture-com-projects-roch",
+   "urls": [
+    "https://cdn.sanity.io/images/mzm4ulfo/production/1d6a0c96136fb3655a2ebd543922fb3a8328e7eb-2680x2010.jpg?w=2500&fit=max&auto=format",
+    "https://cdn.sanity.io/images/mzm4ulfo/production/28a5b4c9d3f12fbc5fb92ab2eb0052c80bed06be-2010x2680.jpg?w=2500&fit=max&auto=format",
+    "https://cdn.sanity.io/images/mzm4ulfo/production/93ca3ee34343c48020d71c499578b1fc621e9293-2010x2680.jpg?w=2500&fit=max&auto=format",
+    "https://cdn.sanity.io/images/mzm4ulfo/production/a80ae9602830b675aa8b634306183b771245e55c-2010x2680.jpg?w=2500&fit=max&auto=format",
+    "https://cdn.sanity.io/images/mzm4ulfo/production/b496b7f6612cd12091bcf9083968695845bb1504-2010x2680.jpg?w=2500&fit=max&auto=format",
+    "https://cdn.sanity.io/images/mzm4ulfo/production/b7dd1c70541077ae75799d6500601d47ae3e0dab-2680x2010.jpg?w=2500&fit=max&auto=format",
+    "https://cdn.sanity.io/images/mzm4ulfo/production/bc03bdd14e1d050d6e156f6b846d75fd9633f8ba-2680x2010.jpg?w=2500&fit=max&auto=format",
+    "https://cdn.sanity.io/images/mzm4ulfo/production/ddae41ed16583c781a3a2036eae6bd8ceb14fcde-2010x2680.jpg?w=2500&fit=max&auto=format",
+    "https://cdn.sanity.io/images/mzm4ulfo/production/df77be49bfc31de0bcb5a047941890ac709e4ab8-2010x2680.jpg?w=2500&fit=max&auto=format"
+   ]
+  },
+  {
+   "id": "chzon-com-grandpigalle",
+   "urls": [
+    "https://assets.squarespace.com/universal/images-v6/configuration/placeholder/3x4-placeholder-image-3-new.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671004592-GE8CQ29DFYXYJKED7DN7/0102+%281%29.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671032156-SE9Y43G7S8ZZIHNPWH5V/Capture+decran+2015-03-20+a+14.39.13-1.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671049267-6IJNYF4ND7JCSI2HMDYK/Capture+decran+2015-03-20+a+14.38.58.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671058805-ERU8AY5FE14LW9W6LUZJ/Capture+decran+2015-03-20+a+14.37.24-1.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671082320-VI807GRGAT52X0HEFRQ0/Capture+decran+2015-03-20+a+14.37.49.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671091093-TAC8EEUJI7WJGCERJ3KQ/Capture+decran+2015-03-20+a+14.38.20.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671120541-YJ7FIIT15GVT7UYX25FW/Capture+decran+2015-03-20+a+14.38.37.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671128316-AR4HQ9KK66469MDNR28D/Capture+decran+2015-03-20+a+14.39.56-1.jpg",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1450366615327-GXKPFGTUMKTXEDMODK19/IMG_2007.JPG"
+   ]
+  },
+  {
+   "id": "galeriemagazine-com-hotel-of-the-week-ho",
+   "urls": [
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-1174x881.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-1440x1080.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-275x206.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-310x233.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-375x281.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-575x431.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-628x471.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-768x576.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-774x581.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-1174x783.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-1620x1080.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-1920x1280.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-275x183.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-290x193.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-310x207.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-375x250.jpg?strip=all&quality=92&webp=92&sharp=1",
+    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-460x307.jpg?strip=all&quality=92&webp=92&sharp=1"
+   ]
+  },
+  {
+   "id": "www-dezeen-com-2026-06-11-peak-avenue-sk",
+   "urls": [
+    "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_0.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_2.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_3.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_4.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_5.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_hero1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_sq1ex.jpg",
+    "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_sq1ex.jpg",
+    "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_hero1.jpg",
+    "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_5-1704x1137.jpg",
+    "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_3-1704x1137.jpg",
+    "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_2-1704x1136.jpg",
+    "https://static.dezeen.com/uploads/2020/03/edge-kohn-pedersen-fox-hudson-yards-related-companies-new-york_dezeen_sq.jpg"
+   ]
+  },
+  {
+   "id": "www-dezeen-com-2026-10-19-nm3-classic-ba",
+   "urls": [
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_0-1.jpg",
     "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_0.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_1-1.jpg",
     "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_1.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5-1.jpg",
     "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_2.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_3-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_3.jpg",
     "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4-1.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_3-1.jpg"
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_6-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_6.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_7-1.jpg"
+   ]
+  },
+  {
+   "id": "www-dezeen-com-2026-10-31-libreria-valla",
+   "urls": [
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_0.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_2.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_3.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_4.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_5.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_6.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_7.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_8.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_9.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_10.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_11.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_12.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_13.jpg"
+   ]
+  },
+  {
+   "id": "www-robertmckinley-com-gold-bar",
+   "urls": [
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134299727-SZW9M1VD3Q48B4UBTK79/_MG_1813.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134299727-SZW9M1VD3Q48B4UBTK79/_MG_1813.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134310386-0QQRZ3CY0L4OFWAE2NM6/_MG_1821.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134310386-0QQRZ3CY0L4OFWAE2NM6/_MG_1821.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134328132-LW10BK7HSLXSXENY3WXI/_MG_1787.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134328132-LW10BK7HSLXSXENY3WXI/_MG_1787.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134328151-AY5F0MJDK8XKI7XPM81L/_MG_1784.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134328151-AY5F0MJDK8XKI7XPM81L/_MG_1784.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134335503-EQ0UFSLN31UJ3G327EQT/_MG_1798_2.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134335503-EQ0UFSLN31UJ3G327EQT/_MG_1798_2.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134353692-B0O0OALAOLVFZFTCMCGU/_MG_1810.jpg",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134353692-B0O0OALAOLVFZFTCMCGU/_MG_1810.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134301799-7AHQ07522MZWEEBS9HTO/Untitled-1.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134358664-I68WPR7UPG329Y6GSEDW/Goldbar-BCardF.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134357992-IROTWM19ZZPTUGI6RJV0/Raw+2.jpg?format=2500w"
+   ]
+  },
+  {
+   "id": "www-tihanydesign-com-projects-oro-cipria",
+   "urls": [
+    "https://tihanydesign.com/wp-content/uploads/2023/10/3.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-106.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-137.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-24.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-30.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-5.jpg",
+    "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-79.jpg"
+   ]
+  },
+  {
+   "id": "www-bhdmdesign-com-hotel-avante",
+   "urls": [
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=1000w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=100w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=300w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=1000w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=100w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=1500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=300w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1739977023214-P3IDG9E8OA4EG5SN4O6R/Hotel_Avante_BHDM_highres-32.jpg",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1739977722748-ONUDOYRBD98XXO7TXXP4/Hotel_Avante_BHDM_highres-19.jpg"
+   ]
+  },
+  {
+   "id": "watch-0007",
+   "urls": [
+    "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_30.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_39.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_4.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_40.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_5-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_5.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_6-1.jpg"
+   ]
+  },
+  {
+   "id": "watch-0019",
+   "urls": [
+    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/1702059791147-RA5H535C34LOB7YEQVPK/1.png?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/2f252f7b-fde6-46ee-9d69-9f54038cbee5/Sisters_021.JPG?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/4e37ce72-d284-4f18-980a-e329efb83371/Sisters_013.JPG?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/ef630097-779a-4bc5-9682-1f79f46c40f1/1.jpg?format=2500w"
+   ]
+  },
+  {
+   "id": "watch-0021",
+   "urls": [
+    "https://images.squarespace-cdn.com/content/v1/6a1853f18b044d20b8b65b5b/afdd29d0-51fe-42bf-afcf-02432e11ea1b/IMG_1033.JPEG?format=2500w",
+    "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_12.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_8.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_9.jpg"
    ]
   }
  ]
