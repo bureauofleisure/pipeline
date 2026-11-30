@@ -1,1156 +1,7 @@
 {
  "sets": [
   {
-   "id": "www-joethomasphoto-com-newbury-boston",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103850438-NBQ1PV8W0F0LWGG2XC6I/Newbury-Hotel-Boston-JoeThomas-4.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1058609,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103853040-45D9IQ3B7RNYW09TF009/Newbury-Hotel-Boston-JoeThomas-5.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 724651,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103855771-7937YKN06MWJFAZNHR6A/Newbury-Hotel-Boston-JoeThomas-6.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1001134,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103858716-MF3G2AA9XITPMLPP9MQL/Newbury-Hotel-Boston-JoeThomas-1.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1054126,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103861395-CG756LBZ15CSOCMJJWWX/Newbury-Hotel-Boston-JoeThomas-7.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1271062,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103863891-F4SWHQ645S7MCMYP6W2W/Newbury-Hotel-Boston-JoeThomas-2.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 854160,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103986864-GPY01IVI761YB3PSSNEM/Newbury-Hotel-Boston-JoeThomas-3.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 3125,
-     "bytes": 1590290,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710115402-9YJAP75SXCOIXZTJUWAR/NewburyHotel-Lifestyle-JoeThomas-072024-8.jpg?format=2500w",
-     "ok": true,
-     "width": 2048,
-     "height": 2868,
-     "bytes": 827185,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710117098-NV1V3VVV82IQZIFWRCS0/NewburyHotel-Lifestyle-JoeThomas-072024-16.jpg?format=2500w",
-     "ok": true,
-     "width": 2048,
-     "height": 3072,
-     "bytes": 671348,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710120601-3M5FH3ZGROIZKB92329P/NewburyHotel-Lifestyle-JoeThomas-072024-35.jpg?format=2500w",
-     "ok": true,
-     "width": 2048,
-     "height": 3072,
-     "bytes": 841418,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710119350-XIO8OLSWY1B51WHDAWIP/NewburyHotel-Lifestyle-JoeThomas-072024-34.jpg?format=2500w",
-     "ok": true,
-     "width": 2048,
-     "height": 1365,
-     "bytes": 295305,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710118193-M37PESTFQUBH43KLFLG5/NewburyHotel-Lifestyle-JoeThomas-072024-23.jpg?format=2500w",
-     "ok": true,
-     "width": 2048,
-     "height": 2867,
-     "bytes": 448962,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.39)"
-    },
-    {
-     "n": 13,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710117692-ONT4LE9C2SVZ1H42AMMR/NewburyHotel-Lifestyle-JoeThomas-072024-21.jpg?format=2500w",
-     "ok": true,
-     "width": 2048,
-     "height": 1369,
-     "bytes": 423456,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 14,
-     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710118680-W1DI363UEEQH1IHOXG25/NewburyHotel-Lifestyle-JoeThomas-072024-32.jpg?format=2500w",
-     "ok": true,
-     "width": 2048,
-     "height": 1365,
-     "bytes": 346831,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "www-joethomasphoto-com-newbury-boston-1.jpg",
-    "www-joethomasphoto-com-newbury-boston-2.jpg",
-    "www-joethomasphoto-com-newbury-boston-3.jpg"
-   ]
-  },
-  {
-   "id": "www-robertmckinley-com-ruschmeyers",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075463949-MSQ23O6J70A6IM0VCVS6/IMG_3412.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1518954,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075463949-MSQ23O6J70A6IM0VCVS6/IMG_3412.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1518954,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075469830-9EQ2DYUZRWSORU6YKI6T/IMG_3421.jpg",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 1447793,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075469830-9EQ2DYUZRWSORU6YKI6T/IMG_3421.jpg?format=1500w",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 1447793,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075478039-0RJNYPRENZG0OF0TTUPK/IMG_3487.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1426666,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075478039-0RJNYPRENZG0OF0TTUPK/IMG_3487.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1426666,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075501990-I3GBMEUE6WZ499KW7XM9/IMG_3524.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1372616,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075501990-I3GBMEUE6WZ499KW7XM9/IMG_3524.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1372616,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075417188-43VEOD0AKH0Y9C68YK3M/Driveway+Sign01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1318941,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075513063-DGMG1KB30MN8PP3DRI9S/Lobby+Exterior+Walkway01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1608367,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075507333-RPBNY6A39VG6KJV5KURE/Lobby+Walkway+Night03.jpg?format=2500w",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 681080,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075522484-A7MSGHPHVRLHE1EQIAGA/LOBBY01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 923341,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 13,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075522759-DDABZF5IMUSQJAYLU9SZ/LOBBY02.jpg?format=2500w",
-     "ok": true,
-     "width": 991,
-     "height": 1500,
-     "bytes": 739835,
-     "format": "JPEG",
-     "gate": "FAIL: too small (927x1158 after crop, need 1080x1350)"
-    },
-    {
-     "n": 14,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075530753-0INRXXBPQZX20EF2V4SL/LOBBY04.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 925936,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 15,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075407205-JJ6O023P3ENVRSPZN19V/Door+Fronts03.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 775818,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075543413-E3GI77GC4SUHISGRH3YV/ROOM+FIVE01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 765739,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 17,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075550933-8WMZG1Z6ZF17B4H7OH1K/ROOM+FIVE03.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 719792,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 18,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075558811-U5GHIMHT37DZXQQWMAGH/RSHMYRS01.jpg?format=2500w",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 975096,
-     "format": "JPEG",
-     "gate": "FAIL: too small (970x1212 after crop, need 1080x1350)"
-    }
-   ],
-   "sheets": [
-    "www-robertmckinley-com-ruschmeyers-1.jpg",
-    "www-robertmckinley-com-ruschmeyers-2.jpg",
-    "www-robertmckinley-com-ruschmeyers-3.jpg"
-   ]
-  },
-  {
-   "id": "claytonkorte-com-project-the-albert-hote",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_08-2.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 4799,
-     "bytes": 1289338,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.57)"
-    },
-    {
-     "n": 2,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_09.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2400,
-     "bytes": 1130976,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_11.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 4800,
-     "bytes": 1626236,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.52)"
-    },
-    {
-     "n": 4,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_17.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2400,
-     "bytes": 1476362,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_18.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2400,
-     "bytes": 640321,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_19-1.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 4800,
-     "bytes": 1204859,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.51)"
-    },
-    {
-     "n": 7,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_20.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 4801,
-     "bytes": 1575848,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 8,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_36.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2400,
-     "bytes": 1181011,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_38.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 4801,
-     "bytes": 2036744,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://claytonkorte.com/wp-content/uploads/og-images/the-albert-hotel.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 630,
-     "bytes": 119689,
-     "format": "JPEG",
-     "gate": "FAIL: too small (504x630 after crop, need 1080x1350)"
-    },
-    {
-     "n": 11,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Ray-Castro_48.jpg",
-     "ok": true,
-     "width": 3000,
-     "height": 2400,
-     "bytes": 1535289,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_00-copy-1.jpg",
-     "ok": true,
-     "width": 2160,
-     "height": 1440,
-     "bytes": 448660,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 13,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_03-copy.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 4800,
-     "bytes": 2782712,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 14,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Ray-Castro_42.jpg",
-     "ok": true,
-     "width": 3000,
-     "height": 2246,
-     "bytes": 1636246,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 15,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Albert-Hotel_CK_Chase-Daniel_37-copy.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 3600,
-     "bytes": 1292186,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.40)"
-    }
-   ],
-   "sheets": [
-    "claytonkorte-com-project-the-albert-hote-1.jpg",
-    "claytonkorte-com-project-the-albert-hote-2.jpg",
-    "claytonkorte-com-project-the-albert-hote-3.jpg"
-   ]
-  },
-  {
-   "id": "www-tihanydesign-com-projects-the-beverl",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Niall_Clutton-Beverly_Hills-1.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1267,
-     "bytes": 609770,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1013x1267 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Niall_Clutton-Beverly_Hills-5.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 499188,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-108.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 783170,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-12.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 338617,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-38.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 655998,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-6.jpg",
-     "ok": true,
-     "width": 1045,
-     "height": 567,
-     "bytes": 96643,
-     "format": "JPEG",
-     "gate": "FAIL: too small (453x567 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-170.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 363125,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 8,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-171.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 550592,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-172.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 528629,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-29_BN.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 934585,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness, too cool"
-    }
-   ],
-   "sheets": [
-    "www-tihanydesign-com-projects-the-beverl-1.jpg",
-    "www-tihanydesign-com-projects-the-beverl-2.jpg"
-   ]
-  },
-  {
-   "id": "www-juliesoefer-com-hotels-hotel-montele",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0150_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1800,
-     "bytes": 1022781,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0417_241126_BienvilleHouse.jpg",
-     "ok": true,
-     "width": 1800,
-     "height": 1295,
-     "bytes": 1007743,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1036x1295 after crop, need 1080x1350)"
-    },
-    {
-     "n": 3,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0699_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1888,
-     "bytes": 1005818,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0916_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1698,
-     "bytes": 1012157,
-     "format": "JPEG",
-     "gate": "FAIL: held by the grade: tilt 10.9 deg is over the limit"
-    },
-    {
-     "n": 5,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0930_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 1800,
-     "height": 1184,
-     "bytes": 977988,
-     "format": "JPEG",
-     "gate": "FAIL: too small (947x1184 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/9184_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1276,
-     "bytes": 1029734,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1020x1276 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/9436_241126_BienvilleHouse.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1333,
-     "bytes": 882971,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0220.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1708,
-     "bytes": 951633,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 9,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 2744,
-     "bytes": 1261175,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1-scaled.jpg",
-     "ok": true,
-     "width": 1866,
-     "height": 2560,
-     "bytes": 1118068,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A1760.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1325,
-     "bytes": 991367,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1060x1325 after crop, need 1080x1350)"
-    },
-    {
-     "n": 12,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9384.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1292,
-     "bytes": 950878,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1033x1292 after crop, need 1080x1350)"
-    },
-    {
-     "n": 13,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9749.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1538,
-     "bytes": 1030959,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 14,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/9626_241126_BienvilleHouse.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1362,
-     "bytes": 1013883,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 15,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/DJI_0422.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1437,
-     "bytes": 1009218,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 16,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/Z94A1118.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1820,
-     "bytes": 999433,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "www-juliesoefer-com-hotels-hotel-montele-1.jpg",
-    "www-juliesoefer-com-hotels-hotel-montele-2.jpg",
-    "www-juliesoefer-com-hotels-hotel-montele-3.jpg"
-   ]
-  },
-  {
-   "id": "www-electricbowery-com-casa-cody",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_10.jpg",
-     "ok": true,
-     "width": 1429,
-     "height": 2000,
-     "bytes": 816008,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 2,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_14.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 691430,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_15.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 713153,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_17.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 558259,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.49)"
-    },
-    {
-     "n": 5,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_18.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 962718,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_19.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1333,
-     "bytes": 244707,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_2.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 448688,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.43)"
-    },
-    {
-     "n": 8,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_22.jpg",
-     "ok": true,
-     "width": 1334,
-     "height": 2000,
-     "bytes": 194323,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.70)"
-    },
-    {
-     "n": 9,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_23.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1333,
-     "bytes": 262766,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 10,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_27.jpg",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 293657,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_3.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 484607,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.38)"
-    },
-    {
-     "n": 12,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_32.jpg",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 188057,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.56)"
-    },
-    {
-     "n": 13,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_36.jpg",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 199878,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 24, need 60)"
-    },
-    {
-     "n": 14,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Casa-Cody_8.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 922327,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 15,
-     "url": "https://electricbowery.com/wp-content/uploads/2026/04/DSC00209.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 285295,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 16,
-     "url": "https://electricbowery.com/wp-content/uploads/2026/06/ElectricBowery_BigSur_ClearRidge_Card_0353.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 796254,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 17,
-     "url": "https://electricbowery.com/wp-content/uploads/2026/04/JolietLorraine15711Final.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1334,
-     "bytes": 322311,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1334 after crop, need 1080x1350)"
-    }
-   ],
-   "sheets": [
-    "www-electricbowery-com-casa-cody-1.jpg",
-    "www-electricbowery-com-casa-cody-2.jpg",
-    "www-electricbowery-com-casa-cody-3.jpg"
-   ]
-  },
-  {
-   "id": "www-electricbowery-com-wrightcrest",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_1.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 508671,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 2,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_10.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 210691,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.73)"
-    },
-    {
-     "n": 3,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_12.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 747749,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_13.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 802980,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_14.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 311489,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.70)"
-    },
-    {
-     "n": 6,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_2.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1333,
-     "bytes": 684619,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_3.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 464796,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 8,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_6.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 363590,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.54)"
-    },
-    {
-     "n": 9,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_8.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 474474,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.47)"
-    },
-    {
-     "n": 10,
-     "url": "https://electricbowery.com/wp-content/uploads/2022/12/Wrightcrest_feature.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 475166,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.36)"
-    },
-    {
-     "n": 11,
-     "url": "https://electricbowery.com/wp-content/uploads/2026/04/DSC00209.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 285295,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://electricbowery.com/wp-content/uploads/2026/06/ElectricBowery_BigSur_ClearRidge_Card_0353.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 796254,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 13,
-     "url": "https://electricbowery.com/wp-content/uploads/2026/04/JolietLorraine15711Final.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1334,
-     "bytes": 322311,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1334 after crop, need 1080x1350)"
-    },
-    {
-     "n": 14,
-     "url": "https://electricbowery.com/wp-content/uploads/2025/03/MarcRose_CasaLoma_Part2_Card_0062.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 568479,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 15,
-     "url": "https://electricbowery.com/wp-content/uploads/2025/03/EB_Oak4890FinalV2.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1334,
-     "bytes": 342839,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1334 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://electricbowery.com/wp-content/uploads/2025/04/EB_Palms7155Final.jpg",
-     "ok": true,
-     "width": 1499,
-     "height": 1000,
-     "bytes": 221360,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 17,
-     "url": "https://electricbowery.com/wp-content/uploads/2024/04/Front-Hill_Feature.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1499,
-     "bytes": 652739,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 18,
-     "url": "https://electricbowery.com/wp-content/uploads/2024/03/Trailborn_6.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1275,
-     "bytes": 394598,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1020x1275 after crop, need 1080x1350)"
-    }
-   ],
-   "sheets": [
-    "www-electricbowery-com-wrightcrest-1.jpg",
-    "www-electricbowery-com-wrightcrest-2.jpg",
-    "www-electricbowery-com-wrightcrest-3.jpg"
-   ]
-  },
-  {
-   "id": "www-studiounltd-com-work-rose-mary",
+   "id": "rosemary",
    "photos": [
     {
      "n": 1,
@@ -1164,46 +15,6 @@
     },
     {
      "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 559711,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=1000w",
-     "ok": true,
-     "width": 1000,
-     "height": 667,
-     "bytes": 108846,
-     "format": "JPEG",
-     "gate": "FAIL: too small (533x667 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=100w",
-     "ok": true,
-     "width": 100,
-     "height": 67,
-     "bytes": 3662,
-     "format": "JPEG",
-     "gate": "FAIL: too small (53x67 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 216862,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
      "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=2500w",
      "ok": true,
      "width": 2500,
@@ -1213,77 +24,7 @@
      "gate": "PASS"
     },
     {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=300w",
-     "ok": true,
-     "width": 300,
-     "height": 200,
-     "bytes": 17149,
-     "format": "JPEG",
-     "gate": "FAIL: too small (160x200 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=500w",
-     "ok": true,
-     "width": 500,
-     "height": 333,
-     "bytes": 36954,
-     "format": "JPEG",
-     "gate": "FAIL: too small (266x333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=750w",
-     "ok": true,
-     "width": 750,
-     "height": 500,
-     "bytes": 68525,
-     "format": "JPEG",
-     "gate": "FAIL: too small (400x500 after crop, need 1080x1350)"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 979355,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=1000w",
-     "ok": true,
-     "width": 1000,
-     "height": 667,
-     "bytes": 196206,
-     "format": "JPEG",
-     "gate": "FAIL: too small (533x667 after crop, need 1080x1350)"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=100w",
-     "ok": true,
-     "width": 100,
-     "height": 67,
-     "bytes": 4600,
-     "format": "JPEG",
-     "gate": "FAIL: too small (53x67 after crop, need 1080x1350)"
-    },
-    {
-     "n": 13,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 394433,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 14,
+     "n": 3,
      "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=2500w",
      "ok": true,
      "width": 2500,
@@ -1293,297 +34,45 @@
      "gate": "PASS"
     },
     {
-     "n": 15,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=300w",
-     "ok": true,
-     "width": 300,
-     "height": 200,
-     "bytes": 24209,
-     "format": "JPEG",
-     "gate": "FAIL: too small (160x200 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=500w",
-     "ok": true,
-     "width": 500,
-     "height": 333,
-     "bytes": 58749,
-     "format": "JPEG",
-     "gate": "FAIL: too small (266x333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 17,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=750w",
-     "ok": true,
-     "width": 750,
-     "height": 500,
-     "bytes": 117723,
-     "format": "JPEG",
-     "gate": "FAIL: too small (400x500 after crop, need 1080x1350)"
-    },
-    {
-     "n": 18,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/8a8dfffb-f4d7-470a-92d0-876a9244a5c7/rm-03.jpg",
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/8a8dfffb-f4d7-470a-92d0-876a9244a5c7/rm-03.jpg?format=2500w",
      "ok": true,
      "width": 2500,
      "height": 1667,
      "bytes": 858175,
      "format": "JPEG",
      "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "www-studiounltd-com-work-rose-mary-1.jpg",
-    "www-studiounltd-com-work-rose-mary-2.jpg",
-    "www-studiounltd-com-work-rose-mary-3.jpg"
-   ]
-  },
-  {
-   "id": "www-studiounltd-com-work-bavel",
-   "photos": [
-    {
-     "n": 1,
-     "url": "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/66a17eea63339536087d78b4/66e77e06867f6839713f0fba/1728666714871/bavel-restaurant-tanveer-badal-3_hero.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 531937,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg",
-     "ok": true,
-     "width": 1280,
-     "height": 1920,
-     "bytes": 697583,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=1000w",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 457657,
-     "format": "JPEG",
-     "gate": "FAIL: too small (974x1217 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=100w",
-     "ok": true,
-     "width": 100,
-     "height": 150,
-     "bytes": 50301,
-     "format": "JPEG",
-     "gate": "FAIL: too small (100x125 after crop, need 1080x1350)"
     },
     {
      "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=1500w",
+     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/aff85c66-7da8-4f73-9db7-4c65e18307ed/rm-06.jpg?format=2500w",
      "ok": true,
-     "width": 1280,
-     "height": 1920,
-     "bytes": 697583,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 937058,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: held by the grade: tilt 9.2 deg is over the limit"
     },
     {
      "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=2500w",
+     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/bc5c9784-8ea6-47b5-b48b-96314cc8a81c/rm-08.jpg?format=2500w",
      "ok": true,
-     "width": 1280,
-     "height": 1920,
-     "bytes": 697583,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 742683,
      "format": "JPEG",
      "gate": "PASS"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=300w",
-     "ok": true,
-     "width": 300,
-     "height": 450,
-     "bytes": 96324,
-     "format": "JPEG",
-     "gate": "FAIL: too small (300x375 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=500w",
-     "ok": true,
-     "width": 500,
-     "height": 750,
-     "bytes": 173747,
-     "format": "JPEG",
-     "gate": "FAIL: too small (500x625 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=750w",
-     "ok": true,
-     "width": 750,
-     "height": 1125,
-     "bytes": 298336,
-     "format": "JPEG",
-     "gate": "FAIL: too small (750x937 after crop, need 1080x1350)"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1164421,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=1000w",
-     "ok": true,
-     "width": 1000,
-     "height": 667,
-     "bytes": 224521,
-     "format": "JPEG",
-     "gate": "FAIL: too small (533x667 after crop, need 1080x1350)"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=100w",
-     "ok": true,
-     "width": 100,
-     "height": 67,
-     "bytes": 4853,
-     "format": "JPEG",
-     "gate": "FAIL: too small (53x67 after crop, need 1080x1350)"
-    },
-    {
-     "n": 13,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 466292,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 14,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1164421,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 15,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=300w",
-     "ok": true,
-     "width": 300,
-     "height": 200,
-     "bytes": 24578,
-     "format": "JPEG",
-     "gate": "FAIL: too small (160x200 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=500w",
-     "ok": true,
-     "width": 500,
-     "height": 333,
-     "bytes": 62974,
-     "format": "JPEG",
-     "gate": "FAIL: too small (266x333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 17,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=750w",
-     "ok": true,
-     "width": 750,
-     "height": 500,
-     "bytes": 130731,
-     "format": "JPEG",
-     "gate": "FAIL: too small (400x500 after crop, need 1080x1350)"
-    },
-    {
-     "n": 18,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/625a8c42-c1ad-42ad-848f-c730ffd6633b/bavel-03.jpeg",
-     "ok": true,
-     "width": 1920,
-     "height": 1280,
-     "bytes": 826532,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
     }
    ],
    "sheets": [
-    "www-studiounltd-com-work-bavel-1.jpg",
-    "www-studiounltd-com-work-bavel-2.jpg",
-    "www-studiounltd-com-work-bavel-3.jpg"
+    "rosemary-1.jpg"
    ]
   },
   {
-   "id": "mbds-com-selected-works-fouquets-new-yor",
+   "id": "fouquets",
    "photos": [
     {
      "n": 1,
-     "url": "http://static1.squarespace.com/static/62d05e3e529a4114ea3388ef/6321b6818580b9135735f777/6357aa4b13f38224f630731d/1756736780557/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1125,
-     "bytes": 296108,
-     "format": "JPEG",
-     "gate": "FAIL: too small (900x1125 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 3471,
-     "bytes": 1018837,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=1000w",
-     "ok": true,
-     "width": 1000,
-     "height": 1388,
-     "bytes": 215958,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=100w",
-     "ok": true,
-     "width": 100,
-     "height": 139,
-     "bytes": 14239,
-     "format": "JPEG",
-     "gate": "FAIL: too small (100x125 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 2083,
-     "bytes": 425576,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
      "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=2500w",
      "ok": true,
      "width": 2500,
@@ -1593,117 +82,7 @@
      "gate": "PASS"
     },
     {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=300w",
-     "ok": true,
-     "width": 300,
-     "height": 416,
-     "bytes": 36059,
-     "format": "JPEG",
-     "gate": "FAIL: too small (282x352 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=500w",
-     "ok": true,
-     "width": 500,
-     "height": 694,
-     "bytes": 72668,
-     "format": "JPEG",
-     "gate": "FAIL: too small (500x625 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/552f01bb-755b-4002-b30e-7069b15c2699/2023-04-04-MBDS-ReadMcKendree-0109_V1-V2.jpg?format=750w",
-     "ok": true,
-     "width": 750,
-     "height": 1041,
-     "bytes": 133868,
-     "format": "JPEG",
-     "gate": "FAIL: too small (750x937 after crop, need 1080x1350)"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1875,
-     "bytes": 721629,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=1000w",
-     "ok": true,
-     "width": 1000,
-     "height": 750,
-     "bytes": 147767,
-     "format": "JPEG",
-     "gate": "FAIL: too small (600x750 after crop, need 1080x1350)"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=100w",
-     "ok": true,
-     "width": 100,
-     "height": 75,
-     "bytes": 12967,
-     "format": "JPEG",
-     "gate": "FAIL: too small (60x75 after crop, need 1080x1350)"
-    },
-    {
-     "n": 13,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1125,
-     "bytes": 296108,
-     "format": "JPEG",
-     "gate": "FAIL: too small (900x1125 after crop, need 1080x1350)"
-    },
-    {
-     "n": 14,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1875,
-     "bytes": 721629,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 15,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=300w",
-     "ok": true,
-     "width": 300,
-     "height": 225,
-     "bytes": 27122,
-     "format": "JPEG",
-     "gate": "FAIL: too small (180x225 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=500w",
-     "ok": true,
-     "width": 500,
-     "height": 375,
-     "bytes": 50963,
-     "format": "JPEG",
-     "gate": "FAIL: too small (300x375 after crop, need 1080x1350)"
-    },
-    {
-     "n": 17,
-     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=750w",
-     "ok": true,
-     "width": 750,
-     "height": 562,
-     "bytes": 92272,
-     "format": "JPEG",
-     "gate": "FAIL: too small (449x562 after crop, need 1080x1350)"
-    },
-    {
-     "n": 18,
+     "n": 2,
      "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/d9dd235a-aba2-4cda-ace4-e1a2ef674fe8/2023-04-04-MBDS-ReadMcKendree-0077_V1-V2.jpg?format=2500w",
      "ok": true,
      "width": 2500,
@@ -1711,1440 +90,1125 @@
      "bytes": 1519623,
      "format": "JPEG",
      "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "mbds-com-selected-works-fouquets-new-yor-1.jpg",
-    "mbds-com-selected-works-fouquets-new-yor-2.jpg",
-    "mbds-com-selected-works-fouquets-new-yor-3.jpg"
-   ]
-  },
-  {
-   "id": "www-festenarchitecture-com-projects-roch",
-   "photos": [
+    },
     {
-     "n": 1,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/1d6a0c96136fb3655a2ebd543922fb3a8328e7eb-2680x2010.jpg?w=2500&fit=max&auto=format",
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/b3dc79a9-9524-4ae3-a522-654d9ddcd9da/2023-04-04-MBDS-ReadMcKendree-0086_V1-V2.jpg?format=2500w",
      "ok": true,
      "width": 2500,
-     "height": 1875,
-     "bytes": 410564,
+     "height": 3333,
+     "bytes": 1518370,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
-     "n": 2,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/28a5b4c9d3f12fbc5fb92ab2eb0052c80bed06be-2010x2680.jpg?w=2500&fit=max&auto=format",
-     "ok": true,
-     "width": 2010,
-     "height": 2680,
-     "bytes": 667081,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.52)"
-    },
-    {
-     "n": 3,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/93ca3ee34343c48020d71c499578b1fc621e9293-2010x2680.jpg?w=2500&fit=max&auto=format",
-     "ok": true,
-     "width": 2010,
-     "height": 2680,
-     "bytes": 540435,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.63)"
-    },
-    {
      "n": 4,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/a80ae9602830b675aa8b634306183b771245e55c-2010x2680.jpg?w=2500&fit=max&auto=format",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/87cd3dc4-0f7d-48a8-923b-6411517f8b3e/2023-04-04-MBDS-ReadMcKendree-0054_V1-V2.jpg?format=2500w",
      "ok": true,
-     "width": 2010,
-     "height": 2680,
-     "bytes": 608065,
+     "width": 2500,
+     "height": 3362,
+     "bytes": 1336572,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
      "n": 5,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/b496b7f6612cd12091bcf9083968695845bb1504-2010x2680.jpg?w=2500&fit=max&auto=format",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/35ab7ecc-eac4-4031-92c9-cdabed7f3cc2/2023-04-05-MBDS-ReadMcKendree-0752_V1.jpg?format=2500w",
      "ok": true,
-     "width": 2010,
-     "height": 2680,
-     "bytes": 829749,
+     "width": 2500,
+     "height": 3370,
+     "bytes": 1395689,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
      "n": 6,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/b7dd1c70541077ae75799d6500601d47ae3e0dab-2680x2010.jpg?w=2500&fit=max&auto=format",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/20b2c887-0373-47c1-91e7-fee406fef361/2023-04-04-MBDS-ReadMcKendree-0143_V1.jpg?format=2500w",
      "ok": true,
      "width": 2500,
-     "height": 1875,
-     "bytes": 433082,
+     "height": 1917,
+     "bytes": 854765,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: grade HOLD: brightness"
     },
     {
      "n": 7,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/bc03bdd14e1d050d6e156f6b846d75fd9633f8ba-2680x2010.jpg?w=2500&fit=max&auto=format",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/b3574caf-0b25-45a7-826a-5a982bcec5e3/2023-04-04-MBDS-ReadMcKendree-0168_V1.jpg?format=2500w",
      "ok": true,
      "width": 2500,
-     "height": 1875,
-     "bytes": 249015,
+     "height": 3379,
+     "bytes": 1045254,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: grade HOLD: brightness"
     },
     {
      "n": 8,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/ddae41ed16583c781a3a2036eae6bd8ceb14fcde-2010x2680.jpg?w=2500&fit=max&auto=format",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/426fc012-c677-41e5-b5a3-faca94da925e/2023-04-04-MBDS-ReadMcKendree-0211_V1.jpg?format=2500w",
      "ok": true,
-     "width": 2010,
-     "height": 2680,
-     "bytes": 281575,
+     "width": 2500,
+     "height": 3500,
+     "bytes": 1992718,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.52)"
+     "gate": "FAIL: grade HOLD: brightness"
     },
     {
      "n": 9,
-     "url": "https://cdn.sanity.io/images/mzm4ulfo/production/df77be49bfc31de0bcb5a047941890ac709e4ab8-2010x2680.jpg?w=2500&fit=max&auto=format",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/b2bf0814-492c-4d27-8b33-1dae15851d19/2023-04-04-MBDS-ReadMcKendree-0235_V1-V2.jpg?format=2500w",
      "ok": true,
-     "width": 2010,
-     "height": 2680,
-     "bytes": 853939,
+     "width": 2500,
+     "height": 1799,
+     "bytes": 849605,
      "format": "JPEG",
      "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "www-festenarchitecture-com-projects-roch-1.jpg",
-    "www-festenarchitecture-com-projects-roch-2.jpg"
-   ]
-  },
-  {
-   "id": "chzon-com-grandpigalle",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://assets.squarespace.com/universal/images-v6/configuration/placeholder/3x4-placeholder-image-3-new.jpg",
-     "ok": true,
-     "width": 1800,
-     "height": 2400,
-     "bytes": 3522440,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 52, need 60)"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671004592-GE8CQ29DFYXYJKED7DN7/0102+%281%29.jpg",
-     "ok": true,
-     "width": 700,
-     "height": 443,
-     "bytes": 215811,
-     "format": "JPEG",
-     "gate": "FAIL: too small (354x443 after crop, need 1080x1350)"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671032156-SE9Y43G7S8ZZIHNPWH5V/Capture+decran+2015-03-20+a+14.39.13-1.jpg",
-     "ok": true,
-     "width": 700,
-     "height": 1088,
-     "bytes": 433198,
-     "format": "JPEG",
-     "gate": "FAIL: too small (700x875 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671049267-6IJNYF4ND7JCSI2HMDYK/Capture+decran+2015-03-20+a+14.38.58.jpg",
-     "ok": true,
-     "width": 700,
-     "height": 900,
-     "bytes": 263705,
-     "format": "JPEG",
-     "gate": "FAIL: too small (700x875 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671058805-ERU8AY5FE14LW9W6LUZJ/Capture+decran+2015-03-20+a+14.37.24-1.jpg",
-     "ok": true,
-     "width": 700,
-     "height": 1091,
-     "bytes": 310885,
-     "format": "JPEG",
-     "gate": "FAIL: too small (700x875 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671082320-VI807GRGAT52X0HEFRQ0/Capture+decran+2015-03-20+a+14.37.49.jpg",
-     "ok": true,
-     "width": 700,
-     "height": 1079,
-     "bytes": 268828,
-     "format": "JPEG",
-     "gate": "FAIL: too small (700x875 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671091093-TAC8EEUJI7WJGCERJ3KQ/Capture+decran+2015-03-20+a+14.38.20.jpg",
-     "ok": true,
-     "width": 700,
-     "height": 813,
-     "bytes": 290878,
-     "format": "JPEG",
-     "gate": "FAIL: too small (650x813 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671120541-YJ7FIIT15GVT7UYX25FW/Capture+decran+2015-03-20+a+14.38.37.jpg",
-     "ok": true,
-     "width": 700,
-     "height": 1087,
-     "bytes": 391674,
-     "format": "JPEG",
-     "gate": "FAIL: too small (700x875 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1440671128316-AR4HQ9KK66469MDNR28D/Capture+decran+2015-03-20+a+14.39.56-1.jpg",
-     "ok": true,
-     "width": 700,
-     "height": 1082,
-     "bytes": 314829,
-     "format": "JPEG",
-     "gate": "FAIL: too small (668x835 after crop, need 1080x1350)"
     },
     {
      "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1450366615327-GXKPFGTUMKTXEDMODK19/IMG_2007.JPG",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/92c7404e-b90f-43d0-9a1b-05ff0b855903/2023-04-04-MBDS-ReadMcKendree-0253_V1-V2.jpg?format=2500w",
      "ok": true,
-     "width": 960,
-     "height": 1280,
-     "bytes": 439675,
-     "format": "JPEG",
-     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
-    }
-   ],
-   "sheets": [
-    "chzon-com-grandpigalle-1.jpg",
-    "chzon-com-grandpigalle-2.jpg"
-   ]
-  },
-  {
-   "id": "galeriemagazine-com-hotel-of-the-week-ho",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-1174x881.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 1174,
-     "height": 881,
-     "bytes": 213205,
-     "format": "JPEG",
-     "gate": "FAIL: too small (704x881 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-1440x1080.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 1440,
-     "height": 1080,
-     "bytes": 291028,
-     "format": "JPEG",
-     "gate": "FAIL: too small (864x1080 after crop, need 1080x1350)"
-    },
-    {
-     "n": 3,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-275x206.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 275,
-     "height": 206,
-     "bytes": 19899,
-     "format": "JPEG",
-     "gate": "FAIL: too small (164x206 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-310x233.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 310,
-     "height": 233,
-     "bytes": 24586,
-     "format": "JPEG",
-     "gate": "FAIL: too small (186x233 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-375x281.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 375,
-     "height": 281,
-     "bytes": 33808,
-     "format": "JPEG",
-     "gate": "FAIL: too small (224x281 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-575x431.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 575,
-     "height": 431,
-     "bytes": 69728,
-     "format": "JPEG",
-     "gate": "FAIL: too small (344x431 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-628x471.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 628,
-     "height": 471,
-     "bytes": 72554,
-     "format": "JPEG",
-     "gate": "FAIL: too small (376x471 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-768x576.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 768,
-     "height": 576,
-     "bytes": 101963,
-     "format": "JPEG",
-     "gate": "FAIL: too small (460x576 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property-774x581.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 774,
-     "height": 581,
-     "bytes": 104844,
-     "format": "JPEG",
-     "gate": "FAIL: too small (464x581 after crop, need 1080x1350)"
-    },
-    {
-     "n": 10,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/01_hotel_lili_property.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 1920,
-     "height": 1440,
-     "bytes": 463675,
+     "width": 2500,
+     "height": 3315,
+     "bytes": 1136154,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
      "n": 11,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-1174x783.jpg?strip=all&quality=92&webp=92&sharp=1",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/797bbad8-6ab4-4098-85f9-3eaf7877525a/2023-04-05-MBDS-ReadMcKendree-0561_V1-V2.jpg?format=2500w",
      "ok": true,
-     "width": 1174,
-     "height": 783,
-     "bytes": 163784,
+     "width": 2500,
+     "height": 3270,
+     "bytes": 839766,
      "format": "JPEG",
-     "gate": "FAIL: too small (626x783 after crop, need 1080x1350)"
+     "gate": "PASS"
     },
     {
      "n": 12,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-1620x1080.jpg?strip=all&quality=92&webp=92&sharp=1",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/12386660-37c0-4179-b1df-e5dbd96dda47/2023-04-05-MBDS-ReadMcKendree-0476_V1-V2.jpg?format=2500w",
      "ok": true,
-     "width": 1620,
-     "height": 1080,
-     "bytes": 272241,
+     "width": 2500,
+     "height": 3251,
+     "bytes": 864221,
      "format": "JPEG",
-     "gate": "FAIL: too small (864x1080 after crop, need 1080x1350)"
+     "gate": "PASS"
     },
     {
      "n": 13,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-1920x1280.jpg?strip=all&quality=92&webp=92&sharp=1",
+     "url": "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/73a707b0-f7eb-49c6-bff6-0098c1678659/2023-04-05-MBDS-ReadMcKendree-0458_V1-V2.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1875,
+     "bytes": 721629,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "fouquets-1.jpg",
+    "fouquets-2.jpg",
+    "fouquets-3.jpg"
+   ]
+  },
+  {
+   "id": "felice83",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140454323-QHU9HRNYFKE427IMOY7G/felice-024.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 986836,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140495145-TE6G4KUQCALM1S0G3Q0A/felice-029.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 849003,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140417679-QW068GQLHSESWN5J96VN/felice-039.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1098667,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140433864-61Z2CME3A4S6ABEWWMTI/felice-041.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1056434,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140424495-S1738YZ48L3CUGQZI4IZ/felice-013.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1083086,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140452372-GT9HGKHX0AKF321W4I4O/felice-049.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1007359,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140467242-V9DRNVED2V3S3ZB4I8SD/felice-056.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 965429,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140406917-54USV0XU8I16TGTKWY1V/felice-060.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1128215,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140513500-Z494T3UI9U1AH6HHDHA2/felice-087.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 545953,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140508123-2LYQBM6R5T1CYM9BVSHZ/felice-072.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 653713,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140509513-8GU40J7IXHY3KLP6022Q/felice-082.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 577616,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140477458-WKSKJ1HKJA1VJ0ZO0M7F/felice-092.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 906686,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140485799-59OG406LNVZ77D38E6LL/felice-100.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 874757,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140459779-2TDREXNQB2PJNKA3D3HO/felice-101.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 974426,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 15,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140442588-DW2Y2XONX1BZ1ZCEI4QU/felice-109.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1016722,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 16,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140502367-K38N54947NBI4X7KR2NV/felice-112.jpg?format=2500w",
+     "ok": true,
+     "width": 1000,
+     "height": 1500,
+     "bytes": 781142,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "felice83-1.jpg",
+    "felice83-2.jpg",
+    "felice83-3.jpg"
+   ]
+  },
+  {
+   "id": "marion",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140683689-8Y52CF4TCVZ69OVV4NTV/1+Marion_Details_042.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 881893,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270562764-771D3X6D823D7YTC8WDZ/dyptch+1.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1001,
+     "bytes": 1646635,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1001 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140595095-PGBPZN62RJRI4NR2JYZE/4+Marion_Bar.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1581004,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270598240-NHX1CPNS5U38MX0X4G7N/dyptch+2.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1001,
+     "bytes": 1577303,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1001 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140620255-PE2G4CT9XKWB0MQHY5XC/7+Marion_Interiors_122.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1419716,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140661800-TTHAGODDDHSTYP0X8MZ3/8+Marion_Interiors_148.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1167692,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140662870-UOOXGH9UKEBG5T3D1HPJ/9+Marion_Interiors_158.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1143590,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270690811-1MMWNEJLKR27GTGZLS17/dyptch+3.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 3439734,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140617059-ACFPR02XTVNNMFQGT2Z9/12+Marion_Interiors_041.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1465924,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140609756-RT7ZI78PB0O9JIR33132/13+Marion_Interiors_078.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1506524,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140643836-5SFT20L2VMXYS39BONX9/14+Marion_Interiors_302.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1301115,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270869171-QTFLCRWUPKD23LCVGWI4/dyptch+4.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1001,
+     "bytes": 1843814,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1001 after crop, need 1080x1350)"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140606488-3IO7UTW4OMYPWI4YDYF9/16+Marion_Interiors_337.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1539341,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140573253-QGEIV2WKZTOYJKA5L5IL/17+Marion_Interiors_213.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1688413,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 15,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140586717-CLBD9GXSHXPFOZ7VCIQK/18+Marion_Interiors_203.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1618358,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 16,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468271228260-S55G8C5FLH63IKYAY3T9/dyptch+5.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 2397040,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    }
+   ],
+   "sheets": [
+    "marion-1.jpg",
+    "marion-2.jpg",
+    "marion-3.jpg"
+   ]
+  },
+  {
+   "id": "tijuana",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141147544-JMVH4HYGOHDLGHVKIVS3/1+Tijuana_Picnic_243.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1411952,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141145108-B3M1LQNIAAX9I921FW6O/2+Tijuana_Picnic_061.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1071333,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141151441-18AYAAVYUEE0TDJ4OL6Z/5+Tijuana_Picnic_201.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 875805,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141153629-MA4ZL6DVAFCUE4I6MKKG/3+Tijuana_Picnic_085.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 793798,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141155486-L5X7OTC48OBD659Y5OM4/4+Tijuana_Picnic_131.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 761996,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1458326801650-3H29286U2FB3W4PHXMDA/Tijuana_Picnic_190.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 3185315,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468274924246-104RLSWZV50RHMHW42Y2/dyptch+2.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 3565208,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1458326841500-0H9JPJJ824XSPGLG3O82/Tijuana_Picnic_196.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 3274606,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468274635307-YCF1K64VEOU0Q1SY0HOD/dyptch+1.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 3269382,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    }
+   ],
+   "sheets": [
+    "tijuana-1.jpg",
+    "tijuana-2.jpg"
+   ]
+  },
+  {
+   "id": "barfelice",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134654135-NLHJWHW8TU3T7EZXGMFG/1+BarFelice_1.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 857064,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134632408-JAECO9MFVWWR5QZWW27V/8+BarFelice_8.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1046609,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134640327-G3J9M4DTOP36QPLOM2WM/11+BarFelice_11.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1038363,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134660480-SNSBZ3OOZ0XBL8ND7TTC/12+BarFelice_12.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 839747,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134660517-T0TWHUHO9V2LSM8W8G3H/13+BarFelice_13.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 827273,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134640577-HYQBJ6VOFDFW4AOUOQ1K/15+BarFelice_15.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1039200,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "barfelice-1.jpg"
+   ]
+  },
+  {
+   "id": "maker",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1629133028967-GJMCIP4WYPKFIISNTC6S/JoeThomas-Maker-Hotel-Hudson-7.JPG?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3129,
+     "bytes": 1858551,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1629133002024-29DR6H6ZYKMEU2X7FJZS/JoeThomas-Maker-Hotel-Hudson-2.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 1415422,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1629133013818-HNLVCCZ7017PKMN6YSUF/JoeThomas-Maker-Hotel-Hudson-3.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3124,
+     "bytes": 1841455,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1629133014445-I6WQ3GXUHWV2MHH8Y7AD/JoeThomas-Maker-Hotel-Hudson-4.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 1134686,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1629133022354-TUHA3FWSFAI8X4IB4FCZ/JoeThomas-Maker-Hotel-Hudson-5.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 901012,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1629133002485-SXVB0BQXYW6P47M0VX1Y/JoeThomas-Maker-Hotel-Hudson-1.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 1091771,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1629133022849-CCZ88SJMY37XHV7GXMEU/JoeThomas-Maker-Hotel-Hudson-6.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3124,
+     "bytes": 1843807,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "maker-1.jpg",
+    "maker-2.jpg"
+   ]
+  },
+  {
+   "id": "lords",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502731069449-RD7VV0CI048GBYPDY8N3/image-asset.png?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1406,
+     "bytes": 734,
+     "format": "PNG",
+     "gate": "FAIL: too soft (sharpness 0, need 60)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502728335115-6E8AR43AP9TBA5X6I25K/01+-+Lobby+1.jpg?format=2500w",
+     "ok": true,
+     "width": 1235,
+     "height": 899,
+     "bytes": 602605,
+     "format": "JPEG",
+     "gate": "FAIL: too small (719x899 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502728245785-YBL2DEUFOVLT1P2EN56L/12+-+Penthouse+403.jpg?format=2500w",
+     "ok": true,
+     "width": 1316,
+     "height": 874,
+     "bytes": 727094,
+     "format": "JPEG",
+     "gate": "FAIL: too small (699x874 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1503012317455-8E92TC2S4RAF7XTOD6YK/11+-+Penthouse+3.jpg?format=2500w",
+     "ok": true,
+     "width": 642,
+     "height": 976,
+     "bytes": 400201,
+     "format": "JPEG",
+     "gate": "FAIL: too small (642x802 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502730526771-ME2HU3T1NGAMFWHLSX01/09+-+Cabana+Bar+2+FINAL.jpg?format=2500w",
+     "ok": true,
+     "width": 576,
+     "height": 867,
+     "bytes": 430317,
+     "format": "JPEG",
+     "gate": "FAIL: too small (540x675 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502728565048-K30BX7R4QZTR58IXNFU9/08+-+Cabana+Bar+1+FNAL.jpg?format=2500w",
+     "ok": true,
+     "width": 1274,
+     "height": 849,
+     "bytes": 1009634,
+     "format": "JPEG",
+     "gate": "FAIL: too small (679x849 after crop, need 1080x1350)"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502731109589-BWL2TJ4ZCHE14E5WJPNS/04+-+Gold+Bar+1+Final.jpg?format=2500w",
+     "ok": true,
+     "width": 936,
+     "height": 624,
+     "bytes": 644355,
+     "format": "JPEG",
+     "gate": "FAIL: too small (499x624 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "lords-1.jpg",
+    "lords-2.jpg"
+   ]
+  },
+  {
+   "id": "superba",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/e5ac1c1b-e886-4a86-a2f5-cfd7b49cda72/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_02.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1258,
+     "bytes": 690484,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1006x1258 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/1692236947482-8S9GGREWU86P4P1CNA9F/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_01.jpg?format=2500w",
+     "ok": true,
+     "width": 1200,
+     "height": 800,
+     "bytes": 195062,
+     "format": "JPEG",
+     "gate": "FAIL: too small (640x800 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/ca6a0fa5-bf0e-4b43-8db2-27111cd8cbed/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_03.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1737565,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/c8d4b6e3-f33e-4213-ab31-60d64e036bfb/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_04.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 2188583,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/12b362ce-33b4-4fde-a348-07c5afc985a6/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_05.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1004966,
+     "format": "JPEG",
+     "gate": "FAIL: held by the grade: tilt -9.0 deg is over the limit"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/36dc2245-f451-48f1-a0e6-d4ad46fe5828/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_06.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 619270,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/09fec7c7-49d7-472d-8fd9-2c99942accbc/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_07.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1270231,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/93914c5d-f13f-440f-abc8-8f6e0bc32e72/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_19.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1487134,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/16c8645d-330e-47ac-baa0-5f93cd359073/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_09.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 647818,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/b6e08b6b-c9f7-467a-9a54-21c7d934886c/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_12.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3273,
+     "bytes": 1058853,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/ba13c26c-56fe-45c8-bdfe-464b29c90dab/DB_Hospitality%2BRetail_Superba+Food+and+Bread_Laure+Joliet_11.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1350,
+     "bytes": 750984,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "superba-1.jpg",
+    "superba-2.jpg"
+   ]
+  },
+  {
+   "id": "harvardclub",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502835088289-LDVJ788VO9D3YUSZWSB2/image-asset.png?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1406,
+     "bytes": 734,
+     "format": "PNG",
+     "gate": "FAIL: too soft (sharpness 0, need 60)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594054244-RLQVDCFRO9IZH2ZGFPJE/Harvard_club_highres-2.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1748,
+     "bytes": 985653,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594181074-N7QVB5XU8ZIPU57G5FOO/Harvard_club_highres-1.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1361756,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594219650-UC9LVGH9ZFTQZSDV8A97/image-asset.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1557627,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608595388187-M1JY6FMVI5CNQXSFSBEY/TRANSPARENT+BOX-01.png?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1406,
+     "bytes": 734,
+     "format": "PNG",
+     "gate": "FAIL: too soft (sharpness 0, need 60)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594506181-T6UY6FZV9R99VOIUQDWK/Harvard_club_highres-7.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1684,
+     "bytes": 951792,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594657911-QXBL7LSI9813YSYGR8GJ/Harvard_club_highres-5.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 691379,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594910019-QRD4T7GZFFTBUS4QD7VM/Harvard_club_highres-8.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 910724,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608595074000-HX2W5AEJ2NTFLP2T50R9/Harvard_club_highres-9.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1628618,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608595106212-BUBKGEEVDK2PSBDR7M2K/Harvard_club_highres-11.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1946040,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608595308429-UEW5C57C4VASAZ82J1TI/Harvard_club_highres-14.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1052434,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608595436598-SCUJIMZUJE43ZNAEEEGN/Harvard_club_highres-17.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1673,
+     "bytes": 939129,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608595516261-9FGHZNJAN026ZVPC7RWT/Harvard_club_highres-15.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1952115,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "harvardclub-1.jpg",
+    "harvardclub-2.jpg",
+    "harvardclub-3.jpg"
+   ]
+  },
+  {
+   "id": "leona",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://claytonkorte.com/wp-content/uploads/2026/07/Leona-Botanical-Cafe-Bar_CK_Ray-Castro_04-copy-1.jpg",
+     "ok": true,
+     "width": 2588,
+     "height": 1945,
+     "bytes": 1917456,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://claytonkorte.com/wp-content/uploads/2024/08/Leona-Botanical-Cafe-Bar_CK_Chase-Daniel_04.jpg",
      "ok": true,
      "width": 1920,
      "height": 1280,
-     "bytes": 336393,
+     "bytes": 573525,
      "format": "JPEG",
      "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
     },
     {
-     "n": 14,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-275x183.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 275,
-     "height": 183,
-     "bytes": 16845,
-     "format": "JPEG",
-     "gate": "FAIL: too small (146x183 after crop, need 1080x1350)"
-    },
-    {
-     "n": 15,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-290x193.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 290,
-     "height": 193,
-     "bytes": 18345,
-     "format": "JPEG",
-     "gate": "FAIL: too small (154x193 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-310x207.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 310,
-     "height": 207,
-     "bytes": 20465,
-     "format": "JPEG",
-     "gate": "FAIL: too small (165x207 after crop, need 1080x1350)"
-    },
-    {
-     "n": 17,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-375x250.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 375,
-     "height": 250,
-     "bytes": 27989,
-     "format": "JPEG",
-     "gate": "FAIL: too small (200x250 after crop, need 1080x1350)"
-    },
-    {
-     "n": 18,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/11/9038-lyb-snowball-light-9.22.21-1081-edit-9038-9392-460x307.jpg?strip=all&quality=92&webp=92&sharp=1",
-     "ok": true,
-     "width": 460,
-     "height": 307,
-     "bytes": 39009,
-     "format": "JPEG",
-     "gate": "FAIL: too small (245x307 after crop, need 1080x1350)"
-    }
-   ],
-   "sheets": [
-    "galeriemagazine-com-hotel-of-the-week-ho-1.jpg",
-    "galeriemagazine-com-hotel-of-the-week-ho-2.jpg",
-    "galeriemagazine-com-hotel-of-the-week-ho-3.jpg"
-   ]
-  },
-  {
-   "id": "www-dezeen-com-2026-06-11-peak-avenue-sk",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_0.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1577,
-     "bytes": 530207,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1577,
-     "bytes": 617303,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
      "n": 3,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_2.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2024/08/Leona-Botanical-Cafe-Bar_CK_Chase-Daniel_03.jpg",
      "ok": true,
-     "width": 2364,
-     "height": 1576,
-     "bytes": 692922,
+     "width": 1920,
+     "height": 1280,
+     "bytes": 580630,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
     },
     {
      "n": 4,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_3.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2024/08/Leona-Botanical-Cafe-Bar_CK_Chase-Daniel_06.jpg",
      "ok": true,
-     "width": 2364,
-     "height": 1577,
-     "bytes": 476454,
+     "width": 1920,
+     "height": 1280,
+     "bytes": 552012,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
     },
     {
      "n": 5,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_4.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2024/08/Leona-Botanical-Cafe-Bar_CK_Chase-Daniel_07.jpg",
      "ok": true,
-     "width": 2364,
-     "height": 1577,
-     "bytes": 557439,
+     "width": 1920,
+     "height": 1280,
+     "bytes": 790074,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
     },
     {
      "n": 6,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_5.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2026/07/Leona-Botanical-Cafe-Bar_CK_Ray-Castro_03-copy.jpg",
      "ok": true,
-     "width": 2364,
-     "height": 1577,
-     "bytes": 517464,
+     "width": 1641,
+     "height": 2459,
+     "bytes": 1163850,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: held by the grade: tilt -11.2 deg is over the limit"
     },
     {
      "n": 7,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_hero1.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2024/08/DSLeona-Botanical-Cafe-Bar_CK_Chase-Daniel_01.jpg",
      "ok": true,
-     "width": 2364,
-     "height": 1330,
-     "bytes": 438483,
+     "width": 1920,
+     "height": 1280,
+     "bytes": 825159,
      "format": "JPEG",
-     "gate": "FAIL: too small (1064x1330 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_sq1ex.jpg",
-     "ok": true,
-     "width": 1704,
-     "height": 1704,
-     "bytes": 391764,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_sq1ex.jpg",
-     "ok": false,
-     "error": "HTTPError: HTTP Error 522: <none>"
-    },
-    {
-     "n": 10,
-     "url": "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_hero1.jpg",
-     "ok": false,
-     "error": "HTTPError: HTTP Error 522: <none>"
-    },
-    {
-     "n": 11,
-     "url": "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_5-1704x1137.jpg",
-     "ok": false,
-     "error": "HTTPError: HTTP Error 522: <none>"
-    },
-    {
-     "n": 12,
-     "url": "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_3-1704x1137.jpg",
-     "ok": false,
-     "error": "HTTPError: HTTP Error 522: <none>"
-    },
-    {
-     "n": 13,
-     "url": "https://static.dezeen.com/uploads/2026/06/peak_avenue_the-edge_dezeen_2364_col_2-1704x1136.jpg",
-     "ok": false,
-     "error": "HTTPError: HTTP Error 522: <none>"
-    },
-    {
-     "n": 14,
-     "url": "https://static.dezeen.com/uploads/2020/03/edge-kohn-pedersen-fox-hudson-yards-related-companies-new-york_dezeen_sq.jpg",
-     "ok": false,
-     "error": "HTTPError: HTTP Error 522: <none>"
+     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
     }
    ],
    "sheets": [
-    "www-dezeen-com-2026-06-11-peak-avenue-sk-1.jpg",
-    "www-dezeen-com-2026-06-11-peak-avenue-sk-2.jpg",
-    "www-dezeen-com-2026-06-11-peak-avenue-sk-3.jpg"
-   ]
-  },
-  {
-   "id": "www-dezeen-com-2026-10-19-nm3-classic-ba",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_0-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3152,
-     "bytes": 1007680,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 2,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_0.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3547,
-     "bytes": 1527110,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_1-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3152,
-     "bytes": 1212508,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 4,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3547,
-     "bytes": 1642365,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_2.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3547,
-     "bytes": 1601428,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_3-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3544,
-     "bytes": 1252434,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 7,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_3.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3547,
-     "bytes": 1885365,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 8,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3152,
-     "bytes": 1120640,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3547,
-     "bytes": 1526084,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3152,
-     "bytes": 1185621,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3547,
-     "bytes": 2140610,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_6-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3544,
-     "bytes": 995852,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 13,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_6.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3547,
-     "bytes": 1526084,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 14,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_7-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3544,
-     "bytes": 1287340,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "www-dezeen-com-2026-10-19-nm3-classic-ba-1.jpg",
-    "www-dezeen-com-2026-10-19-nm3-classic-ba-2.jpg",
-    "www-dezeen-com-2026-10-19-nm3-classic-ba-3.jpg"
-   ]
-  },
-  {
-   "id": "www-dezeen-com-2026-10-31-libreria-valla",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_0.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1578,
-     "bytes": 539790,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 2,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1578,
-     "bytes": 538923,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 3,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_2.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3542,
-     "bytes": 1374923,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 4,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_3.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1578,
-     "bytes": 353752,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 5,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_4.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1578,
-     "bytes": 357299,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 53, need 60)"
-    },
-    {
-     "n": 6,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_5.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3542,
-     "bytes": 1436427,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 7,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_6.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1578,
-     "bytes": 548464,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 8,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_7.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1578,
-     "bytes": 535543,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 9,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_8.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3542,
-     "bytes": 2101666,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 10,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_9.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3542,
-     "bytes": 2275791,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_10.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3542,
-     "bytes": 1660066,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_11.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3542,
-     "bytes": 1774953,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 13,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_12.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3546,
-     "bytes": 2111847,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 14,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_13.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3545,
-     "bytes": 1897616,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "www-dezeen-com-2026-10-31-libreria-valla-1.jpg",
-    "www-dezeen-com-2026-10-31-libreria-valla-2.jpg",
-    "www-dezeen-com-2026-10-31-libreria-valla-3.jpg"
-   ]
-  },
-  {
-   "id": "www-robertmckinley-com-gold-bar",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134299727-SZW9M1VD3Q48B4UBTK79/_MG_1813.jpg",
-     "ok": true,
-     "width": 1140,
-     "height": 1500,
-     "bytes": 1567994,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134299727-SZW9M1VD3Q48B4UBTK79/_MG_1813.jpg?format=1500w",
-     "ok": true,
-     "width": 1140,
-     "height": 1500,
-     "bytes": 1567994,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134310386-0QQRZ3CY0L4OFWAE2NM6/_MG_1821.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 1161,
-     "bytes": 1447173,
-     "format": "JPEG",
-     "gate": "FAIL: too small (928x1161 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134310386-0QQRZ3CY0L4OFWAE2NM6/_MG_1821.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1161,
-     "bytes": 1447173,
-     "format": "JPEG",
-     "gate": "FAIL: too small (928x1161 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134328132-LW10BK7HSLXSXENY3WXI/_MG_1787.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 1298,
-     "bytes": 1084411,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1038x1298 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134328132-LW10BK7HSLXSXENY3WXI/_MG_1787.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1298,
-     "bytes": 1084411,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1038x1298 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134328151-AY5F0MJDK8XKI7XPM81L/_MG_1784.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 1201,
-     "bytes": 1082620,
-     "format": "JPEG",
-     "gate": "FAIL: too small (960x1201 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134328151-AY5F0MJDK8XKI7XPM81L/_MG_1784.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1201,
-     "bytes": 1082620,
-     "format": "JPEG",
-     "gate": "FAIL: too small (960x1201 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134335503-EQ0UFSLN31UJ3G327EQT/_MG_1798_2.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1075564,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134335503-EQ0UFSLN31UJ3G327EQT/_MG_1798_2.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1075564,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134353692-B0O0OALAOLVFZFTCMCGU/_MG_1810.jpg",
-     "ok": true,
-     "width": 1061,
-     "height": 1500,
-     "bytes": 812848,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1061x1326 after crop, need 1080x1350)"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134353692-B0O0OALAOLVFZFTCMCGU/_MG_1810.jpg?format=1500w",
-     "ok": true,
-     "width": 1061,
-     "height": 1500,
-     "bytes": 812848,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1061x1326 after crop, need 1080x1350)"
-    },
-    {
-     "n": 13,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134301799-7AHQ07522MZWEEBS9HTO/Untitled-1.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1026,
-     "bytes": 1495200,
-     "format": "JPEG",
-     "gate": "FAIL: too small (820x1026 after crop, need 1080x1350)"
-    },
-    {
-     "n": 14,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134358664-I68WPR7UPG329Y6GSEDW/Goldbar-BCardF.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1099,
-     "bytes": 702408,
-     "format": "JPEG",
-     "gate": "FAIL: too small (879x1099 after crop, need 1080x1350)"
-    },
-    {
-     "n": 15,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134357992-IROTWM19ZZPTUGI6RJV0/Raw+2.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1125,
-     "bytes": 563425,
-     "format": "JPEG",
-     "gate": "FAIL: too small (900x1125 after crop, need 1080x1350)"
-    }
-   ],
-   "sheets": [
-    "www-robertmckinley-com-gold-bar-1.jpg",
-    "www-robertmckinley-com-gold-bar-2.jpg",
-    "www-robertmckinley-com-gold-bar-3.jpg"
-   ]
-  },
-  {
-   "id": "www-tihanydesign-com-projects-oro-cipria",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/10/3.jpg",
-     "ok": true,
-     "width": 1107,
-     "height": 650,
-     "bytes": 689446,
-     "format": "JPEG",
-     "gate": "FAIL: too small (520x650 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-106.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 675805,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-137.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 610732,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-24.jpg",
-     "ok": true,
-     "width": 1045,
-     "height": 567,
-     "bytes": 186648,
-     "format": "JPEG",
-     "gate": "FAIL: too small (453x567 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-30.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 676327,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-5.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1267,
-     "bytes": 734014,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1013x1267 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Cipriani-Venezia-79.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 671622,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "www-tihanydesign-com-projects-oro-cipria-1.jpg",
-    "www-tihanydesign-com-projects-oro-cipria-2.jpg"
-   ]
-  },
-  {
-   "id": "www-bhdmdesign-com-hotel-avante",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 3515,
-     "bytes": 1297715,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=1000w",
-     "ok": true,
-     "width": 1000,
-     "height": 1406,
-     "bytes": 249308,
-     "format": "JPEG",
-     "gate": "FAIL: too small (968x1210 after crop, need 1080x1350)"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=100w",
-     "ok": true,
-     "width": 100,
-     "height": 141,
-     "bytes": 35614,
-     "format": "JPEG",
-     "gate": "FAIL: too small (100x125 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 2109,
-     "bytes": 509831,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 3515,
-     "bytes": 1297715,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=300w",
-     "ok": true,
-     "width": 300,
-     "height": 421,
-     "bytes": 55642,
-     "format": "JPEG",
-     "gate": "FAIL: too small (300x375 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=500w",
-     "ok": true,
-     "width": 500,
-     "height": 703,
-     "bytes": 90734,
-     "format": "JPEG",
-     "gate": "FAIL: too small (500x625 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=750w",
-     "ok": true,
-     "width": 750,
-     "height": 1054,
-     "bytes": 155551,
-     "format": "JPEG",
-     "gate": "FAIL: too small (724x905 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 2663,
-     "bytes": 946034,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=1000w",
-     "ok": true,
-     "width": 1000,
-     "height": 1065,
-     "bytes": 224343,
-     "format": "JPEG",
-     "gate": "FAIL: too small (852x1065 after crop, need 1080x1350)"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=100w",
-     "ok": true,
-     "width": 100,
-     "height": 106,
-     "bytes": 44131,
-     "format": "JPEG",
-     "gate": "FAIL: too small (84x106 after crop, need 1080x1350)"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=1500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1598,
-     "bytes": 407383,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 13,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 2663,
-     "bytes": 946034,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 14,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=300w",
-     "ok": true,
-     "width": 300,
-     "height": 319,
-     "bytes": 64472,
-     "format": "JPEG",
-     "gate": "FAIL: too small (255x319 after crop, need 1080x1350)"
-    },
-    {
-     "n": 15,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=500w",
-     "ok": true,
-     "width": 500,
-     "height": 532,
-     "bytes": 97914,
-     "format": "JPEG",
-     "gate": "FAIL: too small (425x532 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=750w",
-     "ok": true,
-     "width": 750,
-     "height": 799,
-     "bytes": 152825,
-     "format": "JPEG",
-     "gate": "FAIL: too small (639x799 after crop, need 1080x1350)"
-    },
-    {
-     "n": 17,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1739977023214-P3IDG9E8OA4EG5SN4O6R/Hotel_Avante_BHDM_highres-32.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 488678,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 18,
-     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1739977722748-ONUDOYRBD98XXO7TXXP4/Hotel_Avante_BHDM_highres-19.jpg",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 636182,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "www-bhdmdesign-com-hotel-avante-1.jpg",
-    "www-bhdmdesign-com-hotel-avante-2.jpg",
-    "www-bhdmdesign-com-hotel-avante-3.jpg"
-   ]
-  },
-  {
-   "id": "watch-0007",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_30.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1773,
-     "bytes": 547594,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_39.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3152,
-     "bytes": 1233409,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 3,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_4.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3152,
-     "bytes": 1366161,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_40.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3152,
-     "bytes": 1637486,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_5-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1773,
-     "bytes": 758029,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_5.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1773,
-     "bytes": 758029,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 7,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_6-1.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 1773,
-     "bytes": 551302,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "watch-0007-1.jpg",
-    "watch-0007-2.jpg"
-   ]
-  },
-  {
-   "id": "watch-0019",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/1702059791147-RA5H535C34LOB7YEQVPK/1.png?format=2500w",
-     "ok": true,
-     "width": 1566,
-     "height": 2088,
-     "bytes": 5047951,
-     "format": "PNG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/2f252f7b-fde6-46ee-9d69-9f54038cbee5/Sisters_021.JPG?format=2500w",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 470714,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/4e37ce72-d284-4f18-980a-e329efb83371/Sisters_013.JPG?format=2500w",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 302299,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/ef630097-779a-4bc5-9682-1f79f46c40f1/1.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 480767,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "watch-0019-1.jpg"
-   ]
-  },
-  {
-   "id": "watch-0021",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/6a1853f18b044d20b8b65b5b/afdd29d0-51fe-42bf-afcf-02432e11ea1b/IMG_1033.JPEG?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 391990,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_12.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3546,
-     "bytes": 1230618,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_8.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3546,
-     "bytes": 1269443,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_9.jpg",
-     "ok": true,
-     "width": 2364,
-     "height": 3546,
-     "bytes": 1135262,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "watch-0021-1.jpg"
+    "leona-1.jpg",
+    "leona-2.jpg"
    ]
   }
  ]
