@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-23T21:29:46Z",
+  "checked": "2026-11-30T14:16:42Z",
   "sources": [
     {
       "name": "Dezeen interiors",
@@ -7,7 +7,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 8
+      "items": 4
     },
     {
       "name": "Dezeen hotels",
@@ -15,7 +15,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 5
+      "items": 6
     },
     {
       "name": "Dezeen bars",
@@ -55,7 +55,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 15
+      "items": 14
     },
     {
       "name": "Architectural Digest",
@@ -143,7 +143,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 23
+      "items": 29
     },
     {
       "name": "Roman and Williams",
@@ -205,7 +205,7 @@
       "name": "Fettle",
       "tier": 1,
       "category": "studio",
-      "site": "error: URLError",
+      "site": 200,
       "feed": null,
       "items": 0
     },
@@ -503,7 +503,7 @@
       "category": "awards",
       "site": 200,
       "feed": "200 lenient",
-      "items": 5
+      "items": 6
     },
     {
       "name": "Restaurant & Bar Design Awards",
@@ -1037,7 +1037,7 @@
       "name": "Stack Studio",
       "tier": 1,
       "category": "studio",
-      "site": 200,
+      "site": "error: URLError",
       "feed": null,
       "items": 0
     },
@@ -1093,7 +1093,7 @@
       "name": "Gundry & Ducker",
       "tier": 1,
       "category": "studio",
-      "site": "error: TimeoutError",
+      "site": 200,
       "feed": null,
       "items": 0
     },
@@ -1453,7 +1453,7 @@
       "name": "Rockwell Group",
       "tier": 1,
       "category": "studio",
-      "site": 200,
+      "site": "error: HTTPError",
       "feed": null,
       "items": 0
     },

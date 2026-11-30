@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-23T14:28:12Z",
+ "checked": "2026-11-30T14:29:17Z",
  "items": [
   {
    "index": "0007",
@@ -36,6 +36,24 @@
    "place": "Love Thy Neighbor",
    "status": "READY",
    "ready_photos": 4
+  },
+  {
+   "index": "0044",
+   "place": "Casa Cody",
+   "status": "READY",
+   "ready_photos": 5
+  },
+  {
+   "index": "0046",
+   "place": "Bavel",
+   "status": "READY",
+   "ready_photos": 5
+  },
+  {
+   "index": "0048",
+   "place": "Bar Bardo",
+   "status": "READY",
+   "ready_photos": 12
   }
  ]
 }
