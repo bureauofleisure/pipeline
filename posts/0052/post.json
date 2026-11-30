@@ -1,0 +1,43 @@
+{
+  "index": "0052",
+  "place": "Albert Hotel",
+  "status": "BUILT",
+  "notes": [],
+  "grade": "v1.2",
+  "entry_hash": "5128e5a177e3",
+  "built": "2026-11-30",
+  "edited_at": "",
+  "photos_sig": "69fe645e59d5",
+  "meta": {
+    "neighborhood": "Golden Blocks",
+    "city": "Fredericksburg, Texas",
+    "category": "Hotel",
+    "word": "SUNDAY",
+    "reminds": "the ranch house in Giant",
+    "credit": "Chase Daniel",
+    "designer": "Clayton Korte",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://claytonkorte.com/project/the-albert-hotel",
+    "bring": "BRING SOMEONE WHO DESERVES A LONG LUNCH."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0052/01.jpg?v=5128e5a177e3",
+    "https://bureauofleisure.github.io/pipeline/posts/0052/02.jpg?v=5128e5a177e3",
+    "https://bureauofleisure.github.io/pipeline/posts/0052/03.jpg?v=5128e5a177e3",
+    "https://bureauofleisure.github.io/pipeline/posts/0052/04.jpg?v=5128e5a177e3",
+    "https://bureauofleisure.github.io/pipeline/posts/0052/05.jpg?v=5128e5a177e3"
+  ],
+  "archive": "4 originals (6.5 MB), 4 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    4,
+    2,
+    3
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0052\nALBERT HOTEL. GOLDEN BLOCKS, FREDERICKSBURG, TEXAS.\nTHE KEIDEL FAMILY HOME, BUILT IN 1860.\nA PHARMACY OF 1906, A SALOON OF 1888.\nA SUNKEN LIMESTONE POOL AND LOUNGE.\nRAKED STUCCO MADE TO CATCH THE CHANGING LIGHT.\nBRING SOMEONE WHO DESERVES A LONG LUNCH.\nIN A WORD: SUNDAY.",
+  "alt_text": "Albert Hotel, Golden Blocks, Fredericksburg, Texas. A long dining table set for a supper in a steel-framed glass hall, with a lawn, an old live oak and limestone houses beyond."
+}
