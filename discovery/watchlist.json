@@ -11,7 +11,7 @@
    "added": "2026-10-18",
    "reason": "photo 1 rejected: compression artifacts (blockiness 1.48) ; photo 2 rejected: compression artifacts (blockiness 1.54) ; photo 3 held: tilt -5.1 deg is over the limit ; photo 6 is a near-duplicate, dropped ; photo 7 HOLD: tilt ; photo 9 rejected: compression artifacts (blockiness 1.64) ; only 3 photo",
    "status": "READY",
-   "last_check": "2026-11-23",
+   "last_check": "2026-11-30",
    "ready_photos": 7,
    "candidate_photos": [
     "https://static-2026.dezeen.com/uploads/2026/06/isern-serra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_30.jpg",
@@ -26,7 +26,7 @@
     "rra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_10.jpg": "compression artifacts (blockiness 1.64)",
     "rra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_16.jpg": "compression artifacts (blockiness 1.48)",
     "rra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_22.jpg": "compression artifacts (blockiness 1.54)",
-    "rra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_34.jpg": "too soft (sharpness 49, need 60)",
+    "rra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_34.jpg": "too soft (sharpness 55, need 60)",
     "rra-barcelona-speakeasy-bar-interiors_dezeen_2364_col_42.jpg": "compression artifacts (blockiness 1.40)"
    }
   },
@@ -41,7 +41,7 @@
    "added": "2026-10-18",
    "reason": "photo 1 rejected: compression artifacts (blockiness 1.51) ; photo 2 HOLD: tilt ; photo 3 rejected: compression artifacts (blockiness 1.56) ; photo 4 rejected: too small (1064x1330 after crop, need 1080x1350) ; photo 5 rejected: compression artifacts (blockiness 1.60) ; photo 6 rejected: compression ",
    "status": "WATCHING",
-   "last_check": "2026-11-23",
+   "last_check": "2026-11-30",
    "ready_photos": 1,
    "candidate_photos": [
     "https://static-2026.dezeen.com/uploads/2026/04/upstairs-at-hausu-peckham-london-listening-bars-interiors_dezeen_2364_col_2.jpg"
@@ -64,7 +64,7 @@
    "added": "2026-10-18",
    "reason": "photo 2 could not be fetched (HTTPError) ; photo 3 could not be fetched (HTTPError) ; photo 4 could not be fetched (HTTPError) ; photo 5 could not be fetched (HTTPError) ; photo 6 could not be fetched (HTTPError) ; photo 7 rejected: too small (922x1153 after crop, need 1080x1350) ; photo 8 rejected:",
    "status": "WATCHING",
-   "last_check": "2026-11-23",
+   "last_check": "2026-11-30",
    "ready_photos": 0,
    "candidate_photos": []
   },
@@ -79,7 +79,7 @@
    "added": "2026-10-19",
    "reason": "photo 2 HOLD: tilt ; photo 3 HOLD: tilt ; photo 4 HOLD: tilt ; photo 5 held: tilt -4.8 deg is over the limit ; photo 6 HOLD: tilt ; only 1 photos passed, need 4",
    "status": "WATCHING",
-   "last_check": "2026-11-23",
+   "last_check": "2026-11-30",
    "ready_photos": 0,
    "candidate_photos": []
   },
@@ -139,7 +139,7 @@
    "added": "2026-10-19",
    "reason": "photo 3 rejected: too small (1066x1333 after crop, need 1080x1350) ; photo 4 rejected: too small (1066x1333 after crop, need 1080x1350) ; only 2 photos passed, need 4 ; 2026-11-02 review: the Home Studios page has only these 4 Sisters frames; the two landscape ones are 2000x1333 and fail the 4:5 gate, so 2 usable.",
    "status": "READY",
-   "last_check": "2026-11-23",
+   "last_check": "2026-11-30",
    "ready_photos": 4,
    "candidate_photos": [
     "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/1702059791147-RA5H535C34LOB7YEQVPK/1.png?format=2500w",
@@ -181,7 +181,7 @@
    "added": "2026-11-02",
    "reason": "photo 1 rejected: too small (1064x1330 after crop, need 1080x1350) ; photo 2 rejected: compression artifacts (blockiness 1.58) ; photo 3 rejected: compression artifacts (blockiness 1.38) ; photo 4 rejected: compression artifacts (blockiness 1.42) ; photo 5 rejected: compression artifacts (blockiness",
    "status": "READY",
-   "last_check": "2026-11-23",
+   "last_check": "2026-11-30",
    "ready_photos": 4,
    "gate_failures": {
     "-thy-neighbor_wild-form-design-studio_dezeen_2364_col_10.jpg": "compression artifacts (blockiness 1.36)",
@@ -235,9 +235,20 @@
    "pages": [],
    "added": "2026-11-23",
    "reason": "photo 1 HOLD: too saturated ; photo 4 wide-angle lean +3.3 deg left as shot ; only 3 photos passed, need 4",
-   "status": "WATCHING",
-   "last_check": null,
-   "ready_photos": 0
+   "status": "READY",
+   "last_check": "2026-11-30",
+   "ready_photos": 5,
+   "gate_failures": {
+    "ectricbowery.com/wp-content/uploads/2022/12/Casa-Cody_19.jpg": "too small (1066x1333 after crop, need 1080x1350)",
+    "ectricbowery.com/wp-content/uploads/2022/12/Casa-Cody_23.jpg": "too small (1066x1333 after crop, need 1080x1350)"
+   },
+   "candidate_photos": [
+    "https://electricbowery.com/wp-content/uploads/2025/03/MarcRose_CasaLoma_Part2_10049-1.jpg",
+    "https://electricbowery.com/wp-content/uploads/2025/03/MarcRose_CasaLoma_Part2_10394.jpg",
+    "https://electricbowery.com/wp-content/uploads/2025/03/MarcRose_CasaLoma_Part2_10555.jpg",
+    "https://electricbowery.com/wp-content/uploads/2025/03/MarcRose_CasaLoma_Part2_Card_0062.jpg",
+    "https://electricbowery.com/wp-content/uploads/2025/03/MarcRose_CasaLoma_Part2_Card_0120.jpg"
+   ]
   },
   {
    "index": "0046",
@@ -249,9 +260,20 @@
    "pages": [],
    "added": "2026-11-23",
    "reason": "photo 2 HOLD: too saturated ; only 3 photos passed, need 4",
-   "status": "WATCHING",
-   "last_check": null,
-   "ready_photos": 0
+   "status": "READY",
+   "last_check": "2026-11-30",
+   "ready_photos": 5,
+   "gate_failures": {
+    "14871/bavel-restaurant-tanveer-badal-3_hero.jpg?format=2500w": "too small (1024x1280 after crop, need 1080x1350)",
+    "a8c42-c1ad-42ad-848f-c730ffd6633b/bavel-03.jpeg?format=2500w": "too small (1024x1280 after crop, need 1080x1350)"
+   },
+   "candidate_photos": [
+    "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/t/680806d3002095413033ff21/1745356499440/landing-01.png?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/be7dc3c3-79ae-4dc6-8123-4fa6d56d4692/HERO_V6.1.png?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/d1d2fa9a-7fae-411d-8e43-6e31fdceef91/bavel-002.jpg?format=2500w"
+   ]
   },
   {
    "index": "0048",
@@ -263,9 +285,24 @@
    "pages": [],
    "added": "2026-11-23",
    "reason": "photo 2 HOLD: brightness ; photo 5 HOLD: brightness ; only 3 photos passed, need 4",
-   "status": "WATCHING",
-   "last_check": null,
-   "ready_photos": 0
+   "status": "READY",
+   "last_check": "2026-11-30",
+   "ready_photos": 12,
+   "gate_failures": {},
+   "candidate_photos": [
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_0-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_1-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_11.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_12.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_15.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_19.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_3-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_6-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_7-1.jpg"
+   ]
   }
  ]
 }

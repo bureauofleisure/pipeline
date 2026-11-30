@@ -3040,6 +3040,126 @@
    "auto": true,
    "platform": "unknown",
    "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-23."
+  },
+  {
+   "name": "DOX Centre",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.doxcentre.co.uk/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "Fondazione Isec",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://fondazioneisec.it/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "Lorenzo Palmieri",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.lorenzopalmieri.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "wordpress",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "Ellen Renee",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.ellenreneephotography.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "Emily Hart",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.emilyhartphoto.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "squarespace",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "Nick Sargent",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.nicksargentphoto.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "squarespace",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "domestic design",
+   "category": "studio",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.domesticdesign.net/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "Elastic Architects",
+   "category": "studio",
+   "tier": 1,
+   "region": "global",
+   "url": "https://elasticarchitects.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "wordpress",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "Studio Dalzotto",
+   "category": "studio",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.studiodalzotto.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "wix",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "partners",
+   "category": "studio",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.partners.studio/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
   }
  ]
 }
