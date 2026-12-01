@@ -1,5 +1,5 @@
 {
- "searched": "2026-11-30T14:33:56Z",
+ "searched": "2026-12-01T03:02:37Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,24 +7,22 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 6,
-  "results": 16,
-  "items_opened": 1,
+  "searches": 1,
+  "results": 0,
+  "items_opened": 0,
   "offtopic": 0,
   "rights": 0,
-  "size": 1,
+  "size": 0,
   "type": 0,
-  "errors": [],
+  "errors": [
+   "rate limited by loc.gov at Venetian Pool; stopped searching, kept earlier finds"
+  ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 14,
-  "tif_header_ok": 1,
-  "tif_header_misses": [
-   "aer/tx/tx0600/tx0683/photos/366267pu.tif: TimeoutError"
-  ],
-  "targets_tried": 6
+  "rate_limited": true,
+  "targets_tried": 2
  },
- "next_target": 10,
+ "next_target": 11,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1406,6 +1404,38 @@
    "city": "San Diego",
    "era": "1946",
    "notes": "Added 2026-11-23: restored by Post Company (postcompany.co/catalogue/the-lafayette); full-size frames on that page are details and small pool shots so far.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Harvard Club of New York",
+   "city": "New York",
+   "era": "1865",
+   "notes": "Added 2026-11-30: club founded 1865, West 44th Street. Current photographs on bhdmdesign.com/harvard-club (13 frames, 10 pass the gate, library and lounges). Members' club: Lewie's call whether a members' room counts as a place to go. Facts beyond the club homepage still needed (club history page).",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Dresden Room",
+   "city": "Los Angeles",
+   "era": "1954",
+   "notes": "Added 2026-11-30: Los Feliz lounge, still trading. Current photographs not yet found; look for a photographer or press set.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Scholz Garten",
+   "city": "Austin",
+   "era": "1866",
+   "notes": "Added 2026-11-30: Austin beer garden, still trading. Current photographs not yet found; HABS may hold the building.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Joe's Stone Crab",
+   "city": "Miami",
+   "era": "1913",
+   "notes": "Added 2026-11-30: Miami Beach dining room, still trading. Current photographs not yet found.",
    "candidates": [],
    "count": 0
   }
