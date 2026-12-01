@@ -2,7 +2,7 @@ name: Check sources
 
 on:
   schedule:
-    - cron: "17 9 * * 1"     # Mondays, before the weekly discovery run
+    - cron: "17 7 * * 0"     # Sundays, an hour before the harvest (moved from Monday 2026-12-01: Monday crons ran 13 hours late)
   workflow_dispatch:
   push:
     paths: ["discovery/sources.json", "discovery/check_feeds.py"]

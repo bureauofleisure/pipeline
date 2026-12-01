@@ -2,7 +2,10 @@ name: Harvest sources
 
 on:
   schedule:
-    - cron: "23 10 * * 1"    # Mondays 5:23am New York (6:23 in summer), after the source check; GitHub often starts it late
+    # Sundays 3:23am New York (4:23 in summer), after the source check. GitHub started the Monday cron
+    # 12 to 13 hours late three weeks running (11-16, 11-23, 11-30), after the 9:10am weekly review had
+    # already dispatched its own harvest. On Sunday even a 13 hour delay lands before Monday's review.
+    - cron: "23 8 * * 0"
   workflow_dispatch:
     inputs:
       shortlist:
