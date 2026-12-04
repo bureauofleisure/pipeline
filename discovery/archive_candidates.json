@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-04T08:11:19Z",
+ "searched": "2026-12-04T21:11:23Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,22 +8,20 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 8,
-  "items_opened": 0,
+  "results": 12,
+  "items_opened": 1,
   "offtopic": 0,
   "rights": 0,
-  "size": 1,
+  "size": 0,
   "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 7,
-  "tif_header_misses": [
-   "/master/pnp/pplot/13700/13725/01297u.tif: TimeoutError"
-  ],
+  "other_collections": 11,
+  "tif_header_ok": 1,
   "targets_tried": 6
  },
- "next_target": 29,
+ "next_target": 35,
  "targets": [
   {
    "place": "Rainbow Room",
