@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-05T08:24:05Z",
+ "searched": "2026-12-05T20:55:41Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,24 +8,26 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 68,
-  "items_opened": 15,
+  "results": 179,
+  "items_opened": 50,
   "offtopic": 5,
   "rights": 0,
-  "size": 2,
+  "size": 17,
   "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 45,
-  "tif_header_ok": 15,
+  "other_collections": 103,
+  "tif_header_ok": 63,
   "tif_header_misses": [
-   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
-   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404"
+   "ter/pnp/gsc/5a29000/5a29800/5a29867u.tif: TimeoutError",
+   "vices/master/pnp/highsm/49400/49425u.tif: TimeoutError",
+   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404",
+   "vices/master/pnp/highsm/53500/53530u.tif: TimeoutError"
   ],
   "targets_tried": 6
  },
- "next_target": 41,
+ "next_target": 47,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -997,18 +999,6 @@
      "provider": "Library of Congress"
     },
     {
-     "title": "Two of several classic neon signs in Tucson, Arizona, saved from destruction by preservationists and moved to a spot near Pima Community College",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/49400/49425u.tif",
-     "width": 8708,
-     "height": 9230,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2018-01-01",
-     "source_page": "http://www.loc.gov/item/2018663143/",
-     "provider": "Library of Congress"
-    },
-    {
      "title": "Art deco-style sign for an unnamed hotel (at least on the sign) in Tucson, Arizona. It belongs to a vintage property that now (2018) is a Quality Inn property",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/49400/49407u.tif",
      "width": 6909,
@@ -1021,7 +1011,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 16
+   "count": 15
   },
   {
    "place": "Arizona Inn",
@@ -1281,7 +1271,7 @@
      "width": 5000,
      "height": 3562,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "whittlesey, charles historic american buildings survey boucher, jack e.",
+     "author": "whittlesey, charles boucher, jack e. historic american buildings survey",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/az0024/",
