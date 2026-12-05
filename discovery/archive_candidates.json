@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-04T21:11:23Z",
+ "searched": "2026-12-05T08:24:05Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,20 +8,24 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 12,
-  "items_opened": 1,
-  "offtopic": 0,
+  "results": 68,
+  "items_opened": 15,
+  "offtopic": 5,
   "rights": 0,
-  "size": 0,
-  "type": 0,
+  "size": 2,
+  "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 11,
-  "tif_header_ok": 1,
+  "other_collections": 45,
+  "tif_header_ok": 15,
+  "tif_header_misses": [
+   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
+   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404"
+  ],
   "targets_tried": 6
  },
- "next_target": 35,
+ "next_target": 41,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -494,8 +498,21 @@
    "city": "San Luis Obispo",
    "era": "1958",
    "notes": "Added 2026-11-02: Carol M. Highsmith, California. Dining room, bar and bakery, never the themed rooms.",
-   "candidates": [],
-   "count": 0
+   "candidates": [
+    {
+     "title": "Dining room at the landmark Madonna Inn in San Luis Obispo, California",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/24200/24282u.tif",
+     "width": 6573,
+     "height": 4505,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2013-01-01",
+     "source_page": "http://www.loc.gov/item/2013631460/",
+     "provider": "Library of Congress"
+    }
+   ],
+   "count": 1
   },
   {
    "place": "Ahwahnee Hotel",
@@ -522,9 +539,21 @@
      "date": "1980-01-01",
      "source_page": "http://www.loc.gov/item/2011630933/",
      "provider": "Library of Congress"
+    },
+    {
+     "title": "Hotel del Coronado, 1500 Orange Avenue, Coronado, San Diego County, CA",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0500/ca0567/photos/015007pu.tif",
+     "width": 4965,
+     "height": 3968,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "hotel del coronado corporation san diego historical society coronado beach company borchers, perry e betts, mary beth goodman, barney wisley, phillip p tarr, jashina a rand, marvin woodward garden conservatory buckley, marcie alessio, john s lake, ronald j story, h l goodman trust giebner, robert c dolbeer & carson lumber company reid, james w spreckels, john d klein, william chinese seven companies reid, merrit historic american buildings survey babcock, elisha",
+     "collection": "Historic American Buildings Survey, Library of Congress",
+     "date": "",
+     "source_page": "http://www.loc.gov/item/ca0567/",
+     "provider": "Library of Congress"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "place": "Bathhouse Row",
@@ -550,7 +579,7 @@
      "width": 4937,
      "height": 3658,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mann & stern boucher, jack e jandoli, liz kliwinski, leonard historic american buildings survey",
+     "author": "boucher, jack e kliwinski, leonard jandoli, liz historic american buildings survey mann & stern",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0035/",
@@ -646,7 +675,7 @@
      "width": 3630,
      "height": 4970,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "jandoli, liz mccormick, brian historic american buildings survey boucher, jack e",
+     "author": "boucher, jack e jandoli, liz mccormick, brian historic american buildings survey",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0036/",
@@ -658,7 +687,7 @@
      "width": 4863,
      "height": 3586,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "wininski, daniel j mccall, gregory c dolinsky, paul d boucher, jack e jandoli, liz historic american buildings survey",
+     "author": "boucher, jack e wininski, daniel j jandoli, liz historic american buildings survey dolinsky, paul d mccall, gregory c",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0034/",
@@ -670,7 +699,7 @@
      "width": 3625,
      "height": 4893,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "peters, michael schlefer, marion k. boucher, jack e. mann & stern mccall, gregory jandoli, liz wininski, daniel kliwinski, leonard historic american buildings survey mccormick, brian",
+     "author": "schlefer, marion k. boucher, jack e. mccormick, brian kliwinski, leonard jandoli, liz historic american buildings survey wininski, daniel peters, michael mccall, gregory mann & stern",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0031/",
