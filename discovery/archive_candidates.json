@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-05T20:55:41Z",
+ "searched": "2026-12-06T08:09:45Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,26 +8,23 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 179,
-  "items_opened": 50,
-  "offtopic": 5,
+  "results": 27,
+  "items_opened": 9,
+  "offtopic": 0,
   "rights": 0,
-  "size": 17,
-  "type": 1,
+  "size": 1,
+  "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 103,
-  "tif_header_ok": 63,
+  "other_collections": 17,
+  "tif_header_ok": 9,
   "tif_header_misses": [
-   "ter/pnp/gsc/5a29000/5a29800/5a29867u.tif: TimeoutError",
-   "vices/master/pnp/highsm/49400/49425u.tif: TimeoutError",
-   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404",
-   "vices/master/pnp/highsm/53500/53530u.tif: TimeoutError"
+   "vices/master/pnp/highsm/50900/50968u.tif: TimeoutError"
   ],
   "targets_tried": 6
  },
- "next_target": 47,
+ "next_target": 53,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1369,8 +1366,57 @@
    "city": "Douglas, Arizona",
    "era": "1929",
    "notes": "Added 2026-11-16: Carol M. Highsmith, 2018: the white Italian marble staircase (2018703041), front desk (2018703183), exterior. Lobby with Tiffany-style glass; still open. Two interiors so far; needs four.",
-   "candidates": [],
-   "count": 0
+   "candidates": [
+    {
+     "title": "Front desk of the historic Gadsden Hotel in Douglas, Arizona, on the Mexican border",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55195u.tif",
+     "width": 11383,
+     "height": 8539,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018703183/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "The historic Gadsden Hotel, a Douglas, Arizona, landmark building near the Mexican border",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55143u.tif",
+     "width": 3536,
+     "height": 2745,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018703131/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Mural rendition of the historic Gadsden Hotel, outside the hotel in Douglas, Arizona, on the Mexican border",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55197u.tif",
+     "width": 10966,
+     "height": 8226,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018703185/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "The notable solid-white Italian marble staircase in the historic Gadsden Hotel in Douglas, a small border city with Mexico in the southeastern corner of Arizona",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55000/55053u.tif",
+     "width": 11608,
+     "height": 8708,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018703041/",
+     "provider": "Library of Congress"
+    }
+   ],
+   "count": 4
   },
   {
    "place": "Marcus Whitman Hotel",
@@ -1389,9 +1435,57 @@
      "date": "2018-01-01",
      "source_page": "http://www.loc.gov/item/2018699168/",
      "provider": "Library of Congress"
+    },
+    {
+     "title": "Grand lobby of the landmark Marcus Whitman Hotel, built in 1927 and still (in 2018) welcoming guests in Walla Walla, Washington, once the largest city in a vast region when Washington was a U.S. terri",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/50900/50963u.tif",
+     "width": 8641,
+     "height": 9304,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018699165/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Grand lobby of the landmark Marcus Whitman Hotel, built in 1927 and still (in 2018) welcoming guests in Walla Walla, Washington, once the largest city in a vast region when Washington was a U.S. terri",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/50900/50964u.tif",
+     "width": 11608,
+     "height": 8708,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018699166/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "The landmark building and tower of the Marcus Whitman Hotel, built in 1927 and still (in 2018) welcoming guests in Walla Walla, Washington, once the largest city in a vast region when Washington was a",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/50800/50814u.tif",
+     "width": 4032,
+     "height": 5087,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018699016/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Lobby mural at the landmark Marcus Whitman Hotel, built in 1927 and still (in 2018) welcoming guests in Walla Walla, Washington, once the largest city in a vast region when Washington was a U.S. terri",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/50900/50999u.tif",
+     "width": 10523,
+     "height": 5577,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018699201/",
+     "provider": "Library of Congress"
     }
    ],
-   "count": 1
+   "count": 5
   },
   {
    "place": "Casa Cody",
