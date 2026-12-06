@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30T22:39:34Z",
+  "checked": "2026-12-06T16:24:55Z",
   "sources": [
     {
       "name": "Dezeen interiors",
@@ -7,7 +7,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 4
+      "items": 13
     },
     {
       "name": "Dezeen hotels",
@@ -15,7 +15,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 6
+      "items": 12
     },
     {
       "name": "Dezeen bars",
@@ -23,7 +23,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 16
+      "items": 17
     },
     {
       "name": "Dezeen restaurants",
@@ -31,7 +31,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 15
+      "items": 17
     },
     {
       "name": "Sight Unseen",
@@ -55,7 +55,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 15
+      "items": 16
     },
     {
       "name": "Architectural Digest",
@@ -143,7 +143,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 30
+      "items": 28
     },
     {
       "name": "Roman and Williams",
@@ -503,7 +503,7 @@
       "category": "awards",
       "site": 200,
       "feed": "200 lenient",
-      "items": 6
+      "items": 11
     },
     {
       "name": "Restaurant & Bar Design Awards",
@@ -1141,7 +1141,7 @@
       "name": "Raquel Diniz",
       "tier": 1,
       "category": "photographer",
-      "site": "error: URLError",
+      "site": 200,
       "feed": null,
       "items": 0
     },
@@ -1453,7 +1453,7 @@
       "name": "Rockwell Group",
       "tier": 1,
       "category": "studio",
-      "site": "error: HTTPError",
+      "site": 200,
       "feed": null,
       "items": 0
     },
