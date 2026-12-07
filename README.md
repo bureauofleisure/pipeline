@@ -3,8 +3,8 @@
 An Instagram index of beautifully designed places, run almost entirely by machines. One person approves.
 
 ## The loop, every week
-1. **Monday 8:17am NY, GitHub Actions: `Check sources`.** Pings all 98 sources, writes `discovery/feed_report.json`.
-2. **Monday 8:23am NY, GitHub Actions: `Harvest sources`.** Pulls every feed, keeps hospitality items, fetches each article,
+1. **Sunday 2:17am NY, GitHub Actions: `Check sources`.** (Sunday since 2026-12-01: GitHub started the Monday crons 12 to 13 hours late.) Pings all 98 sources, writes `discovery/feed_report.json`.
+2. **Sunday 3:23am NY, GitHub Actions: `Harvest sources`.** Often starts hours late; the review dispatches one if none is recent. Pulls every feed, keeps hospitality items, fetches each article,
    extracts the article's own photos (largest versions), credits and render warnings. Writes `discovery/harvest/<date>.json`.
 3. **Monday 9:10am NY, Claude scheduled task: `Bureau of Leisure weekly review`.** Reads `discovery/LENS.md`, scores the
    harvest, shortlists, re-harvests the shortlist (full galleries + credits), writes `discovery/picks/<week>.json` with the

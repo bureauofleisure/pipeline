@@ -1,5 +1,30 @@
 {
- "about": "Picks viewed and validated but not yet batched. 2026-11-16: Bistrot a Franky (0039) and Echo (0040) went into batch 2026-W47 and were removed. 0024 is retired. Next free index: 0041. Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
+ "about": "Picks viewed and validated but not yet batched. 2026-11-30: next free index 0054 (0049 to 0053 in batch 2026-W49). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
  "posts": [],
- "candidates": []
+ "candidates": [
+  {
+   "place": "Harvard Club of New York",
+   "city": "New York",
+   "source_url": "https://www.bhdmdesign.com/harvard-club",
+   "viewed": "2026-11-30",
+   "photos": [
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594506181-T6UY6FZV9R99VOIUQDWK/Harvard_club_highres-7.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608595308429-UEW5C57C4VASAZ82J1TI/Harvard_club_highres-14.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594910019-QRD4T7GZFFTBUS4QD7VM/Harvard_club_highres-8.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608595436598-SCUJIMZUJE43ZNAEEEGN/Harvard_club_highres-17.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1608594181074-N7QVB5XU8ZIPU57G5FOO/Harvard_club_highres-1.jpg?format=2500w"
+   ],
+   "note": "Five PASS frames viewed (library lounge, reading room, crimson room, lounge, long room). Held: members' club, and card facts beyond 'founded 1865' not yet sourced. Use if Lewie says members' clubs count (The Dunes Club precedent) and the club history page gives four facts."
+  },
+  {
+   "place": "Love Thy Neighbor",
+   "index": "0021",
+   "note": "Watch list READY again 2026-11-30, 4 PASS frames, but three are Dezeen and Peak took the batch's Dezeen slot (25% cap). Two of the four are a cocktail detail and a bathroom mirror; a fuller set from Aichan Mama would be better."
+  },
+  {
+   "place": "Bar Bardo",
+   "index": "0048",
+   "note": "2026-11-30 preview: 11 of 14 Dezeen frames PASS (bar room, back bar, table corner, DJ wall, tiled corridor). Benched in W48 on Dezeen serving lighter files at build time. Retry in a week with fewer Dezeen posts."
+  }
+ ]
 }

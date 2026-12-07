@@ -466,6 +466,42 @@
     "Lafayette Hotel San Diego"
    ],
    "notes": "Added 2026-11-23: restored by Post Company (postcompany.co/catalogue/the-lafayette); full-size frames on that page are details and small pool shots so far."
+  },
+  {
+   "place": "Harvard Club of New York",
+   "city": "New York",
+   "era": "1865",
+   "queries": [
+    "Harvard Club New York"
+   ],
+   "notes": "Added 2026-11-30: club founded 1865, West 44th Street. Current photographs on bhdmdesign.com/harvard-club (13 frames, 10 pass the gate, library and lounges). Members' club: Lewie's call whether a members' room counts as a place to go. Facts beyond the club homepage still needed (club history page)."
+  },
+  {
+   "place": "Dresden Room",
+   "city": "Los Angeles",
+   "era": "1954",
+   "queries": [
+    "Dresden Room Los Angeles"
+   ],
+   "notes": "Added 2026-11-30: Los Feliz lounge, still trading. Current photographs not yet found; look for a photographer or press set."
+  },
+  {
+   "place": "Scholz Garten",
+   "city": "Austin",
+   "era": "1866",
+   "queries": [
+    "Scholz Garten Austin"
+   ],
+   "notes": "Added 2026-11-30: Austin beer garden, still trading. Current photographs not yet found; HABS may hold the building."
+  },
+  {
+   "place": "Joe's Stone Crab",
+   "city": "Miami",
+   "era": "1913",
+   "queries": [
+    "Joe's Stone Crab Miami Beach"
+   ],
+   "notes": "Added 2026-11-30: Miami Beach dining room, still trading. Current photographs not yet found."
   }
  ]
 }

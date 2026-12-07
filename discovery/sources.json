@@ -3160,6 +3160,138 @@
    "auto": true,
    "platform": "unknown",
    "notes": "Added automatically from 1 credit(s) in the harvest, 2026-11-30."
+  },
+  {
+   "name": "Suis Generis",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://suisgeneris.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 2 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Anson Smart",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.ansonsmart.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Leandro Bulzzano",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.leandrobulzzano.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "squarespace",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Sergiy Barchuk",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://sergiybarchuk.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "wordpress",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Cameron Neilson",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://cameronneilson.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Drew Gorrie",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.drewgorrie.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Ima Izakaya",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.imaizakaya.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "squarespace",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Maru San",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://marusan.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "wordpress",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Tin TIn",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.tintin.com/fr",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Journey",
+   "category": "studio",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.journey.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 2 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Rose Ink Workshop",
+   "category": "studio",
+   "tier": 1,
+   "region": "global",
+   "url": "https://roseinkworkshop.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "wordpress",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
   }
  ]
 }
