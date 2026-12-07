@@ -1,88 +1,233 @@
 {
  "sets": [
   {
-   "id": "sisters",
+   "id": "commodore",
    "urls": [
-    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/1702059791147-RA5H535C34LOB7YEQVPK/1.png?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/2f252f7b-fde6-46ee-9d69-9f54038cbee5/Sisters_021.JPG?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/4e37ce72-d284-4f18-980a-e329efb83371/Sisters_013.JPG?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/ef630097-779a-4bc5-9682-1f79f46c40f1/1.jpg?format=2500w"
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_GroundsandGardens_CD-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_MansionLivingRoomOverall_DF-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonLittle_CommodorePerry_ChaseDaniel_DSC07024-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_Library2_CD-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_DiningRoom_CD-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_MrsPerryBedroom_DF-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_MrsPerryLivingRoom_DF-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_ManionBreakfastRoom_CD-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_Pool_CD-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/DSC07517-scaled.jpg"
    ]
   },
   {
-   "id": "bavel",
+   "id": "delano",
    "urls": [
-    "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/t/680806d3002095413033ff21/1745356499440/landing-01.png?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/be7dc3c3-79ae-4dc6-8123-4fa6d56d4692/HERO_V6.1.png?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/d1d2fa9a-7fae-411d-8e43-6e31fdceef91/bavel-002.jpg?format=2500w"
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Lobby-01484-1.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Exterior-01194-1.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Exterior-01540-1.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Lobby-01418-1.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Lobby-01359.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Lobby-01399-1.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Rose-Bar-01020.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Rose-Bar-01041.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Mimi-Kakushi-00573.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/ELD3201_Delano_S100_INT_PH_Bedroom_R03-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/ELD3201_Delano_S060_OceanViewSuite_Bath_R03-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/ELD3201_Delano_S050_INT_OceanViewSuite_Living_R02-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/GuestroomsDelanoMiamiBeach_04.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/GuestroomsDelanoMiamiBeach_02-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/HotelRenovationDelanoMiamiBeach_06.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Ocean-View-Room-804-00268.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Bungalow-00721.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Ocean-View-One-Bedroom-Suite-703-00051.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Delano-Members-Pool-00552.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Gigi-Rigolatto-00924-1.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Gigi-Pool-Beach-01119.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Terrace-01155.jpg"
    ]
   },
   {
-   "id": "ltn",
+   "id": "k888",
    "urls": [
-    "https://images.squarespace-cdn.com/content/v1/6a1853f18b044d20b8b65b5b/afdd29d0-51fe-42bf-afcf-02432e11ea1b/IMG_1033.JPEG?format=2500w",
-    "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_12.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_8.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/06/love-thy-neighbor_wild-form-design-studio_dezeen_2364_col_9.jpg"
+    "https://images.ctfassets.net/k1tan84lsd0d/5g7Q9iMCZ89fyAQb7k5c9Z/148079b6c8ccac4095183dd6bf80a112/Commune_888_11132024_0357_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/6LrE13Cn9sPhiROJgRh1nd/57142b9820f8345ed47b05b8260fd548/Commune_888_11132024_0588_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/3ftr5f0o6lqqwWdVYmUT6g/70db5641a1c146a4026982a8ae8e54fe/Commune_888_11132024_0190_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/5Pz1jUrgvynF3jjoovWBbi/4988cb667c65ac085698ef707f15f444/Commune_888_11132024_0674_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/5vZVGklZQTdHU5k5sAbHmK/4892e69b4666afb17dc8f1d5e234cd0f/Commune_888_11132024_0096_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/58ENMshJ6jJgGWbKj55DCD/9293301b20b0af81484cc0d8d51867e1/Commune_888_11132024_0074_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/wIfvXGOZlOm7uhlIvlwEd/4f07a8d2e5745b0fc01d14289546738f/Commune_888_11132024_0741_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/3huOxg0AM2ptdZ8Bj1oEYD/faca109d671c6e8e694c9d1abf278bed/Commune_888_11132024_0055_01_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/5fEiR7KBLXlIwOnF3Tm1MW/c4bb313bb4e07c8e625561373ef415f1/Commune_888_11132024_0598_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/7nG3Pqp8zslwIro2D8C4Ol/d98f1303a9595e0e23cbd3f65e3a75fa/Commune_888_11132024_0213_01_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/6uVY9PV5PBObjeQaXZBThL/19459137c87ab2f9e652e5bc870f0d14/Commune_888_11132024_0546_012_QC.jpg?w=2500"
    ]
   },
   {
-   "id": "bardo",
+   "id": "durham",
    "urls": [
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_0-1.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_1-1.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_11.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_12.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_15.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_19.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_3-1.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4-1.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5-1.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_6-1.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_7-1.jpg"
+    "https://images.ctfassets.net/k1tan84lsd0d/2q7AcrufIFeM4egcL0cLzX/418cbfd60c81ce265c081145dab95c16/TheDurhamHotel_3.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/3xbPUIxTTDwsYoiXgz80JA/ccf963fa71c001881b0b902f1b02fc6c/TheDurhamHotel_2.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/62FvDkCfKD7Krzlvsp0ySP/8fd793cb5c77a1f9ff6a78b725f5cd27/TheDurhamHotel_11.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/6uSPMgKMzUAT4NyCfJ8qvJ/18fe63e56c96138dca5c1c8610040726/TheDurhamHotel_6.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/75GU0o2eLRLqOAJoql0vK2/b10149d40642f5b4d1909b0b02b9eaff/TheDurhamHotel_7.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/7GGNiZgRZoCgd3sAubMejy/0d3b59c474f2f9487e48f7ed813dae7c/TheDurhamHotel_10.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/7bkDZzxc5I2rrzZT9gke6A/11240dfbf7d8b7c543089a9891e9b348/TheDurhamHotel_8.jpg?w=2500"
    ]
   },
   {
-   "id": "monteleone",
+   "id": "public",
    "urls": [
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0150_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0699_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0916_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0930_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/9184_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0220.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A1760.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9384.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9749.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Z94A1118.jpg"
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_0.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_2.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_3.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_4.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_5.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_6.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_7.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_8.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_9.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_10.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_11.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_12.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_13.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_14.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_15.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_16.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_17.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_18.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_19.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_20.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_21.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_22.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_23.jpg"
    ]
   },
   {
-   "id": "bhh",
+   "id": "valladolid",
    "urls": [
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Niall_Clutton-Beverly_Hills-1.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Niall_Clutton-Beverly_Hills-5.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-108.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-12.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-38.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Beverly-Hills-Hotel-6.jpg"
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_0.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_2.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_3.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_4.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_5.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_6.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_7.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_8.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_9.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_10.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_11.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_12.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_13.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_14.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_15.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_16.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_17.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_18.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_19.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_20.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_21.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_22.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_23.jpg"
    ]
   },
   {
-   "id": "avante",
+   "id": "jac",
    "urls": [
-    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/01949fa0-df4c-4c80-b304-5043a643cd24/Hotel_Avante_BHDM_highres-18.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0db8acf2-25e6-4941-860e-f6d8deba6c5c/Hotel_Avante_BHDM_highres-36.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1739977023214-P3IDG9E8OA4EG5SN4O6R/Hotel_Avante_BHDM_highres-32.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1739977722748-ONUDOYRBD98XXO7TXXP4/Hotel_Avante_BHDM_highres-19.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1739980257210-26D8AJUAIW5PHGJYSP5U/Hotel_Avante_BHDM_highres-3.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/406c6707-3cb2-4ab2-a4ed-8fcdaebc2e5b/Hotel_Avante_BHDM_highres-28.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/4168be9a-b11a-428f-be73-74ad05feaa8c/Hotel_Avante_BHDM_highres-23.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/4ecd1f06-3f1c-4803-b45e-663b294aa774/Hotel_Avante_BHDM_highres-37.jpg?format=2500w"
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_005.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_020.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_086.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_088.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_134.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_137.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_153.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_161.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_170.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_174.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/salvalopez_isernserra_jac_185.jpg"
+   ]
+  },
+  {
+   "id": "kissabo",
+   "urls": [
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-1.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-10.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-12.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-13.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-14.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-16.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-17.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-18.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-19.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-20.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-3.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-5.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-6.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-7.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-8.jpg",
+    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-9.jpg"
+   ]
+  },
+  {
+   "id": "letrente",
+   "urls": [
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-0200.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-05-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-17-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-19-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-203-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-21-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-23-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-25-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-27-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-32-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-33-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-34-scaled.jpg",
+    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-36-scaled.jpg"
+   ]
+  },
+  {
+   "id": "themon",
+   "urls": [
+    "https://cdn.mos.cms.futurecdn.net/ybTnWtpEwLKsYKowmikrfL-1920-80.jpg",
+    "https://cdn.mos.cms.futurecdn.net/ybTnWtpEwLKsYKowmikrfL.jpg"
+   ]
+  },
+  {
+   "id": "arcane",
+   "urls": [
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_0.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_2-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_2.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_3.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_5.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_7.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_8.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_9.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_12.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_13.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-paris-restaurant.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-paris-restaurant-2.jpg"
+   ]
+  },
+  {
+   "id": "wallace",
+   "urls": [
+    "https://claytonkorte.com/wp-content/uploads/2026/12/Wallace-Vineyards_Tasting-Room_CK_01.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2026/12/Wallace-Vineyards_Tasting-Room_CK_02.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2026/12/Wallace-Vineyards_Tasting-Room_CK_03.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2026/12/Wallace-Vineyards_Tasting-Room_CK_05.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2026/12/Wallace-Vineyards_Tasting-Room_CK_06.jpg",
+    "https://claytonkorte.com/wp-content/uploads/og-images/wallace-vineyards-tasting-room.jpg"
+   ]
+  },
+  {
+   "id": "tapasake",
+   "urls": [
+    "https://elasticarchitects.com/wp-content/uploads/2026/11/restaurant-1-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2026/11/DSC9725-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2026/11/DSC9277-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2026/11/sky-lounge-1-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2026/11/DSC9703-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2026/11/sky-lounge-2-scaled.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2026/11/restaurant-2-scaled.jpg"
    ]
   }
  ]
