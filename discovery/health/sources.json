@@ -1,15 +1,16 @@
 {
  "job": "sources",
- "at": "2026-12-06T16:24:55Z",
+ "at": "2026-12-07T14:19:19Z",
  "ok": true,
  "stats": {
-  "checked": 258,
+  "checked": 269,
   "unreachable": [
    "Hollie Bowden",
    "Ace Hotel press",
    "Ruben Cabrera",
    "Stack Studio",
    "Don Riddle",
+   "Rockwell Group",
    "Paul Bowyer"
   ],
   "feeds_with_no_items": [
