@@ -1,0 +1,136 @@
+{
+ "batch": "2026-W50",
+ "posts": [
+  {
+   "index": "0048",
+   "place": "Bar Bardo",
+   "neighborhood": "",
+   "city": "Milan",
+   "word": "MIDNIGHT",
+   "reminds": "Adolf Loos's American Bar, Vienna",
+   "card": [
+    "BUREAU OF LEISURE NO. 0048",
+    "BAR BARDO. MILAN.",
+    "55 SQUARE METRES, ACROSS FROM BAR BASSO.",
+    "POLISHED ROSEWOOD ON THE WALLS AND CEILING.",
+    "A STAINLESS STEEL BAR UNDER 1950S PENDANTS.",
+    "AFTER ADOLF LOOS'S AMERICAN BAR OF 1908.",
+    "IN A WORD: MIDNIGHT."
+   ],
+   "credit": "Piercarlo Quecchia",
+   "alt_hint": "A small dark bar panelled in polished rosewood, with a stainless steel counter, red velvet banquettes and glass globe pendants.",
+   "source_url": "https://www.dezeen.com/2026/10/19/nm3-classic-bar-milan/",
+   "category": "Bar",
+   "designer": "NM3",
+   "bring": "BRING WHOEVER TAUGHT YOU TO DRINK MARTINIS.",
+   "cover": 1,
+   "photos": [
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_15.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_7-1.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_19.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_12.jpg"
+   ]
+  },
+  {
+   "index": "0054",
+   "place": "Commodore Perry Estate",
+   "neighborhood": "Waller Creek",
+   "city": "Austin",
+   "word": "SWANKY",
+   "reminds": "Jay Gatsby's West Egg lawn",
+   "card": [
+    "BUREAU OF LEISURE NO. 0054",
+    "COMMODORE PERRY ESTATE. WALLER CREEK, AUSTIN.",
+    "BUILT FOR EDGAR AND LUTIE PERRY, 1917 TO 1928.",
+    "AN ITALIAN RENAISSANCE REVIVAL MANSION, 10 ACRES.",
+    "THE ORIGINAL CURVING WROUGHT-IRON STAIRCASE.",
+    "SOLD IN 1944: \"A GREAT PLACE TO THROW A PARTY.\"",
+    "IN A WORD: SWANKY."
+   ],
+   "credit": "",
+   "alt_hint": "A white vaulted living room with iron chandeliers, zebra heads over a stone fireplace, red and teal sofas and a Persian rug.",
+   "source_url": "https://claytonkorte.com/project/commodore-perry-estate-auberge-resorts-collection",
+   "category": "Hotel",
+   "designer": "Clayton Korte and Ken Fulk",
+   "bring": "BRING WHOEVER STILL OWNS A BLAZER.",
+   "cover": 1,
+   "published_year": 2022,
+   "country": "US",
+   "photos": [
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_MansionLivingRoomOverall_DF-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_Library2_CD-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonLittle_CommodorePerry_ChaseDaniel_DSC07024-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_DiningRoom_CD-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_ManionBreakfastRoom_CD-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_GroundsandGardens_CD-scaled.jpg"
+   ]
+  },
+  {
+   "index": "0055",
+   "place": "Delano",
+   "neighborhood": "Miami Beach",
+   "city": "Miami",
+   "word": "BREEZY",
+   "reminds": "the Copacabana Palace at noon",
+   "card": [
+    "BUREAU OF LEISURE NO. 0055",
+    "DELANO. MIAMI BEACH, MIAMI.",
+    "THE ROSE BAR IS BACK. IT LIT UP THE BEACH IN 1995.",
+    "TERRAZZO FLOORS AND HEXAGONAL COLUMNS, RESTORED.",
+    "GUESTS ENTER THROUGH FLOWING WHITE CURTAINS.",
+    "REVIVED BY ELASTIC WITH ENNISMORE. 171 ROOMS.",
+    "IN A WORD: BREEZY."
+   ],
+   "credit": "Robert Rieger",
+   "alt_hint": "A white lobby lounge between octagonal columns, with cream sofas, sculptural white chairs and brass shell pendants.",
+   "source_url": "https://elasticarchitects.com/projects/delanomiamibeach",
+   "category": "Hotel",
+   "designer": "Elastic Architects",
+   "bring": "BRING SOMEONE WHO SUMMERED SOMEWHERE WITH A POOL.",
+   "cover": 1,
+   "country": "US",
+   "photos": [
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Lobby-01418-1.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Rose-Bar-01041.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Terrace-01155.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Gigi-Pool-Beach-01119.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Exterior-01540-1.jpg",
+    "https://elasticarchitects.com/wp-content/uploads/2024/12/26-05-Delano-Miami-Lobby-01399-1.jpg"
+   ]
+  },
+  {
+   "index": "0056",
+   "place": "888",
+   "neighborhood": "Downtown",
+   "city": "Nashville",
+   "word": "VELVET",
+   "reminds": "a Shibuya jazz kissa at 2am",
+   "card": [
+    "BUREAU OF LEISURE NO. 0056",
+    "888. DOWNTOWN, NASHVILLE.",
+    "A RECORD BAR AND SUSHI RESTAURANT.",
+    "AFTER THE JAZZ KISSAS OF JAPAN. COMMUNE, 2024.",
+    "RECYCLED GYM FLOORS, PLYWOOD, DENIM BATTING.",
+    "CUSTOM SPEAKERS BY DEVON TURNBULL.",
+    "IN A WORD: VELVET."
+   ],
+   "credit": "",
+   "alt_hint": "A warm wood-panelled record bar with a ceiling of round lights, green booths, paper lamps and coloured velvet curtains.",
+   "source_url": "https://www.communedesign.com/portfolio/hospitality/888",
+   "category": "Bar",
+   "designer": "Commune Design",
+   "bring": "BRING THE FRIEND WHO LAUGHS FUNNY.",
+   "cover": 1,
+   "published_year": 2024,
+   "country": "US",
+   "photos": [
+    "https://images.ctfassets.net/k1tan84lsd0d/5g7Q9iMCZ89fyAQb7k5c9Z/148079b6c8ccac4095183dd6bf80a112/Commune_888_11132024_0357_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/6uVY9PV5PBObjeQaXZBThL/19459137c87ab2f9e652e5bc870f0d14/Commune_888_11132024_0546_012_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/5fEiR7KBLXlIwOnF3Tm1MW/c4bb313bb4e07c8e625561373ef415f1/Commune_888_11132024_0598_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/3ftr5f0o6lqqwWdVYmUT6g/70db5641a1c146a4026982a8ae8e54fe/Commune_888_11132024_0190_02_QC.jpg?w=2500",
+    "https://images.ctfassets.net/k1tan84lsd0d/6LrE13Cn9sPhiROJgRh1nd/57142b9820f8345ed47b05b8260fd548/Commune_888_11132024_0588_02_QC.jpg?w=2500"
+   ]
+  }
+ ]
+}
