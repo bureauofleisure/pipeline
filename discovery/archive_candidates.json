@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-06T20:57:05Z",
+ "searched": "2026-12-07T08:55:07Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,20 +8,23 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 74,
-  "items_opened": 0,
+  "results": 21,
+  "items_opened": 2,
   "offtopic": 0,
   "rights": 0,
-  "size": 16,
+  "size": 1,
   "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "tif_header_ok": 16,
-  "other_collections": 14,
+  "other_collections": 18,
+  "tif_header_ok": 2,
+  "tif_header_misses": [
+   "bshaer/fl/fl0900/fl0981/sheet/00001u.tif: HTTP 404"
+  ],
   "targets_tried": 6
  },
- "next_target": 8,
+ "next_target": 14,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -102,14 +105,26 @@
      "width": 4979,
      "height": 3618,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "harding, warren g. stewart, arthur w. historic american buildings survey smalling, walter, jr menger, w. a. cary, brian taft, william howard lansberry, homer h. pershing, john j. \"black jack\" roosevelt, theodore",
+     "author": "harding, warren g. stewart, arthur w. roosevelt, theodore pershing, john j. \"black jack\" historic american buildings survey lansberry, homer h. cary, brian smalling, walter, jr menger, w. a. taft, william howard",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/tx0164/",
      "provider": "Library of Congress"
+    },
+    {
+     "title": "Jacob Wohlfarth Store & Residence, 823 West Laurel, San Antonio, Bexar County, TX",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/tx/tx0600/tx0683/photos/366267pu.tif",
+     "width": 4024,
+     "height": 5000,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "historic american buildings survey",
+     "collection": "Historic American Buildings Survey, Library of Congress",
+     "date": "",
+     "source_page": "http://www.loc.gov/item/tx0683/",
+     "provider": "Library of Congress"
     }
    ],
-   "count": 1
+   "count": 2
   },
   {
    "place": "Bemelmans Bar",
