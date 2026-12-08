@@ -177,6 +177,40 @@ def fetch(src):
     return Image.open(io.BytesIO(data)).convert("RGB"), data, ""
 
 
+# Hosts whose CDN serves the original JPEG on a cold-cache request, then within about 40 seconds replaces its
+# cached copy with a recompressed one (Vary turns to "accept"). Measured on Dezeen 2026-12-08: Bar Bardo col_15
+# was 1.53 MB, blockiness 1.26 on the first request and 0.81 MB, blockiness 1.55 on every request after. So a
+# preview or watch check that fetched first saw a PASS the build never got (0048 benched three weeks running).
+# Checks that run before the build use prime_settled() so they judge the copy the build will receive.
+# The build itself does not use this.
+RECOMPRESSING_HOSTS = ("dezeen.com",)
+SETTLE_S = 60
+
+
+def recompresses(src):
+    host = src.split("/")[2] if src.startswith("http") else ""
+    return any(host == h or host.endswith("." + h) for h in RECOMPRESSING_HOSTS)
+
+
+def prime_settled(urls, fetcher=None):
+    """Fetch each URL on a recompressing host once, then wait until its CDN has swapped in the copy later
+    requests get. Returns the URLs it primed. Errors are ignored: the real check fetches again and reports them."""
+    urls = [u for u in dict.fromkeys(urls) if recompresses(u)]
+    if not urls:
+        return []
+    t0 = time.time()
+    for u in urls:
+        try:
+            (fetcher or fetch)(u)
+        except Exception:  # noqa: BLE001
+            pass
+    wait = SETTLE_S - (time.time() - t0)
+    print(f"primed {len(urls)} recompressing-host photos; waiting {max(wait, 0):.0f}s for the CDN copy", flush=True)
+    if wait > 0:
+        time.sleep(wait)
+    return urls
+
+
 def ahash(img):
     g = np.asarray(img.convert("L").resize((16, 16), Image.LANCZOS), dtype=np.float32)
     return (g > g.mean()).flatten()
