@@ -1,0 +1,49 @@
+{
+  "index": "0054",
+  "place": "Commodore Perry Estate",
+  "status": "BUILT",
+  "notes": [
+    "photo 5 straightened +0.4 deg"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "978d834700a1",
+  "built": "2026-12-07",
+  "edited_at": "",
+  "photos_sig": "eeb7856eb4e4",
+  "meta": {
+    "neighborhood": "Waller Creek",
+    "city": "Austin",
+    "category": "Hotel",
+    "word": "SWANKY",
+    "reminds": "Jay Gatsby's West Egg lawn",
+    "credit": "",
+    "designer": "Clayton Korte and Ken Fulk",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://claytonkorte.com/project/commodore-perry-estate-auberge-resorts-collection",
+    "bring": "BRING WHOEVER STILL OWNS A BLAZER."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0054/01.jpg?v=978d834700a1",
+    "https://bureauofleisure.github.io/pipeline/posts/0054/02.jpg?v=978d834700a1",
+    "https://bureauofleisure.github.io/pipeline/posts/0054/03.jpg?v=978d834700a1",
+    "https://bureauofleisure.github.io/pipeline/posts/0054/04.jpg?v=978d834700a1",
+    "https://bureauofleisure.github.io/pipeline/posts/0054/05.jpg?v=978d834700a1",
+    "https://bureauofleisure.github.io/pipeline/posts/0054/06.jpg?v=978d834700a1",
+    "https://bureauofleisure.github.io/pipeline/posts/0054/07.jpg?v=978d834700a1"
+  ],
+  "archive": "6 originals (6.8 MB), 6 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    4,
+    5,
+    2,
+    3,
+    6
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0054\nCOMMODORE PERRY ESTATE. WALLER CREEK, AUSTIN.\nBUILT FOR EDGAR AND LUTIE PERRY, 1917 TO 1928.\nAN ITALIAN RENAISSANCE REVIVAL MANSION, 10 ACRES.\nTHE ORIGINAL CURVING WROUGHT-IRON STAIRCASE.\nSOLD IN 1944: \"A GREAT PLACE TO THROW A PARTY.\"\nBRING WHOEVER STILL OWNS A BLAZER.\nIN A WORD: SWANKY.",
+  "alt_text": "Commodore Perry Estate, Waller Creek, Austin. A white vaulted living room with iron chandeliers, zebra heads over a stone fireplace, red and teal sofas and a Persian rug."
+}

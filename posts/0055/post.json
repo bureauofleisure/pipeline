@@ -1,0 +1,48 @@
+{
+  "index": "0055",
+  "place": "Delano",
+  "status": "BUILT",
+  "notes": [
+    "photo 4 keystone corrected +1.2 deg",
+    "photo 2 dropped: did not match the set"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "88d52f97fc5e",
+  "built": "2026-12-07",
+  "edited_at": "",
+  "photos_sig": "0494c3adb5e2",
+  "meta": {
+    "neighborhood": "Miami Beach",
+    "city": "Miami",
+    "category": "Hotel",
+    "word": "BREEZY",
+    "reminds": "the Copacabana Palace at noon",
+    "credit": "Robert Rieger",
+    "designer": "Elastic Architects",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://elasticarchitects.com/projects/delanomiamibeach",
+    "bring": "BRING SOMEONE WHO SUMMERED SOMEWHERE WITH A POOL."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0055/01.jpg?v=88d52f97fc5e",
+    "https://bureauofleisure.github.io/pipeline/posts/0055/02.jpg?v=88d52f97fc5e",
+    "https://bureauofleisure.github.io/pipeline/posts/0055/03.jpg?v=88d52f97fc5e",
+    "https://bureauofleisure.github.io/pipeline/posts/0055/04.jpg?v=88d52f97fc5e",
+    "https://bureauofleisure.github.io/pipeline/posts/0055/05.jpg?v=88d52f97fc5e",
+    "https://bureauofleisure.github.io/pipeline/posts/0055/06.jpg?v=88d52f97fc5e"
+  ],
+  "archive": "6 originals (7.6 MB), 6 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    6,
+    4,
+    3,
+    5
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0055\nDELANO. MIAMI BEACH, MIAMI.\nTHE ROSE BAR IS BACK. IT LIT UP THE BEACH IN 1995.\nTERRAZZO FLOORS AND HEXAGONAL COLUMNS, RESTORED.\nGUESTS ENTER THROUGH FLOWING WHITE CURTAINS.\nREVIVED BY ELASTIC WITH ENNISMORE. 171 ROOMS.\nBRING SOMEONE WHO SUMMERED SOMEWHERE WITH A POOL.\nIN A WORD: BREEZY.",
+  "alt_text": "Delano, Miami Beach, Miami. A white lobby lounge between octagonal columns, with cream sofas, sculptural white chairs and brass shell pendants."
+}
