@@ -97,6 +97,15 @@ def main():
     request = json.load(open(req_path))
     report = {"sets": []}
     check = gate()
+    # Dezeen's CDN serves the original on a first request and a recompressed copy to every request after
+    # (2026-12-08). Fetch those photos once and wait, so the sheet judges what the build will download.
+    settled = set()
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "build"))
+        from build_posts import prime_settled  # noqa: E402
+        settled = set(prime_settled([u for s in request.get("sets", []) for u in s.get("urls", [])], fetcher=fetch))
+    except Exception as ex:  # noqa: BLE001
+        print("could not prime recompressing hosts:", ex)
     for s in request.get("sets", []):
         sid = s["id"]
         entries, thumbs = [], []
@@ -110,6 +119,8 @@ def main():
                 # the build opens photos without applying EXIF orientation; judge (and show) them the same way
                 im = im.convert("RGB")
                 e.update({"ok": True, "width": im.width, "height": im.height, "bytes": len(data), "format": fmt})
+                if url in settled:
+                    e["settled"] = True   # judged on the CDN's second copy, the one the build gets
                 verdict = ""
                 if check:
                     try:

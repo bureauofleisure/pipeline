@@ -502,6 +502,33 @@
     "Joe's Stone Crab Miami Beach"
    ],
    "notes": "Added 2026-11-30: Miami Beach dining room, still trading. Current photographs not yet found."
+  },
+  {
+   "place": "Arnaud's",
+   "city": "New Orleans",
+   "era": "1918",
+   "queries": [
+    "Arnaud's restaurant New Orleans"
+   ],
+   "notes": "Added 2026-12-07: French Quarter dining rooms and the French 75 bar, still trading."
+  },
+  {
+   "place": "Galatoire's",
+   "city": "New Orleans",
+   "era": "1905",
+   "queries": [
+    "Galatoire's New Orleans"
+   ],
+   "notes": "Added 2026-12-07: Bourbon Street dining room, still trading."
+  },
+  {
+   "place": "Sardi's",
+   "city": "New York",
+   "era": "1921",
+   "queries": [
+    "Sardi's restaurant New York"
+   ],
+   "notes": "Added 2026-12-07: Theatre District dining room with the caricature walls, still trading."
   }
  ]
 }

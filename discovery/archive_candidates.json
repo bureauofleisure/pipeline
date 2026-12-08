@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-07T08:55:07Z",
+ "searched": "2026-12-08T02:34:11Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,23 +8,20 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 21,
-  "items_opened": 2,
-  "offtopic": 0,
+  "results": 39,
+  "items_opened": 13,
+  "offtopic": 1,
   "rights": 0,
-  "size": 1,
+  "size": 6,
   "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 18,
-  "tif_header_ok": 2,
-  "tif_header_misses": [
-   "bshaer/fl/fl0900/fl0981/sheet/00001u.tif: HTTP 404"
-  ],
+  "other_collections": 19,
+  "tif_header_ok": 19,
   "targets_tried": 6
  },
- "next_target": 14,
+ "next_target": 20,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -335,7 +332,7 @@
      "width": 7931,
      "height": 5751,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "dixon, lawrence murray gottscho-schleisner, inc",
+     "author": "gottscho-schleisner, inc dixon, lawrence murray",
      "collection": "Gottscho-Schleisner Collection, Library of Congress",
      "date": "1941-01-01",
      "source_page": "http://www.loc.gov/item/2018739011/",
@@ -347,7 +344,7 @@
      "width": 7959,
      "height": 5745,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "dixon, lawrence murray gottscho-schleisner, inc",
+     "author": "gottscho-schleisner, inc dixon, lawrence murray",
      "collection": "Gottscho-Schleisner Collection, Library of Congress",
      "date": "1941-01-01",
      "source_page": "http://www.loc.gov/item/2018739009/",
@@ -1573,6 +1570,30 @@
    "city": "Miami",
    "era": "1913",
    "notes": "Added 2026-11-30: Miami Beach dining room, still trading. Current photographs not yet found.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Arnaud's",
+   "city": "New Orleans",
+   "era": "1918",
+   "notes": "Added 2026-12-07: French Quarter dining rooms and the French 75 bar, still trading.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Galatoire's",
+   "city": "New Orleans",
+   "era": "1905",
+   "notes": "Added 2026-12-07: Bourbon Street dining room, still trading.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Sardi's",
+   "city": "New York",
+   "era": "1921",
+   "notes": "Added 2026-12-07: Theatre District dining room with the caricature walls, still trading.",
    "candidates": [],
    "count": 0
   }

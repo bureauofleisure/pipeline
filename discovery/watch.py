@@ -164,6 +164,11 @@ def check():
         quality, fetch = _gate()
         if quality and cands:
             passed, why = [], {}
+            try:   # judge Dezeen photos on the recompressed copy the build will get, not the first-fetch original
+                from build_posts import prime_settled  # noqa: E402
+                prime_settled(cands[:12], fetcher=fetch)
+            except Exception as e:  # noqa: BLE001
+                print("watch: could not prime recompressing hosts:", e)
             for u in cands[:12]:
                 try:
                     img, _, _ = fetch(u)

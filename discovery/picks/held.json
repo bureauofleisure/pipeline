@@ -1,5 +1,5 @@
 {
- "about": "Picks viewed and validated but not yet batched. 2026-11-30: next free index 0054 (0049 to 0053 in batch 2026-W49). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
+ "about": "Picks viewed and validated but not yet batched. 2026-12-07: next free index 0057 (0054 to 0056 in batch 2026-W50; 0048 Bar Bardo rebatched there). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
  "posts": [],
  "candidates": [
   {
@@ -19,12 +19,16 @@
   {
    "place": "Love Thy Neighbor",
    "index": "0021",
-   "note": "Watch list READY again 2026-11-30, 4 PASS frames, but three are Dezeen and Peak took the batch's Dezeen slot (25% cap). Two of the four are a cocktail detail and a bathroom mirror; a fuller set from Aichan Mama would be better."
+   "note": "Watch list READY again 2026-11-30, 4 PASS frames, but three are Dezeen and Peak took the batch's Dezeen slot (25% cap). Two of the four are a cocktail detail and a bathroom mirror; a fuller set from Aichan Mama would be better. 2026-12-07: previewed again, same 4 PASS frames; two are a cocktail close-up and the washroom mirror, so still only two room shots. Not batched."
   },
   {
-   "place": "Bar Bardo",
-   "index": "0048",
-   "note": "2026-11-30 preview: 11 of 14 Dezeen frames PASS (bar room, back bar, table corner, DJ wall, tiled corridor). Benched in W48 on Dezeen serving lighter files at build time. Retry in a week with fewer Dezeen posts."
+   "place": "Arcane 17",
+   "city": "Paris",
+   "designer": "Bétyle Studio",
+   "credit": "Axel Aurejac",
+   "source_url": "https://www.dezeen.com/2026/10/06/arcane-17-restaurant-betyle-studio/",
+   "viewed": "2026-12-07",
+   "note": "Basque and Catalan restaurant in the Marais; 9 of 12 Dezeen frames PASS 2026-12-07 (bar with marquetry hood, dining room, street view, tables, corner). Held only because Bar Bardo took the batch's one Dezeen slot (25% cap in a 4-post batch). Use next week; look for Bétyle Studio's own page first. Frame stems col_0, col_10, col_2-1, col_4, col_8 are the strongest; preview again before listing."
   }
  ]
 }
