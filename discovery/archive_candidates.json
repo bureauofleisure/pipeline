@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-08T02:34:11Z",
+ "searched": "2026-12-08T19:04:48Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,21 +7,22 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 6,
-  "results": 39,
-  "items_opened": 13,
-  "offtopic": 1,
+  "searches": 5,
+  "results": 1,
+  "items_opened": 0,
+  "offtopic": 0,
   "rights": 0,
-  "size": 6,
+  "size": 0,
   "type": 0,
-  "errors": [],
+  "errors": [
+   "search Beverly Hills Hotel Polo Lounge: TimeoutError The read operation timed out"
+  ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 19,
-  "tif_header_ok": 19,
+  "other_collections": 1,
   "targets_tried": 6
  },
- "next_target": 20,
+ "next_target": 26,
  "targets": [
   {
    "place": "Rainbow Room",
