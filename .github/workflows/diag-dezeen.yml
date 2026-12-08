@@ -1,0 +1,15 @@
+name: Diag Dezeen CDN
+on:
+  push:
+    branches: [diag-dezeen]
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install pillow numpy
+      - run: python -u diag/dezeen.py
