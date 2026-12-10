@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-10T03:34:06Z",
+ "searched": "2026-12-10T23:29:32Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,20 +8,24 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 27,
-  "items_opened": 1,
-  "offtopic": 0,
+  "results": 149,
+  "items_opened": 38,
+  "offtopic": 6,
   "rights": 0,
-  "size": 0,
-  "type": 0,
+  "size": 16,
+  "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 26,
-  "tif_header_ok": 1,
+  "other_collections": 85,
+  "tif_header_ok": 52,
+  "tif_header_misses": [
+   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
+   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404"
+  ],
   "targets_tried": 6
  },
- "next_target": 38,
+ "next_target": 44,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -554,7 +558,7 @@
      "width": 4965,
      "height": 3968,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "hotel del coronado corporation san diego historical society coronado beach company borchers, perry e betts, mary beth goodman, barney wisley, phillip p tarr, jashina a rand, marvin woodward garden conservatory buckley, marcie alessio, john s lake, ronald j story, h l goodman trust giebner, robert c dolbeer & carson lumber company reid, james w spreckels, john d klein, william chinese seven companies reid, merrit historic american buildings survey babcock, elisha",
+     "author": "giebner, robert c reid, merrit goodman, barney dolbeer & carson lumber company betts, mary beth reid, james w rand, marvin coronado beach company hotel del coronado corporation historic american buildings survey san diego historical society klein, william story, h l alessio, john s goodman trust babcock, elisha chinese seven companies tarr, jashina a woodward garden conservatory lake, ronald j wisley, phillip p spreckels, john d borchers, perry e buckley, marcie",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ca0567/",
@@ -683,7 +687,7 @@
      "width": 3630,
      "height": 4970,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e jandoli, liz mccormick, brian historic american buildings survey",
+     "author": "mccormick, brian historic american buildings survey boucher, jack e jandoli, liz",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0036/",
@@ -707,7 +711,7 @@
      "width": 3625,
      "height": 4893,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "schlefer, marion k. boucher, jack e. mccormick, brian kliwinski, leonard jandoli, liz historic american buildings survey wininski, daniel peters, michael mccall, gregory mann & stern",
+     "author": "kliwinski, leonard jandoli, liz mccall, gregory schlefer, marion k. boucher, jack e. historic american buildings survey mann & stern peters, michael wininski, daniel mccormick, brian",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0031/",
@@ -1005,6 +1009,18 @@
      "provider": "Library of Congress"
     },
     {
+     "title": "Two of several classic neon signs in Tucson, Arizona, saved from destruction by preservationists and moved to a spot near Pima Community College",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/49400/49425u.tif",
+     "width": 8708,
+     "height": 9230,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018663143/",
+     "provider": "Library of Congress"
+    },
+    {
      "title": "Art deco-style sign for an unnamed hotel (at least on the sign) in Tucson, Arizona. It belongs to a vintage property that now (2018) is a Quality Inn property",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/49400/49407u.tif",
      "width": 6909,
@@ -1017,7 +1033,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 15
+   "count": 16
   },
   {
    "place": "Arizona Inn",
