@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-10T23:29:32Z",
+ "searched": "2026-12-11T15:45:36Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,25 +7,27 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 6,
-  "results": 149,
-  "items_opened": 38,
-  "offtopic": 6,
+  "searches": 5,
+  "results": 39,
+  "items_opened": 29,
+  "offtopic": 0,
   "rights": 0,
-  "size": 16,
+  "size": 2,
   "type": 1,
-  "errors": [],
+  "errors": [
+   "search El Tovar Hotel: TimeoutError The read operation timed out"
+  ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 85,
-  "tif_header_ok": 52,
+  "tif_header_ok": 29,
   "tif_header_misses": [
-   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
-   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404"
+   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404",
+   "vices/master/pnp/highsm/55100/55143u.tif: TimeoutError"
   ],
+  "other_collections": 7,
   "targets_tried": 6
  },
- "next_target": 44,
+ "next_target": 50,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1183,6 +1185,18 @@
      "provider": "Library of Congress"
     },
     {
+     "title": "Fountain at the Hermosa Inn, a secluded hotel, restaurant, and lounge or \"boutique hideaway\" in the words of its owners in Paradise Valley, a well-to-do town outside Phoenix, Arizona",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/53500/53530u.tif",
+     "width": 9050,
+     "height": 6949,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018701566/",
+     "provider": "Library of Congress"
+    },
+    {
      "title": "Entrance to the Hermosa Inn, a secluded hotel, restaurant, and lounge or \"boutique hideaway\" in the words of its owners in Paradise Valley, a well-to-do town outside Phoenix, Arizona",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/53500/53533u.tif",
      "width": 11067,
@@ -1279,7 +1293,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "place": "El Tovar Hotel",
@@ -1405,18 +1419,6 @@
      "provider": "Library of Congress"
     },
     {
-     "title": "The historic Gadsden Hotel, a Douglas, Arizona, landmark building near the Mexican border",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55143u.tif",
-     "width": 3536,
-     "height": 2745,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2018-01-01",
-     "source_page": "http://www.loc.gov/item/2018703131/",
-     "provider": "Library of Congress"
-    },
-    {
      "title": "Mural rendition of the historic Gadsden Hotel, outside the hotel in Douglas, Arizona, on the Mexican border",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55197u.tif",
      "width": 10966,
@@ -1441,7 +1443,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 4
+   "count": 3
   },
   {
    "place": "Marcus Whitman Hotel",
@@ -1508,9 +1510,21 @@
      "date": "2018-01-01",
      "source_page": "http://www.loc.gov/item/2018699201/",
      "provider": "Library of Congress"
+    },
+    {
+     "title": "Memorial Hall, the oldest and tallest building on the Whitman University campus in Walla Walla, Washington, was built in 1899",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/50900/50968u.tif",
+     "width": 8227,
+     "height": 8386,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018699170/",
+     "provider": "Library of Congress"
     }
    ],
-   "count": 5
+   "count": 6
   },
   {
    "place": "Casa Cody",
