@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-11T15:45:36Z",
+ "searched": "2026-12-12T09:54:20Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,27 +7,21 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 5,
-  "results": 39,
-  "items_opened": 29,
+  "searches": 6,
+  "results": 34,
+  "items_opened": 1,
   "offtopic": 0,
   "rights": 0,
-  "size": 2,
-  "type": 1,
-  "errors": [
-   "search El Tovar Hotel: TimeoutError The read operation timed out"
-  ],
+  "size": 0,
+  "type": 0,
+  "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "tif_header_ok": 29,
-  "tif_header_misses": [
-   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404",
-   "vices/master/pnp/highsm/55100/55143u.tif: TimeoutError"
-  ],
-  "other_collections": 7,
+  "other_collections": 33,
+  "tif_header_ok": 1,
   "targets_tried": 6
  },
- "next_target": 50,
+ "next_target": 56,
  "targets": [
   {
    "place": "Rainbow Room",
