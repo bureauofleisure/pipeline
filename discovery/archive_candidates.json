@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-13T04:51:20Z",
+ "searched": "2026-12-13T22:14:59Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,24 +7,26 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 3,
-  "results": 34,
+  "searches": 0,
+  "results": 0,
   "items_opened": 0,
   "offtopic": 0,
   "rights": 0,
   "size": 0,
   "type": 0,
   "errors": [
-   "search Arnaud's restaurant New Orleans: HTTPError HTTP Error 525: <none>",
-   "search Galatoire's New Orleans: HTTPError HTTP Error 525: <none>",
-   "search Sardi's restaurant New York: HTTPError HTTP Error 525: <none>"
+   "search Schrafft's restaurant: TimeoutError The read operation timed out",
+   "search Toffenetti restaurant Times Square: HTTPError HTTP Error 503: Service Unavailable",
+   "search Grand Central Oyster Bar interior: TimeoutError The read operation timed out",
+   "search Driskill Hotel lobby Austin: HTTPError HTTP Error 503: Service Unavailable",
+   "search Biltmore Hotel Coral Gables lobby: HTTPError HTTP Error 503: Service Unavailable",
+   "search Clifton's Cafeteria Los Angeles: HTTPError HTTP Error 503: Service Unavailable"
   ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 34,
   "targets_tried": 6
  },
- "next_target": 2,
+ "next_target": 8,
  "targets": [
   {
    "place": "Rainbow Room",
