@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-12T09:54:20Z",
+ "searched": "2026-12-13T04:51:20Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,21 +7,24 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 6,
+  "searches": 3,
   "results": 34,
-  "items_opened": 1,
+  "items_opened": 0,
   "offtopic": 0,
   "rights": 0,
   "size": 0,
   "type": 0,
-  "errors": [],
+  "errors": [
+   "search Arnaud's restaurant New Orleans: HTTPError HTTP Error 525: <none>",
+   "search Galatoire's New Orleans: HTTPError HTTP Error 525: <none>",
+   "search Sardi's restaurant New York: HTTPError HTTP Error 525: <none>"
+  ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 33,
-  "tif_header_ok": 1,
+  "other_collections": 34,
   "targets_tried": 6
  },
- "next_target": 56,
+ "next_target": 2,
  "targets": [
   {
    "place": "Rainbow Room",
