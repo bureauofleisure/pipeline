@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T14:19:19Z",
+  "checked": "2026-12-13T22:53:36Z",
   "sources": [
     {
       "name": "Dezeen interiors",
@@ -7,7 +7,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 13
+      "items": 12
     },
     {
       "name": "Dezeen hotels",
@@ -15,7 +15,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 12
+      "items": 11
     },
     {
       "name": "Dezeen bars",
@@ -31,7 +31,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 17
+      "items": 16
     },
     {
       "name": "Sight Unseen",
@@ -55,7 +55,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 14
+      "items": 16
     },
     {
       "name": "Architectural Digest",
@@ -143,7 +143,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 28
+      "items": 24
     },
     {
       "name": "Roman and Williams",
@@ -869,7 +869,7 @@
       "name": "Ruben Cabrera",
       "tier": 1,
       "category": "photographer",
-      "site": "error: URLError",
+      "site": 200,
       "feed": null,
       "items": 0
     },
