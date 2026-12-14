@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-14T00:21:15Z",
+ "searched": "2026-12-14T14:53:52Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,29 +7,27 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 1,
-  "results": 8,
-  "items_opened": 0,
-  "offtopic": 0,
+  "searches": 6,
+  "results": 39,
+  "items_opened": 11,
+  "offtopic": 1,
   "rights": 0,
-  "size": 1,
+  "size": 8,
   "type": 0,
-  "errors": [
-   "search Millennium Biltmore Hotel Los Angeles lobby: HTTPError HTTP Error 503: Service Unavailable",
-   "search Menger Hotel San Antonio: HTTPError HTTP Error 503: Service Unavailable",
-   "search Bemelmans Bar Carlyle: HTTPError HTTP Error 525: <none>",
-   "search Caffe Reggio interior: HTTPError HTTP Error 503: Service Unavailable",
-   "search Russian and Turkish Baths East Village: TimeoutError The read operation timed out"
-  ],
+  "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 7,
+  "other_collections": 19,
+  "tif_header_ok": 15,
   "tif_header_misses": [
-   "bshaer/fl/fl0900/fl0981/sheet/00001u.tif: HTTP 404"
+   "ter/pnp/gsc/5a23000/5a23500/5a23506u.tif: HTTP 525",
+   "ter/pnp/gsc/5a06000/5a06500/5a06572u.tif: HTTP 525",
+   "ter/pnp/gsc/5a06000/5a06500/5a06573u.tif: HTTP 525",
+   "ter/pnp/gsc/5a06000/5a06500/5a06571u.tif: TimeoutError"
   ],
   "targets_tried": 6
  },
- "next_target": 14,
+ "next_target": 20,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -313,7 +311,7 @@
      "width": 5755,
      "height": 4485,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "lapidus, morris gottscho-schleisner, inc",
+     "author": "gottscho-schleisner, inc lapidus, morris",
      "collection": "Gottscho-Schleisner Collection, Library of Congress",
      "date": "1955-01-01",
      "source_page": "http://www.loc.gov/item/2018727401/",
@@ -1626,6 +1624,38 @@
    "city": "New York",
    "era": "1921",
    "notes": "Added 2026-12-07: Theatre District dining room with the caricature walls, still trading.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Tam O'Shanter",
+   "city": "Los Angeles",
+   "era": "1922",
+   "notes": "Added 2026-12-14: Los Feliz Boulevard Scottish inn, still trading (Eater LA dining report 2026-12-09). Eater's three photos are not enough; look for a photographer's set or the restaurant's press page.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Little Palm Island",
+   "city": "Florida Keys",
+   "era": "1988",
+   "notes": "Added 2026-12-14: picked as 0057 from Joe Thomas's 2025 set (joethomasphoto.com/little-palm-island, 23 PASS frames). Remaining public-room frames could serve a second post later.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Formosa Cafe",
+   "city": "Los Angeles",
+   "era": "1939",
+   "notes": "Added 2026-12-14: West Hollywood bar in a 1902 Red Car trolley, restored 2019. Look for the restoration photographer's set first.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Cafe Carlyle",
+   "city": "New York",
+   "era": "1955",
+   "notes": "Added 2026-12-14: supper club in the Carlyle with Marcel Vertes murals, still trading. Look for Rosewood press photographs or a photographer's set.",
    "candidates": [],
    "count": 0
   }
