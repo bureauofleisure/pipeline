@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-08T02:34:11Z",
+ "searched": "2026-12-14T00:21:15Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,21 +7,29 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 6,
-  "results": 39,
-  "items_opened": 13,
-  "offtopic": 1,
+  "searches": 1,
+  "results": 8,
+  "items_opened": 0,
+  "offtopic": 0,
   "rights": 0,
-  "size": 6,
+  "size": 1,
   "type": 0,
-  "errors": [],
+  "errors": [
+   "search Millennium Biltmore Hotel Los Angeles lobby: HTTPError HTTP Error 503: Service Unavailable",
+   "search Menger Hotel San Antonio: HTTPError HTTP Error 503: Service Unavailable",
+   "search Bemelmans Bar Carlyle: HTTPError HTTP Error 525: <none>",
+   "search Caffe Reggio interior: HTTPError HTTP Error 503: Service Unavailable",
+   "search Russian and Turkish Baths East Village: TimeoutError The read operation timed out"
+  ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 19,
-  "tif_header_ok": 19,
+  "other_collections": 7,
+  "tif_header_misses": [
+   "bshaer/fl/fl0900/fl0981/sheet/00001u.tif: HTTP 404"
+  ],
   "targets_tried": 6
  },
- "next_target": 20,
+ "next_target": 14,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -554,7 +562,7 @@
      "width": 4965,
      "height": 3968,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "hotel del coronado corporation san diego historical society coronado beach company borchers, perry e betts, mary beth goodman, barney wisley, phillip p tarr, jashina a rand, marvin woodward garden conservatory buckley, marcie alessio, john s lake, ronald j story, h l goodman trust giebner, robert c dolbeer & carson lumber company reid, james w spreckels, john d klein, william chinese seven companies reid, merrit historic american buildings survey babcock, elisha",
+     "author": "giebner, robert c reid, merrit goodman, barney dolbeer & carson lumber company betts, mary beth reid, james w rand, marvin coronado beach company hotel del coronado corporation historic american buildings survey san diego historical society klein, william story, h l alessio, john s goodman trust babcock, elisha chinese seven companies tarr, jashina a woodward garden conservatory lake, ronald j wisley, phillip p spreckels, john d borchers, perry e buckley, marcie",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ca0567/",
@@ -683,7 +691,7 @@
      "width": 3630,
      "height": 4970,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e jandoli, liz mccormick, brian historic american buildings survey",
+     "author": "mccormick, brian historic american buildings survey boucher, jack e jandoli, liz",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0036/",
@@ -707,7 +715,7 @@
      "width": 3625,
      "height": 4893,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "schlefer, marion k. boucher, jack e. mccormick, brian kliwinski, leonard jandoli, liz historic american buildings survey wininski, daniel peters, michael mccall, gregory mann & stern",
+     "author": "kliwinski, leonard jandoli, liz mccall, gregory schlefer, marion k. boucher, jack e. historic american buildings survey mann & stern peters, michael wininski, daniel mccormick, brian",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0031/",
@@ -1005,6 +1013,18 @@
      "provider": "Library of Congress"
     },
     {
+     "title": "Two of several classic neon signs in Tucson, Arizona, saved from destruction by preservationists and moved to a spot near Pima Community College",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/49400/49425u.tif",
+     "width": 8708,
+     "height": 9230,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018663143/",
+     "provider": "Library of Congress"
+    },
+    {
      "title": "Art deco-style sign for an unnamed hotel (at least on the sign) in Tucson, Arizona. It belongs to a vintage property that now (2018) is a Quality Inn property",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/49400/49407u.tif",
      "width": 6909,
@@ -1017,7 +1037,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 15
+   "count": 16
   },
   {
    "place": "Arizona Inn",
@@ -1167,6 +1187,18 @@
      "provider": "Library of Congress"
     },
     {
+     "title": "Fountain at the Hermosa Inn, a secluded hotel, restaurant, and lounge or \"boutique hideaway\" in the words of its owners in Paradise Valley, a well-to-do town outside Phoenix, Arizona",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/53500/53530u.tif",
+     "width": 9050,
+     "height": 6949,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018701566/",
+     "provider": "Library of Congress"
+    },
+    {
      "title": "Entrance to the Hermosa Inn, a secluded hotel, restaurant, and lounge or \"boutique hideaway\" in the words of its owners in Paradise Valley, a well-to-do town outside Phoenix, Arizona",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/53500/53533u.tif",
      "width": 11067,
@@ -1263,7 +1295,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 10
+   "count": 11
   },
   {
    "place": "El Tovar Hotel",
@@ -1389,18 +1421,6 @@
      "provider": "Library of Congress"
     },
     {
-     "title": "The historic Gadsden Hotel, a Douglas, Arizona, landmark building near the Mexican border",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55143u.tif",
-     "width": 3536,
-     "height": 2745,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2018-01-01",
-     "source_page": "http://www.loc.gov/item/2018703131/",
-     "provider": "Library of Congress"
-    },
-    {
      "title": "Mural rendition of the historic Gadsden Hotel, outside the hotel in Douglas, Arizona, on the Mexican border",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55197u.tif",
      "width": 10966,
@@ -1425,7 +1445,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 4
+   "count": 3
   },
   {
    "place": "Marcus Whitman Hotel",
@@ -1492,9 +1512,21 @@
      "date": "2018-01-01",
      "source_page": "http://www.loc.gov/item/2018699201/",
      "provider": "Library of Congress"
+    },
+    {
+     "title": "Memorial Hall, the oldest and tallest building on the Whitman University campus in Walla Walla, Washington, was built in 1899",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/50900/50968u.tif",
+     "width": 8227,
+     "height": 8386,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018699170/",
+     "provider": "Library of Congress"
     }
    ],
-   "count": 5
+   "count": 6
   },
   {
    "place": "Casa Cody",

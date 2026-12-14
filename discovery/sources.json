@@ -3292,6 +3292,78 @@
    "auto": true,
    "platform": "wordpress",
    "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-06."
+  },
+  {
+   "name": "Matthieu Salvaing",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.matthieusalvaing.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "cargo",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-14."
+  },
+  {
+   "name": "Camila Falquez",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.camilafalquez.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-14."
+  },
+  {
+   "name": "Binyan Studios",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.binyanstudios.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-14."
+  },
+  {
+   "name": "Sacha Maric",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.sachamaric.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-14."
+  },
+  {
+   "name": "Colin Clark",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.colinclarkphoto.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "squarespace",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-14."
+  },
+  {
+   "name": "Ken Fulk",
+   "category": "studio",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.kenfulk.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 2 credit(s) in the harvest, 2026-12-14."
   }
  ]
 }
