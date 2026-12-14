@@ -1,128 +1,2324 @@
 {
  "sets": [
   {
-   "id": "bardo-settled",
+   "id": "arcane-17",
    "photos": [
     {
      "n": 1,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_15.jpg",
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_0.jpg",
      "ok": true,
      "width": 2364,
-     "height": 3547,
-     "bytes": 809910,
+     "height": 3168,
+     "bytes": 1075588,
      "format": "JPEG",
      "settled": true,
-     "gate": "FAIL: compression artifacts (blockiness 1.50)"
+     "gate": "PASS"
     },
     {
      "n": 2,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_5-1.jpg",
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_2-1.jpg",
      "ok": true,
      "width": 2364,
-     "height": 3152,
-     "bytes": 622486,
+     "height": 1764,
+     "bytes": 650590,
      "format": "JPEG",
      "settled": true,
-     "gate": "FAIL: compression artifacts (blockiness 1.53)"
+     "gate": "PASS"
     },
     {
      "n": 3,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_7-1.jpg",
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_2.jpg",
      "ok": true,
      "width": 2364,
-     "height": 3544,
-     "bytes": 692032,
+     "height": 1764,
+     "bytes": 650590,
      "format": "JPEG",
      "settled": true,
-     "gate": "FAIL: compression artifacts (blockiness 1.45)"
+     "gate": "PASS"
     },
     {
      "n": 4,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_19.jpg",
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_3.jpg",
      "ok": true,
      "width": 2364,
-     "height": 3547,
-     "bytes": 774446,
+     "height": 3546,
+     "bytes": 1422171,
      "format": "JPEG",
      "settled": true,
-     "gate": "FAIL: compression artifacts (blockiness 1.50)"
+     "gate": "PASS"
     },
     {
      "n": 5,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_12.jpg",
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_5.jpg",
      "ok": true,
      "width": 2364,
-     "height": 3547,
-     "bytes": 1086811,
+     "height": 3546,
+     "bytes": 1229607,
      "format": "JPEG",
      "settled": true,
      "gate": "PASS"
     },
     {
      "n": 6,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_11.jpg",
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_7.jpg",
      "ok": true,
      "width": 2364,
-     "height": 3547,
-     "bytes": 1286742,
+     "height": 3546,
+     "bytes": 1603625,
      "format": "JPEG",
      "settled": true,
      "gate": "PASS"
     },
     {
      "n": 7,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_4.jpg",
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_8.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 1096163,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.37)"
+    },
+    {
+     "n": 8,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_9.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3168,
+     "bytes": 839068,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_12.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 1269639,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 10,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_13.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3168,
+     "bytes": 923215,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.36)"
+    }
+   ],
+   "sheets": [
+    "arcane-17-1.jpg",
+    "arcane-17-2.jpg"
+   ]
+  },
+  {
+   "id": "oscuro-ramen",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_0.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 800657,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.48)"
+    },
+    {
+     "n": 2,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_1.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 815149,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.57)"
+    },
+    {
+     "n": 3,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_2.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 732215,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.63)"
+    },
+    {
+     "n": 4,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_3.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 795628,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.56)"
+    },
+    {
+     "n": 5,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_4.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 833378,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.56)"
+    },
+    {
+     "n": 6,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_5.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 939805,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.47)"
+    },
+    {
+     "n": 7,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_6.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 1041934,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.35)"
+    },
+    {
+     "n": 8,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_7.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 768826,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.44)"
+    },
+    {
+     "n": 9,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_8.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 792387,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.45)"
+    },
+    {
+     "n": 10,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_9.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1577,
+     "bytes": 439163,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_10.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 808167,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.45)"
+    },
+    {
+     "n": 12,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_11.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 800224,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.52)"
+    },
+    {
+     "n": 13,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_12.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 711974,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.50)"
+    },
+    {
+     "n": 14,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_13.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 735957,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.62)"
+    },
+    {
+     "n": 15,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_14.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1577,
+     "bytes": 366580,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 16,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_15.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 1110044,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.56)"
+    },
+    {
+     "n": 17,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_16.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 1384775,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.38)"
+    },
+    {
+     "n": 18,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_17.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1577,
+     "bytes": 435511,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 19,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_18.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1577,
+     "bytes": 398043,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 20,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_19.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 1085833,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.49)"
+    },
+    {
+     "n": 21,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_20.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 1451842,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.42)"
+    },
+    {
+     "n": 22,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_21.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 1107960,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.51)"
+    },
+    {
+     "n": 23,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_22.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 861149,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.39)"
+    },
+    {
+     "n": 24,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_23.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 795089,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.45)"
+    },
+    {
+     "n": 25,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_24.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 790414,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.46)"
+    },
+    {
+     "n": 26,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_25.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 795888,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.47)"
+    },
+    {
+     "n": 27,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_26.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 844382,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.42)"
+    },
+    {
+     "n": 28,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_27.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 783228,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.40)"
+    },
+    {
+     "n": 29,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_28.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 804686,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.39)"
+    },
+    {
+     "n": 30,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_29.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 772721,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.40)"
+    },
+    {
+     "n": 31,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_30.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 867877,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.35)"
+    },
+    {
+     "n": 32,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_31.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 972186,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 33,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_34.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 1014695,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 34,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_35.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 1365020,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.40)"
+    },
+    {
+     "n": 35,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_37.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1577,
+     "bytes": 824133,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 36,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_39.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3544,
+     "bytes": 956206,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.52)"
+    },
+    {
+     "n": 37,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_40.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1576,
+     "bytes": 388602,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: grade HOLD: brightness"
+    }
+   ],
+   "sheets": [
+    "oscuro-ramen-1.jpg",
+    "oscuro-ramen-2.jpg",
+    "oscuro-ramen-3.jpg",
+    "oscuro-ramen-4.jpg",
+    "oscuro-ramen-5.jpg",
+    "oscuro-ramen-6.jpg",
+    "oscuro-ramen-7.jpg"
+   ]
+  },
+  {
+   "id": "libreria-valladolid",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_0.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1578,
+     "bytes": 284865,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 2,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_1.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1578,
+     "bytes": 293049,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 3,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_2.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3542,
+     "bytes": 652068,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.47)"
+    },
+    {
+     "n": 4,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_3.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1578,
+     "bytes": 353752,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 5,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_4.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1578,
+     "bytes": 357299,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: too soft (sharpness 53, need 60)"
+    },
+    {
+     "n": 6,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_5.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3542,
+     "bytes": 736050,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.51)"
+    },
+    {
+     "n": 7,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_6.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1578,
+     "bytes": 548464,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 8,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_7.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1578,
+     "bytes": 535543,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 9,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_8.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3542,
+     "bytes": 950674,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.59)"
+    },
+    {
+     "n": 10,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_9.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3542,
+     "bytes": 1203818,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_10.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3542,
+     "bytes": 864896,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.44)"
+    },
+    {
+     "n": 12,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_11.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3542,
+     "bytes": 904956,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_12.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 1124922,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.45)"
+    },
+    {
+     "n": 14,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_13.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3545,
+     "bytes": 1106861,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.42)"
+    },
+    {
+     "n": 15,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_14.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3545,
+     "bytes": 1115502,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.39)"
+    },
+    {
+     "n": 16,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_15.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 1273950,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.49)"
+    },
+    {
+     "n": 17,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_16.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3545,
+     "bytes": 1199559,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.38)"
+    },
+    {
+     "n": 18,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_17.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1578,
+     "bytes": 400905,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 19,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_18.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3545,
+     "bytes": 731060,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.46)"
+    },
+    {
+     "n": 20,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_19.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 1404730,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.41)"
+    },
+    {
+     "n": 21,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_20.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3545,
+     "bytes": 808638,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.58)"
+    },
+    {
+     "n": 22,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_21.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 1367835,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.47)"
+    },
+    {
+     "n": 23,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_22.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3545,
+     "bytes": 1107068,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.47)"
+    },
+    {
+     "n": 24,
+     "url": "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_23.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3545,
+     "bytes": 916470,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.53)"
+    }
+   ],
+   "sheets": [
+    "libreria-valladolid-1.jpg",
+    "libreria-valladolid-2.jpg",
+    "libreria-valladolid-3.jpg",
+    "libreria-valladolid-4.jpg"
+   ]
+  },
+  {
+   "id": "damajuana",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_0.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 1574,
+     "bytes": 245608,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.39)"
+    },
+    {
+     "n": 2,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_1.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 471952,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.71)"
+    },
+    {
+     "n": 3,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_2.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3604,
+     "bytes": 594506,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.50)"
+    },
+    {
+     "n": 4,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_3.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 749893,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.45)"
+    },
+    {
+     "n": 5,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_4.jpg",
      "ok": true,
      "width": 2364,
      "height": 3547,
-     "bytes": 872950,
+     "bytes": 539587,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.54)"
+    },
+    {
+     "n": 6,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_5.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3547,
+     "bytes": 714187,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.47)"
+    },
+    {
+     "n": 7,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_6.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 754335,
      "format": "JPEG",
      "settled": true,
      "gate": "PASS"
     },
     {
      "n": 8,
-     "url": "https://static-2026.dezeen.com/uploads/2026/10/bar-bardo-nm3-milan-cocktail-listening-bar-interior_dezeen_2364_col_3-1.jpg",
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_7.jpg",
      "ok": true,
      "width": 2364,
      "height": 3544,
-     "bytes": 704055,
+     "bytes": 672896,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.51)"
+    },
+    {
+     "n": 9,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_8.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3550,
+     "bytes": 597316,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.53)"
+    },
+    {
+     "n": 10,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_9.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 2582,
+     "bytes": 425915,
      "format": "JPEG",
      "settled": true,
      "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_10.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 521100,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.62)"
+    },
+    {
+     "n": 12,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_11.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3583,
+     "bytes": 479056,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.44)"
+    },
+    {
+     "n": 13,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_12.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3566,
+     "bytes": 752426,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "PASS"
+    },
+    {
+     "n": 14,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_13.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3569,
+     "bytes": 497288,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.55)"
+    },
+    {
+     "n": 15,
+     "url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca_dezeen_2364_col_14.jpg",
+     "ok": true,
+     "width": 2364,
+     "height": 3546,
+     "bytes": 807018,
+     "format": "JPEG",
+     "settled": true,
+     "gate": "FAIL: compression artifacts (blockiness 1.42)"
     }
    ],
    "sheets": [
-    "bardo-settled-1.jpg",
-    "bardo-settled-2.jpg"
+    "damajuana-1.jpg",
+    "damajuana-2.jpg",
+    "damajuana-3.jpg"
    ]
   },
   {
-   "id": "control-commodore",
+   "id": "il-brutto",
    "photos": [
     {
      "n": 1,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_MansionLivingRoomOverall_DF-1.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Il-Brutto.jpg",
      "ok": true,
-     "width": 1676,
-     "height": 1500,
-     "bytes": 274362,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1141436,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
      "n": 2,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/CommodorePerryEstate_Library2_CD-scaled.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/Il-Brutto-2-2-scaled.jpg",
      "ok": true,
-     "width": 2700,
-     "height": 3600,
-     "bytes": 1433956,
+     "width": 2560,
+     "height": 1472,
+     "bytes": 529720,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 3,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/il-brutto-2-1-scaled.jpg",
+     "ok": true,
+     "width": 2560,
+     "height": 1472,
+     "bytes": 441762,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/il-brutto-4-1-scaled.jpg",
+     "ok": true,
+     "width": 2560,
+     "height": 1801,
+     "bytes": 610310,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/il-brutto-5-1-scaled.jpg",
+     "ok": true,
+     "width": 2560,
+     "height": 2014,
+     "bytes": 644101,
      "format": "JPEG",
      "gate": "PASS"
     }
    ],
    "sheets": [
-    "control-commodore-1.jpg"
+    "il-brutto-1.jpg"
+   ]
+  },
+  {
+   "id": "la-matta",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/la-matta-1-1.jpg",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 571471,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/la-matta-2-1.jpg",
+     "ok": true,
+     "width": 2500,
+     "height": 1731,
+     "bytes": 569932,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 3,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/la-matta-3-1.jpg",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 269216,
+     "format": "JPEG",
+     "gate": "FAIL: too soft (sharpness 45, need 60)"
+    },
+    {
+     "n": 4,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/la-matta-4-1.jpg",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 308324,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/la-matta-6-1.jpg",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 591325,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "la-matta-1.jpg"
+   ]
+  },
+  {
+   "id": "madeline",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://roseinkworkshop.com/wp-content/uploads/2021/02/madeline-timber-room-01.jpg",
+     "ok": true,
+     "width": 2000,
+     "height": 1333,
+     "bytes": 373610,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://roseinkworkshop.com/wp-content/uploads/2021/02/madeline-timber-room-02.jpg",
+     "ok": true,
+     "width": 2000,
+     "height": 1333,
+     "bytes": 427852,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://roseinkworkshop.com/wp-content/uploads/2021/02/madeline-timber-room-03.jpg",
+     "ok": true,
+     "width": 2000,
+     "height": 1333,
+     "bytes": 378240,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://roseinkworkshop.com/wp-content/uploads/2021/02/madeline-timber-room-04.jpg",
+     "ok": true,
+     "width": 2000,
+     "height": 1333,
+     "bytes": 472647,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://roseinkworkshop.com/wp-content/uploads/2021/02/madeline-timber-room-05.jpg",
+     "ok": true,
+     "width": 2000,
+     "height": 1333,
+     "bytes": 316425,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://roseinkworkshop.com/wp-content/uploads/2021/02/madeline-timber-room-06.jpg",
+     "ok": true,
+     "width": 2000,
+     "height": 1333,
+     "bytes": 433896,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
+    },
+    {
+     "n": 7,
+     "url": "https://roseinkworkshop.com/wp-content/uploads/2021/02/madeline-timber-room-07.jpg",
+     "ok": true,
+     "width": 2000,
+     "height": 1333,
+     "bytes": 254445,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
+    },
+    {
+     "n": 8,
+     "url": "https://roseinkworkshop.com/wp-content/uploads/2021/02/madeline-timber-room-08.jpg",
+     "ok": true,
+     "width": 2000,
+     "height": 1333,
+     "bytes": 404277,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "madeline-1.jpg",
+    "madeline-2.jpg"
+   ]
+  },
+  {
+   "id": "bulzzano",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/610b202b97d8fe221fe4f7eb/745fa428-42a4-41b5-9a73-840cbf8e4e2c/CasaHayam%2871de121%29.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1726848,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "bulzzano-1.jpg"
+   ]
+  },
+  {
+   "id": "los-feliz-colonial",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/6CxrHSFXjYOuQ9A8pPfw1u/f85b07df97c19aad26d97ae39858aae4/LosFelizSpanishColonial_8.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 708826,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/7Go5mOfMgrqBvebd8FAWhI/87230ec1bb0e5fdc942c13a35c49b45c/LosFelizSpanishColonial_2.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 664194,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/kQSNWVIt7j7zzmiDQIgDw/6295a81b1f35f835c385e40d30215add/LosFelizSpanishColonial.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 717496,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/zuPmQjpvRMpZzWzznOhh7/51fe03e31b4cb30ea58a5a1c860c3d5c/LosFelizSpanishColonial_3.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 422577,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "los-feliz-colonial-1.jpg"
+   ]
+  },
+  {
+   "id": "bh-spanish-colonial",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/1JVyd9hPrcbBOFvGjIh8ok/dfa58dc703e0e84c8b3cdb1ade7b97d7/BeverlyHillsSpanishColonial_13.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 571900,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/2FfZPfzHARDXqcuHPsFYwV/7c6df19e8948eb88cae56ec765cefc91/BeverlyHillsSpanishColonial_1.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 1116484,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/4es84PJxMI9bmqeMeEzGh2/a939b991f3866726387850e08151bd20/BeverlyHillsSpanishColonial_16.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 712688,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/4sHZjm5KkYPJeJgMJ4qUCA/e4329ee36ccb2dea80da71b62904bf4d/BeverlyHillsSpanishColonial_14.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 900,
+     "height": 1200,
+     "bytes": 297143,
+     "format": "JPEG",
+     "gate": "FAIL: too small (900x1125 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/5A14nV6P52wYm0zWAB6Ta3/e51258e6aacafc76307ed280ad17cd52/BeverlyHillsSpanishColonial_9.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 968427,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/5v5u8lRqe9IbjMJtjxPbFb/5f911b93217badfbeea07244cd1e93ea/BeverlyHillsSpanishColonial_2.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 702020,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 7,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/6IapCEwKoW1z5YyxBgLccj/f4e4832cc9ce487cae23ea6caad971c5/BeverlyHillsSpanishColonial_8.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 770237,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 8,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/6eggdHHM0S0QYIEO7jCOAI/9318ce98cdd69b8617c299b0eeacb315/BeverlyHillsSpanishColonial_5.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 732008,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 9,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/70fZVtEX33Ec6tNGKkRpX/0b70e1dba6ae54cfd72b518317ca5cf2/BeverlyHillsSpanishColonial_5.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 732008,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 10,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/9z7auyTF8h0XmYxt727fS/6cea1d509453995cec93dddb111b9b78/BeverlyHillsSpanishColonial_6.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 533252,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 11,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/AqmOU7uehHQEMItmQbg9o/77e3c868754040b2b861a121032624c1/BeverlyHillsSpanishColonial_4.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 653128,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    },
+    {
+     "n": 12,
+     "url": "https://images.ctfassets.net/k1tan84lsd0d/OvDlR4DAz04MFnkxJt62R/17223becd55ce7396d9a80aad61643af/BeverlyHillsSpanishColonial_15.jpg?w=2500&fm=jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 1200,
+     "bytes": 483127,
+     "format": "JPEG",
+     "gate": "FAIL: too small (960x1200 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "bh-spanish-colonial-1.jpg",
+    "bh-spanish-colonial-2.jpg"
+   ]
+  },
+  {
+   "id": "waldorf-ny",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910821210-6DM8NJGGAVDZZW3MNJS6/WANY-ModelRooms-112024-JoeThomas-v4-1.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 362039,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910821271-JL7V211JP1O7B6V2373Z/WANY-ModelRooms-112024-JoeThomas-v4-2.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 353825,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910823358-6H9OFBH9S7M7QP9PJVU9/WANY-ModelRooms-112024-JoeThomas-v4-3.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 354025,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910823894-877CADCXIORQ2X2DBF8I/WANY-ModelRooms-112024-JoeThomas-v4-5.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 392422,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910825100-HTBNBUKQQG8SLZWNGTRK/WANY-ModelRooms-112024-JoeThomas-v4-6.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1362,
+     "bytes": 313487,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910825568-P2UTTI5A8IA4Z9ZFLHFQ/WANY-ModelRooms-112024-JoeThomas-v4-7.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1366,
+     "bytes": 228720,
+     "format": "JPEG",
+     "gate": "FAIL: too soft (sharpness 30, need 60)"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910826795-39KW206DO6CHF1RW1OUI/WANY-ModelRooms-112024-JoeThomas-v4-8.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 465426,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910827487-6QQ5FDGK7VR0OR3614IE/WANY-ModelRooms-112024-JoeThomas-v4-9.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1364,
+     "bytes": 301317,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910828416-JIMNDMVZYWPJP48HWAYK/WANY-ModelRooms-112024-JoeThomas-v4-10.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 287876,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910835651-38NEKOZGEP0OG9WUKHEI/WANY-ModelRooms-112024-JoeThomas-v4-11.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 409687,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910838610-ENA5K3KRUUWCC5SJPU6H/WANY-ModelRooms-112024-JoeThomas-v4-14.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1366,
+     "bytes": 561952,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910839632-B2ADWGE82CU32Y3EHK73/WANY-ModelRooms-112024-JoeThomas-v4-15.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 433265,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910840428-CXA742RWQX95XKKSY8N9/WANY-ModelRooms-112024-JoeThomas-v4-16.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1366,
+     "bytes": 331802,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910841376-C364RD7UAQRGMW696DSW/WANY-ModelRooms-112024-JoeThomas-v4-17.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1367,
+     "bytes": 341072,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 15,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910842946-0MFL5QNG1DUX2FEZFKFI/WANY-ModelRooms-112024-JoeThomas-v4-20.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1366,
+     "bytes": 314645,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 16,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910844020-30MSLTRL560W9OJ5DOKQ/WANY-ModelRooms-112024-JoeThomas-v4-22.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 432473,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 17,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910846786-HG2R3WNL7A61XOQ4D73F/WANY-ModelRooms-112024-JoeThomas-v4-24.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 316790,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 18,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1734910847025-P1TCSBIX3N98JM8T1E1R/WANY-ModelRooms-112024-JoeThomas-v4-23.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 829589,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "waldorf-ny-1.jpg",
+    "waldorf-ny-2.jpg",
+    "waldorf-ny-3.jpg"
+   ]
+  },
+  {
+   "id": "little-palm",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851117640-G8PLTK58N24OI6YQC379/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-1.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1196534,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851117711-TOZXNKW4NM8FM4R6FWUK/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-2.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1241616,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851120695-0DIN0EBDWNM0W5P143KH/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-3.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 664271,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851121733-PEJGBVI0RCRWAQF6VEOR/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-4.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 986279,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851124025-A5MHY47A8PIRDTLACNLO/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-5.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 728168,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851125464-C9GMPI7JZ9T0PQADH4I5/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-6.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 966239,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851127544-773EEVPLI8CAPQH7NFNL/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-7.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1050337,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851129305-GZB2QIBN2O84OCV1BS62/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-8.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1878686,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851131299-9WKEY3O2MJEH9XVBDRHA/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-9.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1148636,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851132449-QHTXPEST927WGLYNS26E/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-10.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1234359,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851135001-NMTF7SDD6PGZR0QN3QHB/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-11.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1574991,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851135854-YCWPM1HA0W8X14WKDL0D/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-12.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 902298,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851138987-VOYLX2QP3HFL5OVBMDNF/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-13.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 782152,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851139112-90E5RDUUYM63SBGO8DOU/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-14.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 668085,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 15,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851143171-KP94G94X2K1J2F0TYM0P/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-15.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 779179,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 16,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851143630-G69W0YS42H75LLP8UR34/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-16.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1666,
+     "bytes": 854673,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 17,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851146717-RXSVRYGLF3X0IARU673V/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-17.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 925345,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 18,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851147693-PVN5L7B86N4T2I4OD8WV/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-18.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 994117,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 19,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851151290-YAUZ3E4159CEUVOLSPPY/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-20.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3500,
+     "bytes": 1936610,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 20,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851153770-ZKKDX7KBCY2Z1M7L02T9/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-21.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 835148,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 21,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851154494-LEHWQDGVQZZWX4TJ9VYH/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-22.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 606690,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 22,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851157476-N53BVZJEAEC1TBJGZM8J/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-23.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 878643,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 23,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851158027-ZB06ALRVH7X1SJ7CA3KP/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-24.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 756509,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 24,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851161159-AOPG7UNWE2O3KRH6RZFX/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-25.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1670,
+     "bytes": 727064,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 25,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851162020-8RG5M1L230O8IFIA5LEU/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-26.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1666,
+     "bytes": 1048538,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 26,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851164623-7LQ7EGWYR58G0G1U706E/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-27.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1666,
+     "bytes": 944355,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 27,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851165605-F77B8BIALR4UQHDA11GG/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-28.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 703008,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 28,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759851166998-JMS6CMJ3W4IAZ7FFH2ZM/Little-Palm-Island-Joe-Thomas-Photography-Hospitality-Architecture-29.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 614061,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    }
+   ],
+   "sheets": [
+    "little-palm-1.jpg",
+    "little-palm-2.jpg",
+    "little-palm-3.jpg",
+    "little-palm-4.jpg",
+    "little-palm-5.jpg"
+   ]
+  },
+  {
+   "id": "veronika",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047817861-WC12NT8AM99DENJDZJUR/Veronika-Joe-Thoams-Photographer-NewYork-1.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 1083751,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047818058-XD77BP9MHMPRARR4PPD0/Veronika-Joe-Thoams-Photographer-NewYork-2.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 1184725,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047825498-9PQPCB2I30FQNQPX4SIZ/Veronika-Joe-Thoams-Photographer-NewYork-5.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 721104,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047827167-C0HQM8O4EFRJ4DP3JTIB/Veronika-Joe-Thoams-Photographer-NewYork-7.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 750559,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047827432-4QI1O0BYEFUHWGWLU7HN/Veronika-Joe-Thoams-Photographer-NewYork-8.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 881311,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047829459-FXVCBYB9AEYIS4YDH1D0/Veronika-Joe-Thoams-Photographer-NewYork-9.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1666,
+     "bytes": 805445,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047829929-1GNN1N08P4UUK04822U6/Veronika-Joe-Thoams-Photographer-NewYork-10.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 1267361,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047831235-HS2SUDKASXAK2HL8L04P/Veronika-Joe-Thoams-Photographer-NewYork-11.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1189849,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047832433-4NHM67S5LQFA7KYE7W7V/Veronika-Joe-Thoams-Photographer-NewYork-14.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1604524,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047833699-A2LGEAQMIWF7YPC5YR5N/Veronika-Joe-Thoams-Photographer-NewYork-16.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1609451,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047835215-2HI2NABGRSNCJB3C2COT/Veronika-Joe-Thoams-Photographer-NewYork-17.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 1399120,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047836432-PQC3WAIWUEQD55G2H13J/Veronika-Joe-Thoams-Photographer-NewYork-18.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1774732,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047836899-P11VILWTIUZQCN8AZQJ1/Veronika-Joe-Thoams-Photographer-NewYork-22.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 768262,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047838582-1GC1O23KGKGE1QWEN16T/Veronika-Joe-Thoams-Photographer-NewYork-23.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3500,
+     "bytes": 1387460,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 15,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047838669-H5M56K1H5HTOZKONUZP9/Veronika-Joe-Thoams-Photographer-NewYork-25.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 864963,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.49)"
+    },
+    {
+     "n": 16,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047840734-D6LD78NBIDLOGA1M50RH/Veronika-Joe-Thoams-Photographer-NewYork-28.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1072335,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 17,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662047840829-UDFRCVLNCX5VMF77EH33/Veronika-Joe-Thoams-Photographer-NewYork-27.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3750,
+     "bytes": 1389871,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "veronika-1.jpg",
+    "veronika-2.jpg",
+    "veronika-3.jpg"
+   ]
+  },
+  {
+   "id": "chatwal-lodge",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055682102-BSPPSUSRZ0I3ZF273YEZ/ChatwalLodge-JoeThomas-062022-3.jpeg?format=2500w",
+     "ok": true,
+     "width": 2400,
+     "height": 3000,
+     "bytes": 1507628,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055685316-GUZUVCGJI85PMGIH8GCE/ChatwalLodge-JoeThomas-062022-2.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 561085,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055686780-MYF9VYYP50V2AUM94BYQ/ChatwalLodge-JoeThomas-062022-7.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 696582,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055689040-3C48OTDW3DPWHNQ4QPFK/ChatwalLodge-JoeThomas-062022-10.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 446733,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055692062-NL1IQF7FD1054GVQT1JZ/ChatwalLodge-JoeThomas-062022-18.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1445403,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055692471-I43ZO7C29EA01QUQSJN4/ChatwalLodge-JoeThomas-062022-21.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1426552,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055695318-SR7XA05STXX6V4E0WK9T/ChatwalLodge-JoeThomas-062022-22.jpeg?format=2500w",
+     "ok": true,
+     "width": 2000,
+     "height": 3000,
+     "bytes": 2137050,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055696015-T3D28ZO7N1F3H5X0XYON/ChatwalLodge-JoeThomas-062022-24.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1701538,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055698595-93QECNXJY578IW0FUSZG/ChatwalLodge-JoeThomas-062022-26.jpeg?format=2500w",
+     "ok": true,
+     "width": 2000,
+     "height": 3000,
+     "bytes": 1353580,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055699921-WHFOL5OWBF8HOW38ME52/ChatwalLodge-JoeThomas-062022-27.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 516015,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055700090-JB692I9V364WCUJOL72V/ChatwalLodge-JoeThomas-062022-49.jpeg?format=2500w",
+     "ok": true,
+     "width": 2400,
+     "height": 3000,
+     "bytes": 660536,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 2.00)"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055701652-HAJYH7UQVV74JQRR1HGV/ChatwalLodge-JoeThomas-062022-51.jpeg?format=2500w",
+     "ok": true,
+     "width": 2400,
+     "height": 3000,
+     "bytes": 999889,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055702360-0958REFFES123RCPJDLA/ChatwalLodge-JoeThomas-062022-56.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1071344,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055704447-YM8WMGQEA3GPIEYJ5J4G/ChatwalLodge-JoeThomas-062022-57.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1425256,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 15,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055704513-S8W8JCMTRMSNRJP9HGON/ChatwalLodge-JoeThomas-062022-63.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 805275,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 16,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662056193198-5RSM0H3JJ8M80QCQGM2M/ChatwalLodge-JoeThomas-062022-52.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 648811,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "chatwal-lodge-1.jpg",
+    "chatwal-lodge-2.jpg",
+    "chatwal-lodge-3.jpg"
+   ]
+  },
+  {
+   "id": "harbour-club",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173235375-67VM4Y91A4GAGJJO54ON/HarbourClub-202410-JoeThomas-13.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 520529,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173235382-6FE7HLNGODIHEYIQQ0EG/HarbourClub-202410-JoeThomas-14.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1366,
+     "bytes": 514041,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173237731-J7TL62YOD2U7R00JMNO6/HarbourClub-202410-JoeThomas-15.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1366,
+     "bytes": 437868,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173238390-JC1LYU7WP4LXO6C6MOVX/HarbourClub-202410-JoeThomas-18.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1366,
+     "bytes": 605206,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173239486-TOEJUXTOKC3P7BV3797Z/HarbourClub-202410-JoeThomas-19.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 560032,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173242532-MHEYL01Y6CF5G8S8SWP4/HarbourClub-202410-JoeThomas-22.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 568156,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173248358-RWKJ3HVKXKNYT0GYQ7KV/HarbourClub-202410-JoeThomas-26.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1366,
+     "bytes": 425183,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173249795-LC8C3FM4OL95N6F2XANM/HarbourClub-202410-JoeThomas-21.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 2560,
+     "bytes": 1116161,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173252954-GKD9185GAY6BXOCGWGVE/HarbourClub-202410-JoeThomas-29.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 3072,
+     "bytes": 1329448,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "harbour-club-1.jpg",
+    "harbour-club-2.jpg"
    ]
   }
  ]
