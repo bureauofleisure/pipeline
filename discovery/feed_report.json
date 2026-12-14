@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T22:53:36Z",
+  "checked": "2026-12-14T14:22:06Z",
   "sources": [
     {
       "name": "Dezeen interiors",
@@ -55,7 +55,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 16
+      "items": 15
     },
     {
       "name": "Architectural Digest",
@@ -1453,7 +1453,7 @@
       "name": "Rockwell Group",
       "tier": 1,
       "category": "studio",
-      "site": "error: HTTPError",
+      "site": 200,
       "feed": null,
       "items": 0
     },
@@ -2037,7 +2037,7 @@
       "name": "domestic design",
       "tier": 1,
       "category": "studio",
-      "site": 200,
+      "site": "error: TimeoutError",
       "feed": null,
       "items": 0
     },
@@ -2147,6 +2147,54 @@
     },
     {
       "name": "Rose Ink Workshop",
+      "tier": 1,
+      "category": "studio",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Matthieu Salvaing",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Camila Falquez",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Binyan Studios",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Sacha Maric",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Colin Clark",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Ken Fulk",
       "tier": 1,
       "category": "studio",
       "site": 200,
