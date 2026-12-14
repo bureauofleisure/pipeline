@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-13T22:14:59Z",
+ "searched": "2026-12-14T00:21:15Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,26 +7,29 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 0,
-  "results": 0,
+  "searches": 1,
+  "results": 8,
   "items_opened": 0,
   "offtopic": 0,
   "rights": 0,
-  "size": 0,
+  "size": 1,
   "type": 0,
   "errors": [
-   "search Schrafft's restaurant: TimeoutError The read operation timed out",
-   "search Toffenetti restaurant Times Square: HTTPError HTTP Error 503: Service Unavailable",
-   "search Grand Central Oyster Bar interior: TimeoutError The read operation timed out",
-   "search Driskill Hotel lobby Austin: HTTPError HTTP Error 503: Service Unavailable",
-   "search Biltmore Hotel Coral Gables lobby: HTTPError HTTP Error 503: Service Unavailable",
-   "search Clifton's Cafeteria Los Angeles: HTTPError HTTP Error 503: Service Unavailable"
+   "search Millennium Biltmore Hotel Los Angeles lobby: HTTPError HTTP Error 503: Service Unavailable",
+   "search Menger Hotel San Antonio: HTTPError HTTP Error 503: Service Unavailable",
+   "search Bemelmans Bar Carlyle: HTTPError HTTP Error 525: <none>",
+   "search Caffe Reggio interior: HTTPError HTTP Error 503: Service Unavailable",
+   "search Russian and Turkish Baths East Village: TimeoutError The read operation timed out"
   ],
   "rights_seen": {},
   "sample_files": null,
+  "other_collections": 7,
+  "tif_header_misses": [
+   "bshaer/fl/fl0900/fl0981/sheet/00001u.tif: HTTP 404"
+  ],
   "targets_tried": 6
  },
- "next_target": 8,
+ "next_target": 14,
  "targets": [
   {
    "place": "Rainbow Room",
