@@ -112,6 +112,33 @@ def place_words(item):
     return [w for w in re.findall(r"[a-z]{4,}", item["place"].lower()) if w not in ("hotel", "bar", "restaurant", "cafe", "the", "club", "house")]
 
 
+PLACE_TYPES = {"hotel", "room", "rooms", "restaurant", "cafe", "club", "house", "estate", "tavern", "taverna",
+               "lounge", "grill", "kitchen", "bistro", "diner", "lodge", "resort", "baths", "garden", "gardens",
+               "hall", "motel", "suites", "bakery", "brasserie", "trattoria", "osteria", "cantina", "pool"}
+
+
+def name_tokens(text):
+    """Words in a file name or URL path, split at separators and camelCase: MarcRose_CasaLoma_Part2 ->
+    marc rose casa loma part 2."""
+    return [t.lower() for t in re.findall(r"[A-Z]?[a-z]+|[A-Z]+(?![a-z])|\d+", text)]
+
+
+def names_other_place(text, item):
+    """True when a file name or link names a different place that shares a word with this one: for Casa Cody,
+    'MarcRose_CasaLoma_Part2_10049' or '/casa-loma' (2026-12-15: Casa Cody went READY on five Casa Loma
+    files because 'casa' matched). Only judged where the place's own name continues after the shared word."""
+    place = re.findall(r"[a-z]+", item.get("place", "").lower())
+    toks = name_tokens(text)
+    for a, b in zip(place, place[1:]):
+        if len(a) < 4 or len(b) < 4 or b in PLACE_TYPES:
+            continue   # 'Penrose Room', 'Commodore Perry Estate': files often drop the type word
+        for i, t in enumerate(toks[:-1]):
+            nxt = toks[i + 1]
+            if t == a and nxt.isalpha() and nxt != b and len(nxt) >= 3:
+                return True
+    return False
+
+
 def check():
     d = load()
     sources = json.load(open(os.path.join(HERE, "sources.json")))["sources"]
@@ -139,7 +166,7 @@ def check():
             hits = [page_url]
             for m in re.finditer(r'href=["\']([^"\'#?]+)', page):
                 u = urljoin(page_url, html.unescape(m.group(1)))
-                if any(w in u.lower() for w in words) and u not in hits:
+                if any(w in u.lower() for w in words) and u not in hits and not names_other_place(u.split("?")[0], it):
                     hits.append(u)
             for u in hits[:4]:
                 try:
@@ -155,6 +182,8 @@ def check():
                     stem = fu.split("?")[0].rsplit("/", 1)[-1].lower()
                     if re.search(r"(favicon|logo|icon|sprite|avatar)", stem):
                         continue  # site furniture, not photographs of the place
+                    if names_other_place(fu.split("?")[0].rsplit("/", 1)[-1], it):
+                        continue  # a different project's file on the same site
                     if w >= MIN_WIDE:
                         found[fu] = w
                 time.sleep(0.3)
