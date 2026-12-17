@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-16T21:22:51Z",
+ "searched": "2026-12-17T06:34:49Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,20 +8,28 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 26,
-  "items_opened": 1,
-  "offtopic": 0,
+  "results": 150,
+  "items_opened": 35,
+  "offtopic": 6,
   "rights": 0,
-  "size": 0,
-  "type": 0,
+  "size": 19,
+  "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 25,
-  "tif_header_ok": 1,
+  "other_collections": 86,
+  "tif_header_ok": 48,
+  "tif_header_misses": [
+   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
+   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404",
+   "vices/master/pnp/highsm/64900/64943u.tif: TimeoutError",
+   "aer/ar/ar0000/ar0056/photos/010102pu.tif: TimeoutError",
+   "ter/pnp/gsc/5a29000/5a29800/5a29810u.tif: TimeoutError",
+   "vices/master/pnp/highsm/49300/49395u.tif: TimeoutError"
+  ],
   "targets_tried": 6
  },
- "next_target": 38,
+ "next_target": 44,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -554,7 +562,7 @@
      "width": 4965,
      "height": 3968,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "giebner, robert c reid, merrit goodman, barney dolbeer & carson lumber company betts, mary beth reid, james w rand, marvin coronado beach company hotel del coronado corporation historic american buildings survey san diego historical society klein, william story, h l alessio, john s goodman trust babcock, elisha chinese seven companies tarr, jashina a woodward garden conservatory lake, ronald j wisley, phillip p spreckels, john d borchers, perry e buckley, marcie",
+     "author": "hotel del coronado corporation san diego historical society rand, marvin historic american buildings survey chinese seven companies buckley, marcie tarr, jashina a story, h l betts, mary beth dolbeer & carson lumber company coronado beach company lake, ronald j giebner, robert c babcock, elisha goodman trust wisley, phillip p woodward garden conservatory alessio, john s borchers, perry e goodman, barney reid, merrit klein, william reid, james w spreckels, john d",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ca0567/",
@@ -587,7 +595,7 @@
      "width": 4937,
      "height": 3658,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e kliwinski, leonard jandoli, liz historic american buildings survey mann & stern",
+     "author": "boucher, jack e mann & stern kliwinski, leonard historic american buildings survey jandoli, liz",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0035/",
@@ -615,18 +623,6 @@
      "collection": "Carol M. Highsmith Archive, Library of Congress",
      "date": "2020-01-01",
      "source_page": "http://www.loc.gov/item/2020741781/",
-     "provider": "Library of Congress"
-    },
-    {
-     "title": "The 1915 Renaissance-revival style Fordyce Bathhouse in Hot Springs, a city in central Arkansas' Ouachita Mountains",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/64900/64943u.tif",
-     "width": 13281,
-     "height": 9545,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2020-01-01",
-     "source_page": "http://www.loc.gov/item/2020741782/",
      "provider": "Library of Congress"
     },
     {
@@ -666,24 +662,12 @@
      "provider": "Library of Congress"
     },
     {
-     "title": "Hot Springs National Park, Bathhouse Row, Fordyce Bathhouse: Mechanical & Piping Systems, State Highway 7, 1 mile north of U.S. Highway 70, Hot Springs, Garland County, AR",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ar/ar0000/ar0056/photos/010102pu.tif",
-     "width": 4853,
-     "height": 3503,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "historic american engineering record",
-     "collection": "Historic American Buildings Survey, Library of Congress",
-     "date": "",
-     "source_page": "http://www.loc.gov/item/ar0056/",
-     "provider": "Library of Congress"
-    },
-    {
      "title": "Bathhouse Row, Quapaw Bathhouse, Central Avenue, Hot Springs, Garland County, AR",
      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ar/ar0000/ar0036/color/570748cu.tif",
      "width": 3630,
      "height": 4970,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mccormick, brian historic american buildings survey boucher, jack e jandoli, liz",
+     "author": "boucher, jack e mccormick, brian jandoli, liz historic american buildings survey",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0036/",
@@ -695,7 +679,7 @@
      "width": 4863,
      "height": 3586,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e wininski, daniel j jandoli, liz historic american buildings survey dolinsky, paul d mccall, gregory c",
+     "author": "boucher, jack e dolinsky, paul d historic american buildings survey mccall, gregory c wininski, daniel j jandoli, liz",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0034/",
@@ -707,14 +691,14 @@
      "width": 3625,
      "height": 4893,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "kliwinski, leonard jandoli, liz mccall, gregory schlefer, marion k. boucher, jack e. historic american buildings survey mann & stern peters, michael wininski, daniel mccormick, brian",
+     "author": "mann & stern peters, michael schlefer, marion k. historic american buildings survey mccormick, brian wininski, daniel boucher, jack e. jandoli, liz kliwinski, leonard mccall, gregory",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0031/",
      "provider": "Library of Congress"
     }
    ],
-   "count": 12
+   "count": 10
   },
   {
    "place": "Essex House",
@@ -740,7 +724,7 @@
      "width": 6370,
      "height": 5103,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "raymond loewy associates gottscho-schleisner, inc",
+     "author": "gottscho-schleisner, inc raymond loewy associates",
      "collection": "Gottscho-Schleisner Collection, Library of Congress",
      "date": "1957-01-01",
      "source_page": "http://www.loc.gov/item/2018729481/",
@@ -846,18 +830,6 @@
      "collection": "Carol M. Highsmith Archive, Library of Congress",
      "date": "2018-01-01",
      "source_page": "http://www.loc.gov/item/2018663114/",
-     "provider": "Library of Congress"
-    },
-    {
-     "title": "Lobby of the historic Hotel Congress in Tucson, Arizona",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/49300/49395u.tif",
-     "width": 10624,
-     "height": 8306,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2018-01-01",
-     "source_page": "http://www.loc.gov/item/2018663113/",
      "provider": "Library of Congress"
     },
     {
@@ -1029,7 +1001,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 16
+   "count": 15
   },
   {
    "place": "Arizona Inn",
