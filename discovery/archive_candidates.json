@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-17T06:34:49Z",
+ "searched": "2026-12-17T13:44:21Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,28 +8,23 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 150,
-  "items_opened": 35,
-  "offtopic": 6,
+  "results": 86,
+  "items_opened": 38,
+  "offtopic": 4,
   "rights": 0,
-  "size": 19,
+  "size": 1,
   "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 86,
-  "tif_header_ok": 48,
+  "other_collections": 42,
+  "tif_header_ok": 38,
   "tif_header_misses": [
-   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
-   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404",
-   "vices/master/pnp/highsm/64900/64943u.tif: TimeoutError",
-   "aer/ar/ar0000/ar0056/photos/010102pu.tif: TimeoutError",
-   "ter/pnp/gsc/5a29000/5a29800/5a29810u.tif: TimeoutError",
-   "vices/master/pnp/highsm/49300/49395u.tif: TimeoutError"
+   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404"
   ],
   "targets_tried": 6
  },
- "next_target": 44,
+ "next_target": 50,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1273,7 +1268,7 @@
      "width": 5000,
      "height": 3562,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "whittlesey, charles boucher, jack e. historic american buildings survey",
+     "author": "historic american buildings survey whittlesey, charles boucher, jack e.",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/az0024/",
@@ -1385,6 +1380,18 @@
      "provider": "Library of Congress"
     },
     {
+     "title": "The historic Gadsden Hotel, a Douglas, Arizona, landmark building near the Mexican border",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55143u.tif",
+     "width": 3536,
+     "height": 2745,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018703131/",
+     "provider": "Library of Congress"
+    },
+    {
      "title": "Mural rendition of the historic Gadsden Hotel, outside the hotel in Douglas, Arizona, on the Mexican border",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55197u.tif",
      "width": 10966,
@@ -1409,7 +1416,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "place": "Marcus Whitman Hotel",
