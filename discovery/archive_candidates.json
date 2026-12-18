@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-17T22:27:38Z",
+ "searched": "2026-12-18T05:51:08Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,23 +7,20 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 5,
-  "results": 25,
-  "items_opened": 1,
-  "offtopic": 0,
+  "searches": 6,
+  "results": 65,
+  "items_opened": 0,
+  "offtopic": 1,
   "rights": 0,
   "size": 0,
   "type": 0,
-  "errors": [
-   "search Surrey Hotel New York: HTTPError HTTP Error 522: <none>"
-  ],
+  "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 24,
-  "tif_header_ok": 1,
+  "other_collections": 64,
   "targets_tried": 6
  },
- "next_target": 56,
+ "next_target": 62,
  "targets": [
   {
    "place": "Rainbow Room",
