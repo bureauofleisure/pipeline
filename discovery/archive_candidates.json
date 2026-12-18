@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-18T13:18:39Z",
+ "searched": "2026-12-18T22:23:47Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,23 +8,20 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 103,
-  "items_opened": 0,
+  "results": 16,
+  "items_opened": 2,
   "offtopic": 0,
   "rights": 0,
-  "size": 16,
+  "size": 0,
   "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 43,
-  "tif_header_ok": 15,
-  "tif_header_misses": [
-   "ter/pnp/gsc/5a27000/5a27600/5a27673u.tif: TimeoutError"
-  ],
+  "other_collections": 14,
+  "tif_header_ok": 2,
   "targets_tried": 6
  },
- "next_target": 4,
+ "next_target": 10,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -105,7 +102,7 @@
      "width": 4979,
      "height": 3618,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "harding, warren g. stewart, arthur w. roosevelt, theodore pershing, john j. \"black jack\" historic american buildings survey lansberry, homer h. cary, brian smalling, walter, jr menger, w. a. taft, william howard",
+     "author": "pershing, john j. \"black jack\" taft, william howard harding, warren g. smalling, walter, jr lansberry, homer h. stewart, arthur w. historic american buildings survey cary, brian roosevelt, theodore menger, w. a.",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/tx0164/",
