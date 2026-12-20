@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-19T21:38:48Z",
+ "searched": "2026-12-20T05:35:18Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,8 +8,8 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 1,
-  "items_opened": 0,
+  "results": 19,
+  "items_opened": 2,
   "offtopic": 0,
   "rights": 0,
   "size": 0,
@@ -17,10 +17,11 @@
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 1,
+  "other_collections": 17,
+  "tif_header_ok": 2,
   "targets_tried": 6
  },
- "next_target": 28,
+ "next_target": 34,
  "targets": [
   {
    "place": "Rainbow Room",
