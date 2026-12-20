@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-20T05:35:18Z",
+ "searched": "2026-12-20T12:48:34Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,20 +8,24 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 19,
-  "items_opened": 2,
-  "offtopic": 0,
+  "results": 56,
+  "items_opened": 3,
+  "offtopic": 5,
   "rights": 0,
-  "size": 0,
-  "type": 0,
+  "size": 2,
+  "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 17,
-  "tif_header_ok": 2,
+  "other_collections": 45,
+  "tif_header_ok": 3,
+  "tif_header_misses": [
+   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
+   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404"
+  ],
   "targets_tried": 6
  },
- "next_target": 34,
+ "next_target": 40,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -554,7 +558,7 @@
      "width": 4965,
      "height": 3968,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "hotel del coronado corporation san diego historical society rand, marvin historic american buildings survey chinese seven companies buckley, marcie tarr, jashina a story, h l betts, mary beth dolbeer & carson lumber company coronado beach company lake, ronald j giebner, robert c babcock, elisha goodman trust wisley, phillip p woodward garden conservatory alessio, john s borchers, perry e goodman, barney reid, merrit klein, william reid, james w spreckels, john d",
+     "author": "chinese seven companies babcock, elisha betts, mary beth hotel del coronado corporation dolbeer & carson lumber company tarr, jashina a story, h l reid, james w klein, william spreckels, john d goodman, barney historic american buildings survey buckley, marcie alessio, john s reid, merrit woodward garden conservatory wisley, phillip p coronado beach company san diego historical society lake, ronald j giebner, robert c rand, marvin borchers, perry e goodman trust",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ca0567/",
