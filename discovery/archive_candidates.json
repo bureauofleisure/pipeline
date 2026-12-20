@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-20T15:17:58Z",
+ "searched": "2026-12-20T21:54:02Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,24 +8,20 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 141,
-  "items_opened": 55,
-  "offtopic": 1,
+  "results": 71,
+  "items_opened": 18,
+  "offtopic": 4,
   "rights": 0,
-  "size": 16,
-  "type": 1,
+  "size": 0,
+  "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "tif_header_ok": 69,
-  "other_collections": 65,
-  "tif_header_misses": [
-   "vices/master/pnp/highsm/48600/48689u.tif: TimeoutError",
-   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404"
-  ],
+  "other_collections": 49,
+  "tif_header_ok": 18,
   "targets_tried": 6
  },
- "next_target": 46,
+ "next_target": 52,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1293,7 +1289,7 @@
      "width": 5000,
      "height": 3562,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "historic american buildings survey whittlesey, charles boucher, jack e.",
+     "author": "historic american buildings survey boucher, jack e. whittlesey, charles",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/az0024/",
