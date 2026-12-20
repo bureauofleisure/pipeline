@@ -26,7 +26,7 @@
   },
   "luca argenton": {
    "name": "Luca Argenton",
-   "seen": 18,
+   "seen": 19,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -66,7 +66,7 @@
   },
   "read mckendree": {
    "name": "Read McKendree",
-   "seen": 26,
+   "seen": 27,
    "resolved": true,
    "url": "https://www.readmckendree.com/",
    "platform": "squarespace",
@@ -74,7 +74,7 @@
   },
   "joe thomas": {
    "name": "Joe Thomas",
-   "seen": 84,
+   "seen": 88,
    "resolved": true,
    "url": "https://www.joethomasphoto.com/",
    "platform": "squarespace",
@@ -82,7 +82,7 @@
   },
   "fujio emura": {
    "name": "Fujio Emura",
-   "seen": 5,
+   "seen": 6,
    "resolved": true,
    "url": "https://www.fujioemura.com/",
    "platform": "format",
@@ -402,7 +402,7 @@
   },
   "bruzkus greenberg": {
    "name": "Bruzkus Greenberg",
-   "seen": 18,
+   "seen": 19,
    "resolved": true,
    "url": "https://www.bruzkusgreenberg.com/en",
    "platform": "unknown",
@@ -434,7 +434,7 @@
   },
   "aaron richter": {
    "name": "Aaron Richter",
-   "seen": 49,
+   "seen": 54,
    "resolved": true,
    "url": "https://aaronrichter.com/",
    "platform": "cargo",
@@ -498,7 +498,7 @@
   },
   "oliver haslegrave": {
    "name": "Oliver Haslegrave",
-   "seen": 3,
+   "seen": 2,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -514,7 +514,7 @@
   },
   "mark cocksedge": {
    "name": "Mark Cocksedge",
-   "seen": 23,
+   "seen": 25,
    "resolved": true,
    "url": "https://www.markcocksedge.co.uk/",
    "platform": "unknown",
@@ -538,7 +538,7 @@
   },
   "raquel diniz": {
    "name": "Raquel Diniz",
-   "seen": 15,
+   "seen": 16,
    "resolved": true,
    "url": "https://www.raqueldiniz.com/",
    "platform": "wordpress",
@@ -554,7 +554,7 @@
   },
   "alice mesguich": {
    "name": "Alice Mesguich",
-   "seen": 10,
+   "seen": 11,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -562,7 +562,7 @@
   },
   "clement gerard": {
    "name": "Clément Gérard",
-   "seen": 10,
+   "seen": 11,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -570,7 +570,7 @@
   },
   "michael sinclair": {
    "name": "Michael Sinclair",
-   "seen": 11,
+   "seen": 12,
    "resolved": true,
    "url": "https://www.michaelsinclair.com/",
    "platform": "unknown",
@@ -594,7 +594,7 @@
   },
   "olivia chenery tickets": {
    "name": "Olivia Chenery Tickets",
-   "seen": 10,
+   "seen": 11,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -602,7 +602,7 @@
   },
   "luke hayes": {
    "name": "Luke Hayes",
-   "seen": 23,
+   "seen": 24,
    "resolved": true,
    "url": "https://www.lukehayes.com/",
    "platform": "format",
@@ -626,7 +626,7 @@
   },
   "ben hon": {
    "name": "Ben Hon",
-   "seen": 6,
+   "seen": 7,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -802,7 +802,7 @@
   },
   "yevhenii avramenko": {
    "name": "Yevhenii Avramenko",
-   "seen": 9,
+   "seen": 10,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -842,7 +842,7 @@
   },
   "elizabeth carababas": {
    "name": "Elizabeth Carababas",
-   "seen": 13,
+   "seen": 14,
    "resolved": true,
    "url": "https://elizabethcarababas.com/",
    "platform": "cargo",
@@ -850,7 +850,7 @@
   },
   "marco galloway considering": {
    "name": "Marco Galloway Considering",
-   "seen": 8,
+   "seen": 9,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -858,7 +858,7 @@
   },
   "tori sikkema": {
    "name": "Tori Sikkema",
-   "seen": 8,
+   "seen": 9,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1010,7 +1010,7 @@
   },
   "jonathan leijonhufvud": {
    "name": "Jonathan Leijonhufvud",
-   "seen": 11,
+   "seen": 12,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1026,7 +1026,7 @@
   },
   "maureen m": {
    "name": "Maureen M",
-   "seen": 6,
+   "seen": 7,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1082,7 +1082,7 @@
   },
   "yoshihiro makino d": {
    "name": "Yoshihiro Makino D",
-   "seen": 4,
+   "seen": 5,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1162,7 +1162,7 @@
   },
   "bistrot ha": {
    "name": "Bistrot Ha",
-   "seen": 1,
+   "seen": 2,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1170,7 +1170,7 @@
   },
   "dear margo": {
    "name": "Dear Margo",
-   "seen": 1,
+   "seen": 2,
    "resolved": true,
    "url": "https://www.dearmargo.com/",
    "platform": "unknown",
@@ -1346,7 +1346,7 @@
   },
   "david l": {
    "name": "David L",
-   "seen": 4,
+   "seen": 5,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1354,7 +1354,7 @@
   },
   "bomb bomb": {
    "name": "Bomb Bomb",
-   "seen": 16,
+   "seen": 18,
    "resolved": true,
    "url": "https://bombbomb.com/",
    "platform": "wordpress",
@@ -1450,7 +1450,7 @@
   },
   "fondazione isec": {
    "name": "Fondazione Isec",
-   "seen": 4,
+   "seen": 6,
    "resolved": true,
    "url": "https://fondazioneisec.it/",
    "platform": "unknown",
@@ -1578,7 +1578,7 @@
   },
   "marcela grassi loft": {
    "name": "Marcela Grassi Loft",
-   "seen": 2,
+   "seen": 3,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1586,7 +1586,7 @@
   },
   "anson smart": {
    "name": "Anson Smart",
-   "seen": 2,
+   "seen": 3,
    "resolved": true,
    "url": "https://www.ansonsmart.com/",
    "platform": "unknown",
@@ -1594,7 +1594,7 @@
   },
   "anson smart agalam": {
    "name": "Anson Smart Agalam",
-   "seen": 2,
+   "seen": 3,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1602,7 +1602,7 @@
   },
   "anson smart cinderella": {
    "name": "Anson Smart Cinderella",
-   "seen": 2,
+   "seen": 3,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1722,7 +1722,7 @@
   },
   "maru san": {
    "name": "Maru San",
-   "seen": 9,
+   "seen": 17,
    "resolved": true,
    "url": "https://marusan.com/",
    "platform": "wordpress",
@@ -1762,7 +1762,7 @@
   },
   "matthieu salvaing": {
    "name": "Matthieu Salvaing",
-   "seen": 1,
+   "seen": 2,
    "resolved": true,
    "url": "https://www.matthieusalvaing.com/",
    "platform": "cargo",
@@ -1770,7 +1770,7 @@
   },
   "camila falquez": {
    "name": "Camila Falquez",
-   "seen": 1,
+   "seen": 3,
    "resolved": true,
    "url": "https://www.camilafalquez.com/",
    "platform": "unknown",
@@ -1786,7 +1786,7 @@
   },
   "binyan studios": {
    "name": "Binyan Studios",
-   "seen": 1,
+   "seen": 7,
    "resolved": true,
    "url": "https://www.binyanstudios.com/",
    "platform": "unknown",
@@ -1802,7 +1802,7 @@
   },
   "sacha maric": {
    "name": "Sacha Maric",
-   "seen": 1,
+   "seen": 10,
    "resolved": true,
    "url": "https://www.sachamaric.com/",
    "platform": "unknown",
@@ -1810,17 +1810,121 @@
   },
   "colin clark": {
    "name": "Colin Clark",
-   "seen": 1,
+   "seen": 2,
    "resolved": true,
    "url": "https://www.colinclarkphoto.com/",
    "platform": "squarespace",
    "checked": "2026-12-14"
+  },
+  "mikiko kikuyama": {
+   "name": "Mikiko Kikuyama",
+   "seen": 2,
+   "resolved": true,
+   "url": "https://mikikokikuyama.com/",
+   "platform": "wordpress",
+   "checked": "2026-12-20"
+  },
+  "marc frames": {
+   "name": "Marc Frames",
+   "seen": 1,
+   "resolved": true,
+   "url": "https://marcframes.com/",
+   "platform": "wordpress",
+   "checked": "2026-12-20"
+  },
+  "aaron dougherty": {
+   "name": "Aaron Dougherty",
+   "seen": 1,
+   "resolved": true,
+   "url": "https://www.aarondoughertyphoto.com/",
+   "platform": "squarespace",
+   "checked": "2026-12-20"
+  },
+  "lacey land": {
+   "name": "Lacey Land",
+   "seen": 1,
+   "resolved": true,
+   "url": "https://www.laceyland.com/",
+   "platform": "unknown",
+   "checked": "2026-12-20"
+  },
+  "mcguire mcmanus": {
+   "name": "Mcguire McManus",
+   "seen": 1,
+   "resolved": true,
+   "url": "https://www.mcguiremcmanus.com/",
+   "platform": "squarespace",
+   "checked": "2026-12-20"
+  },
+  "leonid furmansky braverman": {
+   "name": "Leonid Furmansky Braverman",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "almanac x alcron": {
+   "name": "Almanac X Alcron",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "four seasons": {
+   "name": "Four Seasons",
+   "seen": 1,
+   "resolved": true,
+   "url": "https://fourseasons.studio/",
+   "platform": "unknown",
+   "checked": "2026-12-20"
+  },
+  "public schrager describes": {
+   "name": "Public Schrager describes",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "omote nobutada": {
+   "name": "Omote Nobutada",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "peter jackson stargazing": {
+   "name": "Peter Jackson Stargazing",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "stile dtla d": {
+   "name": "STILE DTLA D",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "ethan jones d": {
+   "name": "Ethan Jones D",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
   }
  },
  "studios": {
   "common studio": {
    "name": "Common Studio",
-   "seen": 18,
+   "seen": 19,
    "resolved": true,
    "url": "https://commonstudio.co/",
    "platform": "squarespace",
@@ -1948,7 +2052,7 @@
   },
   "anna carin design": {
    "name": "Anna Carin Design",
-   "seen": 11,
+   "seen": 12,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1956,7 +2060,7 @@
   },
   "eternal architectural design": {
    "name": "Eternal Architectural Design",
-   "seen": 9,
+   "seen": 10,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -1996,7 +2100,7 @@
   },
   "formant studio": {
    "name": "Formant Studio",
-   "seen": 3,
+   "seen": 4,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2148,7 +2252,7 @@
   },
   "hingston studio": {
    "name": "Hingston Studio",
-   "seen": 9,
+   "seen": 10,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2260,7 +2364,7 @@
   },
   "ater architects": {
    "name": "Ater Architects",
-   "seen": 19,
+   "seen": 20,
    "resolved": true,
    "url": "https://www.aterarchitects.com/",
    "platform": "squarespace",
@@ -2268,7 +2372,7 @@
   },
   "avroko": {
    "name": "AvroKO",
-   "seen": 2,
+   "seen": 4,
    "resolved": true,
    "url": "https://www.avroko.com/",
    "platform": "webflow",
@@ -2308,7 +2412,7 @@
   },
   "studio elen letort": {
    "name": "Studio Elen Letort",
-   "seen": 8,
+   "seen": 9,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2356,7 +2460,7 @@
   },
   "isern serra studio": {
    "name": "Isern Serra Studio",
-   "seen": 6,
+   "seen": 7,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2364,7 +2468,7 @@
   },
   "indonesian and japanese design": {
    "name": "Indonesian and Japanese design",
-   "seen": 17,
+   "seen": 21,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2380,7 +2484,7 @@
   },
   "nina vuga interior design": {
    "name": "Nina Vuga Interior Design",
-   "seen": 2,
+   "seen": 3,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2428,7 +2532,7 @@
   },
   "commune design": {
    "name": "Commune Design",
-   "seen": 23,
+   "seen": 32,
    "resolved": true,
    "url": "https://www.communedesign.com/",
    "platform": "unknown",
@@ -2452,7 +2556,7 @@
   },
   "steve jensen design": {
    "name": "Steve Jensen Design",
-   "seen": 6,
+   "seen": 8,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2500,7 +2604,7 @@
   },
   "elastic architects": {
    "name": "Elastic Architects",
-   "seen": 27,
+   "seen": 38,
    "resolved": true,
    "url": "https://elasticarchitects.com/",
    "platform": "wordpress",
@@ -2524,7 +2628,7 @@
   },
   "studio popelo": {
    "name": "Studio Popelo",
-   "seen": 4,
+   "seen": 6,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2596,7 +2700,7 @@
   },
   "1930s reinterpreted design detail": {
    "name": "1930s reinterpreted design detail",
-   "seen": 2,
+   "seen": 3,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2652,7 +2756,7 @@
   },
   "midcentury design": {
    "name": "mid-century design",
-   "seen": 1,
+   "seen": 2,
    "resolved": false,
    "url": null,
    "platform": null,
@@ -2660,11 +2764,43 @@
   },
   "of an office building": {
    "name": "of an office building",
-   "seen": 1,
+   "seen": 2,
    "resolved": false,
    "url": null,
    "platform": null,
    "checked": "2026-12-14"
+  },
+  "doe associates": {
+   "name": "Doe Associates",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "design talents emily ward": {
+   "name": "Design talents Emily Ward",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "yuko nagayama associates": {
+   "name": "Yuko Nagayama Associates",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
+  },
+  "impeccable design": {
+   "name": "impeccable design",
+   "seen": 1,
+   "resolved": false,
+   "url": null,
+   "platform": null,
+   "checked": "2026-12-20"
   }
  }
 }

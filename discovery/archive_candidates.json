@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-20T12:48:34Z",
+ "searched": "2026-12-20T15:17:58Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,24 +8,24 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 56,
-  "items_opened": 3,
-  "offtopic": 5,
+  "results": 141,
+  "items_opened": 55,
+  "offtopic": 1,
   "rights": 0,
-  "size": 2,
+  "size": 16,
   "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 45,
-  "tif_header_ok": 3,
+  "tif_header_ok": 69,
+  "other_collections": 65,
   "tif_header_misses": [
-   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
-   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404"
+   "vices/master/pnp/highsm/48600/48689u.tif: TimeoutError",
+   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404"
   ],
   "targets_tried": 6
  },
- "next_target": 40,
+ "next_target": 46,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -591,7 +591,7 @@
      "width": 4937,
      "height": 3658,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e mann & stern kliwinski, leonard historic american buildings survey jandoli, liz",
+     "author": "kliwinski, leonard jandoli, liz historic american buildings survey mann & stern boucher, jack e",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0035/",
@@ -619,6 +619,18 @@
      "collection": "Carol M. Highsmith Archive, Library of Congress",
      "date": "2020-01-01",
      "source_page": "http://www.loc.gov/item/2020741781/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "The 1915 Renaissance-revival style Fordyce Bathhouse in Hot Springs, a city in central Arkansas' Ouachita Mountains",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/64900/64943u.tif",
+     "width": 13281,
+     "height": 9545,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020741782/",
      "provider": "Library of Congress"
     },
     {
@@ -658,12 +670,24 @@
      "provider": "Library of Congress"
     },
     {
+     "title": "Hot Springs National Park, Bathhouse Row, Fordyce Bathhouse: Mechanical & Piping Systems, State Highway 7, 1 mile north of U.S. Highway 70, Hot Springs, Garland County, AR",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ar/ar0000/ar0056/photos/010102pu.tif",
+     "width": 4853,
+     "height": 3503,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "historic american engineering record",
+     "collection": "Historic American Buildings Survey, Library of Congress",
+     "date": "",
+     "source_page": "http://www.loc.gov/item/ar0056/",
+     "provider": "Library of Congress"
+    },
+    {
      "title": "Bathhouse Row, Quapaw Bathhouse, Central Avenue, Hot Springs, Garland County, AR",
      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ar/ar0000/ar0036/color/570748cu.tif",
      "width": 3630,
      "height": 4970,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e mccormick, brian jandoli, liz historic american buildings survey",
+     "author": "mccormick, brian jandoli, liz boucher, jack e historic american buildings survey",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0036/",
@@ -675,7 +699,7 @@
      "width": 4863,
      "height": 3586,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e dolinsky, paul d historic american buildings survey mccall, gregory c wininski, daniel j jandoli, liz",
+     "author": "mccall, gregory c jandoli, liz dolinsky, paul d wininski, daniel j historic american buildings survey boucher, jack e",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0034/",
@@ -687,14 +711,14 @@
      "width": 3625,
      "height": 4893,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mann & stern peters, michael schlefer, marion k. historic american buildings survey mccormick, brian wininski, daniel boucher, jack e. jandoli, liz kliwinski, leonard mccall, gregory",
+     "author": "mccall, gregory kliwinski, leonard peters, michael boucher, jack e. mccormick, brian wininski, daniel historic american buildings survey schlefer, marion k. mann & stern jandoli, liz",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0031/",
      "provider": "Library of Congress"
     }
    ],
-   "count": 10
+   "count": 12
   },
   {
    "place": "Essex House",
@@ -720,7 +744,7 @@
      "width": 6370,
      "height": 5103,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "gottscho-schleisner, inc raymond loewy associates",
+     "author": "raymond loewy associates gottscho-schleisner, inc",
      "collection": "Gottscho-Schleisner Collection, Library of Congress",
      "date": "1957-01-01",
      "source_page": "http://www.loc.gov/item/2018729481/",
@@ -745,18 +769,6 @@
      "collection": "Carol M. Highsmith Archive, Library of Congress",
      "date": "2016-01-01",
      "source_page": "http://www.loc.gov/item/2017885320/",
-     "provider": "Library of Congress"
-    },
-    {
-     "title": "Lobby of the historic Brown Palace Hotel in Denver. The hotel, one of the first to employ an \"atrium style\" with entire floors exposed to the lobby, was built in 1892 of sandstone and red granite",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/48600/48689u.tif",
-     "width": 10304,
-     "height": 7439,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2016-01-01",
-     "source_page": "http://www.loc.gov/item/2017885319/",
      "provider": "Library of Congress"
     },
     {
@@ -808,7 +820,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 6
+   "count": 5
   },
   {
    "place": "Hotel Congress",
@@ -826,6 +838,18 @@
      "collection": "Carol M. Highsmith Archive, Library of Congress",
      "date": "2018-01-01",
      "source_page": "http://www.loc.gov/item/2018663114/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Lobby of the historic Hotel Congress in Tucson, Arizona",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/49300/49395u.tif",
+     "width": 10624,
+     "height": 8306,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018663113/",
      "provider": "Library of Congress"
     },
     {
@@ -997,7 +1021,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 15
+   "count": 16
   },
   {
    "place": "Arizona Inn",
