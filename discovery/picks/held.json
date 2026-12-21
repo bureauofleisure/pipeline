@@ -1,5 +1,5 @@
 {
- "about": "Picks viewed and validated but not yet batched. 2026-12-14: next free index 0058 (0057 in batch 2026-W51). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
+ "about": "Picks viewed and validated but not yet batched. 2026-12-21: next free index 0070 (0058 to 0069 in batch 2026-W52). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
  "posts": [],
  "candidates": [
   {
@@ -20,22 +20,6 @@
    "place": "Love Thy Neighbor",
    "index": "0021",
    "note": "Watch list READY again 2026-11-30, 4 PASS frames, but three are Dezeen and Peak took the batch's Dezeen slot (25% cap). Two of the four are a cocktail detail and a bathroom mirror; a fuller set from Aichan Mama would be better. 2026-12-07: previewed again, same 4 PASS frames; two are a cocktail close-up and the washroom mirror, so still only two room shots. Not batched."
-  },
-  {
-   "place": "Arcane 17",
-   "city": "Paris",
-   "designer": "Bétyle Studio",
-   "credit": "Axel Aurejac",
-   "source_url": "https://www.dezeen.com/2026/10/06/arcane-17-restaurant-betyle-studio/",
-   "viewed": "2026-12-14",
-   "note": "Basque and Catalan restaurant in the Marais; 9 of 12 Dezeen frames PASS 2026-12-07 (bar with marquetry hood, dining room, street view, tables, corner). Held only because Bar Bardo took the batch's one Dezeen slot (25% cap in a 4-post batch). Use next week; look for Bétyle Studio's own page first. Frame stems col_0, col_10, col_2-1, col_4, col_8 are the strongest; preview again before listing. 2026-12-14: previewed again, 7 of 10 PASS; col_2 and col_2-1 are the same street view (use one). Listed five: bar with marquetry hood, tables corner, dining corner with bar edge, panelling with banquette, street view. Axel Aurejac's own project page (axelaurejac.com/work/arcane-17) is lazy-loaded and gave no originals. Held again: the only other usable places this week were Oscuro Ramen (Dezeen) and Little Palm Island (US); with one US post the batch fails the 25% Dezeen cap and the 60% US floor.",
-   "photos": [
-    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_0.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_3.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_9.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_5.jpg",
-    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_2-1.jpg"
-   ]
   },
   {
    "place": "Oscuro Ramen",
@@ -67,6 +51,84 @@
     "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173242532-MHEYL01Y6CF5G8S8SWP4/HarbourClub-202410-JoeThomas-22.jpg?format=2500w"
    ],
    "note": "7 of 9 PASS; dining rooms with palm-leaf lamps and blue banquettes. Held: Joe Thomas took the batch's one photographer slot (Little Palm Island), designer and facts not yet sourced, and it may be a members' club (same question as the Harvard Club)."
+  },
+  {
+   "place": "Central Station Hotel",
+   "city": "Memphis",
+   "designer": "",
+   "credit": "Julie Soefer",
+   "source_url": "https://www.juliesoefer.com/hotels/the-central-station-memphis-curio-collection/",
+   "viewed": "2026-12-21",
+   "photos": [
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis11.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis3.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis13.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis15.jpg",
+    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis12.jpg"
+   ],
+   "note": "1914 train station, record-library lobby. Five PASS. Held: Mills House took the batch's Julie Soefer slot. Facts at hospitalitydesign.com/projects/hotels-resorts/central-station-hotel-memphis (not read yet). Lobby 9 at dusk is too dark for the set."
+  },
+  {
+   "place": "Le Fernet",
+   "city": "",
+   "designer": "Rodolphe Parente",
+   "credit": "Giulio Ghirardi",
+   "source_url": "https://www.rodolpheparente.com/interieurs/le-fernet/",
+   "viewed": "2026-12-21",
+   "photos": [
+    "https://www.rodolpheparente.com/site/assets/files/1865/le-fernet_c_giulio-ghirardi1.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1865/le-fernet_c_giulio-ghirardi10.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1866/le-fernet_c_giulio-ghirardi4.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1867/le-fernet_c_giulio-ghirardi5.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1862/le-fernet_c_giulio-ghirardi2.2400x0.jpg"
+   ],
+   "note": "Bar and restaurant, burgundy and brass, mosaic floor. Five PASS and the tones match closely. Held: Le Provençal took the studio's slot. City, opening date and facts still to source."
+  },
+  {
+   "place": "Rose Mary",
+   "city": "Chicago",
+   "designer": "Studio UNLTD",
+   "credit": "",
+   "source_url": "https://www.studiounltd.com/work/rose-mary",
+   "viewed": "2026-12-21",
+   "photos": [
+    "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/66a17eea63339536087d78b4/66e83ed974c13d6440215fa1/1728667059489/01_rosemary_april_2021_interiors17095_lo+res.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/8a8dfffb-f4d7-470a-92d0-876a9244a5c7/rm-03.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=2500w"
+   ],
+   "note": "Three good rooms plus one shallow-focus table. Held: Cino took the studio's slot and the fourth frame is weak."
+  },
+  {
+   "place": "Southerleigh",
+   "city": "San Antonio",
+   "designer": "Clayton Korte",
+   "credit": "",
+   "source_url": "https://claytonkorte.com/project/southerleigh-fine-food-and-brewery",
+   "viewed": "2026-12-21",
+   "photos": [
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonLittle_Southerleigh_NickSimonite-3-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/Southerleigh_MiddleDiningRoom_JD-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonLittle_Southerleigh_JohnDavidson-4-1.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonLittle_Southerleigh_JohnDavidson-2-1.jpg"
+   ],
+   "note": "1890s Pearl brewhouse. All PASS, but most frames are full of diners. Held: Mattie's took the studio's slot."
+  },
+  {
+   "place": "Viceroy Observatory",
+   "city": "Sun Valley",
+   "designer": "",
+   "credit": "Joe Thomas",
+   "source_url": "https://www.joethomasphoto.com/viceroy-observatory-sun-valley",
+   "viewed": "2026-12-21",
+   "photos": [
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1797442727816-PD2UTX4CV9OA3WB8S1N2/Viceroy-SunValley-Observatory-JoeThomasPhoto-16.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1797442705340-B0J7MF72X1JV8XWKXCOB/Viceroy-SunValley-Observatory-JoeThomasPhoto-1.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1797442718453-RZI0X8LLJPO23OM1YYEI/Viceroy-SunValley-Observatory-JoeThomasPhoto-9.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1797442716647-A4500AY22QJX6VVJWC88/Viceroy-SunValley-Observatory-JoeThomasPhoto-8.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1797442725078-UUGI2CES2JEMDWZ78T7J/Viceroy-SunValley-Observatory-JoeThomasPhoto-14.jpg?format=2500w"
+   ],
+   "note": "All PASS. Contemporary, low era feel, and a brand hotel. Held: Lex Yard took the photographer slot."
   }
  ]
 }
