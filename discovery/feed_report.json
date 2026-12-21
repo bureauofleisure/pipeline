@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T13:21:04Z",
+  "checked": "2026-12-21T14:18:07Z",
   "sources": [
     {
       "name": "Dezeen interiors",
@@ -55,7 +55,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 13
+      "items": 12
     },
     {
       "name": "Architectural Digest",
@@ -2197,6 +2197,54 @@
       "name": "Ken Fulk",
       "tier": 1,
       "category": "studio",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Mikiko Kikuyama",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Marc Frames",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Aaron Dougherty",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Lacey Land",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Mcguire McManus",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Four Seasons",
+      "tier": 1,
+      "category": "photographer",
       "site": 200,
       "feed": null,
       "items": 0
