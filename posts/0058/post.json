@@ -1,0 +1,43 @@
+{
+  "index": "0058",
+  "place": "Mattie's at Green Pastures",
+  "status": "BUILT",
+  "notes": [],
+  "grade": "v1.2",
+  "entry_hash": "402b635c082f",
+  "built": "2026-12-21",
+  "edited_at": "",
+  "photos_sig": "95923183edb7",
+  "meta": {
+    "neighborhood": "Bouldin Creek",
+    "city": "Austin",
+    "category": "Restaurant",
+    "word": "SNUG",
+    "reminds": "a Eudora Welty front porch",
+    "credit": "Nick Simonite",
+    "designer": "Clayton Korte",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://claytonkorte.com/project/matties-at-green-pastures",
+    "bring": "BRING THE ONE YOU STILL TAKE ON DATES."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0058/01.jpg?v=402b635c082f",
+    "https://bureauofleisure.github.io/pipeline/posts/0058/02.jpg?v=402b635c082f",
+    "https://bureauofleisure.github.io/pipeline/posts/0058/03.jpg?v=402b635c082f",
+    "https://bureauofleisure.github.io/pipeline/posts/0058/04.jpg?v=402b635c082f",
+    "https://bureauofleisure.github.io/pipeline/posts/0058/05.jpg?v=402b635c082f"
+  ],
+  "archive": "4 originals (7.9 MB), 4 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    4,
+    3,
+    2
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0058\nMATTIE'S AT GREEN PASTURES. SOUTH AUSTIN.\nBUILT 1895 AS A VICTORIAN HOUSE.\nA RESTAURANT SINCE 1946.\nAUSTIN'S FIRST INTEGRATED RESTAURANT.\nNAMED FOR MARTHA \"MATTIE\" FAULK.\nBRING THE ONE YOU STILL TAKE ON DATES.\nIN A WORD: SNUG.",
+  "alt_text": "Mattie's at Green Pastures, Bouldin Creek, Austin. A dark panelled bar room in a Victorian house, with patterned wallpaper, leather bar stools, a fireplace and a worn velvet armchair."
+}

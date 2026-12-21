@@ -1,0 +1,49 @@
+{
+  "index": "0057",
+  "place": "Little Palm Island",
+  "status": "BUILT",
+  "notes": [
+    "photo 2 wide-angle lean +8.7 deg left as shot"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "3988f1d94142",
+  "built": "2026-12-14",
+  "edited_at": "",
+  "photos_sig": "ad473d2ed569",
+  "meta": {
+    "neighborhood": "Little Torch Key",
+    "city": "Florida Keys",
+    "category": "Hotel",
+    "word": "HONEYED",
+    "reminds": "Hemingway's Key West, by seaplane",
+    "credit": "Joe Thomas",
+    "designer": "AvroKO",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://www.joethomasphoto.com/little-palm-island/",
+    "bring": "BRING SOMEONE WHO STILL SENDS POSTCARDS."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0057/01.jpg?v=3988f1d94142",
+    "https://bureauofleisure.github.io/pipeline/posts/0057/02.jpg?v=3988f1d94142",
+    "https://bureauofleisure.github.io/pipeline/posts/0057/03.jpg?v=3988f1d94142",
+    "https://bureauofleisure.github.io/pipeline/posts/0057/04.jpg?v=3988f1d94142",
+    "https://bureauofleisure.github.io/pipeline/posts/0057/05.jpg?v=3988f1d94142",
+    "https://bureauofleisure.github.io/pipeline/posts/0057/06.jpg?v=3988f1d94142",
+    "https://bureauofleisure.github.io/pipeline/posts/0057/07.jpg?v=3988f1d94142"
+  ],
+  "archive": "6 originals (6.6 MB), 6 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    6,
+    4,
+    5,
+    2,
+    3
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0057\nLITTLE PALM ISLAND. LITTLE TORCH KEY, FLORIDA.\nA RESORT SINCE 1988, ON A FOUR-ACRE ISLAND.\nTRUMAN FISHED HERE IN THE 1940S.\n30 THATCHED-ROOF BUNGALOWS. NO ROAD IN.\nREBUILT AFTER IRMA BY AVROKO, REOPENED 2020.\nBRING SOMEONE WHO STILL SENDS POSTCARDS.\nIN A WORD: HONEYED.",
+  "alt_text": "Little Palm Island, Little Torch Key, Florida Keys. A dining room on a tropical island, with bamboo-panelled walls, white tablecloths, rattan chairs and tall French doors open to the palms."
+}

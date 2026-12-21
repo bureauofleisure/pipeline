@@ -1,0 +1,43 @@
+{
+  "index": "0064",
+  "place": "Cino",
+  "status": "BUILT",
+  "notes": [],
+  "grade": "v1.2",
+  "entry_hash": "89693fd714be",
+  "built": "2026-12-21",
+  "edited_at": "",
+  "photos_sig": "9af0c452983f",
+  "meta": {
+    "neighborhood": "Ward Village",
+    "city": "Honolulu",
+    "category": "Restaurant",
+    "word": "MARBLED",
+    "reminds": "the Biba Rainbow Room, 1973",
+    "credit": "Chris Rohrer",
+    "designer": "Studio UNLTD",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://www.studiounltd.com/work/cino",
+    "bring": "BRING WHOEVER YOU OWE A DINNER."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0064/01.jpg?v=89693fd714be",
+    "https://bureauofleisure.github.io/pipeline/posts/0064/02.jpg?v=89693fd714be",
+    "https://bureauofleisure.github.io/pipeline/posts/0064/03.jpg?v=89693fd714be",
+    "https://bureauofleisure.github.io/pipeline/posts/0064/04.jpg?v=89693fd714be",
+    "https://bureauofleisure.github.io/pipeline/posts/0064/05.jpg?v=89693fd714be"
+  ],
+  "archive": "4 originals (5.0 MB), 4 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0064\nCINO. WARD VILLAGE, HONOLULU.\nDESIGNED BY STUDIO UNLTD, 2023.\nRAW BAR TOPPED IN AMAZONITE.\nBRASS CHANDELIER IN A MIRRORED COVE.\nWARHOL PRINTS LOANED BY AN INVESTOR.\nBRING WHOEVER YOU OWE A DINNER.\nIN A WORD: MARBLED.",
+  "alt_text": "Cino, Ward Village, Honolulu. A long marble bar with blue velvet stools facing a floral banquette, a zigzag black and white floor and purple curtains."
+}

@@ -1,0 +1,47 @@
+{
+  "index": "0068",
+  "place": "Arcane 17",
+  "status": "BUILT",
+  "notes": [
+    "photo 1 straightened +0.5 deg",
+    "photo 3 straightened -1.4 deg",
+    "photo 5 dropped: did not match the set"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "0d48f45974db",
+  "built": "2026-12-21",
+  "edited_at": "",
+  "photos_sig": "09895da926dd",
+  "meta": {
+    "neighborhood": "Le Marais",
+    "city": "Paris",
+    "category": "Restaurant",
+    "word": "DAPPER",
+    "reminds": "Bar Nestor in San Sebasti\u00e1n",
+    "credit": "Axel Aurejac",
+    "designer": "B\u00e9tyle Studio",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://www.dezeen.com/2026/10/06/arcane-17-restaurant-betyle-studio/",
+    "bring": "BRING SOMEONE WHO SPEAKS WINE."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0068/01.jpg?v=0d48f45974db",
+    "https://bureauofleisure.github.io/pipeline/posts/0068/02.jpg?v=0d48f45974db",
+    "https://bureauofleisure.github.io/pipeline/posts/0068/03.jpg?v=0d48f45974db",
+    "https://bureauofleisure.github.io/pipeline/posts/0068/04.jpg?v=0d48f45974db",
+    "https://bureauofleisure.github.io/pipeline/posts/0068/05.jpg?v=0d48f45974db"
+  ],
+  "archive": "5 originals (9.8 MB), 5 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    2,
+    4,
+    3
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0068\nARCANE 17. LE MARAIS, PARIS.\nBASQUE AND CATALAN. A CENTURIES-OLD BUILDING.\nMARQUETRY SHOOTING STARS AND A LOBSTER.\nPLASTER SCONCES BY C\u00d4ME CL\u00c9RINO.\nJOINERY BY A MARSEILLE CARPENTER.\nBRING SOMEONE WHO SPEAKS WINE.\nIN A WORD: DAPPER.",
+  "alt_text": "Arcane 17, Le Marais, Paris. A small wood-panelled tavern with a ribbed steel bar, black bentwood stools and a tall white plaster sconce."
+}
