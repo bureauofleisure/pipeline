@@ -1,368 +1,42 @@
 {
  "sets": [
   {
-   "id": "mills",
+   "id": "provencal",
    "urls": [
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston1.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston1-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston10.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston10-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston11.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston11-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston12.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston12-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston13.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston13-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston14.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston2.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston2-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston3.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston4.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Millhouse-Charleston4-scaled.jpg"
+    "https://www.rodolpheparente.com/site/assets/files/1692/rodolphe_parente_hotel_provenc_al_12.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1755/rodolphe_parente_hotel_provenc_al_20.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1695/rodolphe_parente_hotel_provenc_al_23.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1695/rodolphe_parente_hotel_provenc_al_24.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1697/rodolphe_parente_hotel_provenc_al_16.2022x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1694/rodolphe_parente_hotel_provenc_al_19.2400x0.jpg"
    ]
   },
   {
-   "id": "central",
+   "id": "fernet",
    "urls": [
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis1.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis10.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis10-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis11.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis11-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis12.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis12-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis13.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis14.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis14-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis15.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis2.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis2-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis3.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis4.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis4-scaled.jpg"
+    "https://www.rodolpheparente.com/site/assets/files/1862/le-fernet_c_giulio-ghirardi2.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1865/le-fernet_c_giulio-ghirardi1.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1865/le-fernet_c_giulio-ghirardi10.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1866/le-fernet_c_giulio-ghirardi4.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1867/le-fernet_c_giulio-ghirardi6.2400x0.jpg",
+    "https://www.rodolpheparente.com/site/assets/files/1867/le-fernet_c_giulio-ghirardi5.2400x0.jpg"
    ]
   },
   {
-   "id": "sofitel",
+   "id": "lucile2",
    "urls": [
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/0007_221202_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/0643_230624_Sofitel-1.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/0663_230624_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/5442_221201_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/5709_221201_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6164_221202_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6249_221202_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6295_221202_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6404_221203_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6411_221203_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6430_221203_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6566_221203_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6592_221203_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6704_221203_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6815_221203_Sofitel.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/6837_221203_Sofitel.jpg"
+    "https://electricbowery.com/wp-content/uploads/2026/04/DSC00337-2.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/04/DSC00424.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/04/DSC00437.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/04/DSC00451.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/04/DSC00541-2.jpg",
+    "https://electricbowery.com/wp-content/uploads/2026/04/DSC00569-2.jpg"
    ]
   },
   {
-   "id": "granduca",
+   "id": "lebonnosh2",
    "urls": [
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/0210_250312_Granduca.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/0210_250312_Granduca-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/0759_250313_Granduca.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/0987_250313_Granduca.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/1141_250313_Granduca-1.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/1717_250314_Granduca.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/1765_250306_Granduca.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/1871_250306_Granduca.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/1931_250306_Granduca.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/1931_250306_Granduca-scaled.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/1962_250306_Granduca.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/04/2053_250306_Granduca.jpg"
-   ]
-  },
-  {
-   "id": "nubeluz",
-   "urls": [
-    "http://static1.squarespace.com/static/62d05e3e529a4114ea3388ef/6321b6818580b9135735f777/644b95fbab183a5eb7cc4dc8/1685697506904/220912_RITZ_NUBELUZ13300.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/59ca1310-6fbb-4527-bf10-5f8cd554f48b/Nubeluz+-+Ritz-Carlton+-+1.jpeg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/fe4b3c09-e858-49af-846c-7b9de4dbb6a2/220912_RITZ_NUBELUZ13300.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "sohobeach",
-   "urls": [
-    "http://static1.squarespace.com/static/62d05e3e529a4114ea3388ef/6321b6818580b9135735f777/643d30067127f828f81d33cc/1681734062769/Soho+House+Miami_+9_MBDS_%C2%A9+James+McDonald_C.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/bcd11a71-e7e5-4dc5-bae6-1935670659f9/Soho-House-Miami+Interior+Design+by+MBDS+15.jpeg?format=2500w"
-   ]
-  },
-  {
-   "id": "surrey",
-   "urls": [
-    "http://static1.squarespace.com/static/62d05e3e529a4114ea3388ef/6321b6818580b9135735f777/68b5ada1a9a1e11d654cec9b/1759146744738/2025_CNY_Facilities_Lobby_WhatTheFox-0064.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/5e18fb8b-8d5f-4c00-8e51-5a15dfeeddba/2025_CNY_Facilities_Lobby_WhatTheFox-0057.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/5ea75a13-9e1d-4933-adda-5b0a8e922246/2025_CNY_Facilities_Lobby_WhatTheFox-0015.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/d8eb1b87-7f02-4304-965a-518354ef7b52/Corinthia_TheSurrey_NewYork_GrandDeluxeKing_0068.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/dde977f9-94ec-4496-9754-4bada08ed846/Corinthia_TheSurrey_NewYork_GrandDeluxeKing_1604.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62d05e3e529a4114ea3388ef/e10782d6-455e-46b9-b041-1e986f25dea7/Corinthia_TheSurrey_NewYork_GrandDeluxeKing_0014.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "lexyard",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780862185-YMOQ6DGWV9FDJ0SPQUUA/Avroko-LexYard-JoeThomas-082025-1.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780862417-0C91H9UQ7BLR2ERJ8UIP/Avroko-LexYard-JoeThomas-082025-2.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780863868-J934IG1LG6TED8R4EZE2/Avroko-LexYard-JoeThomas-082025-3.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780864125-VTN262QIMJM6GVLT2SSX/Avroko-LexYard-JoeThomas-082025-4.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780865672-3V8S99F23SE94ZOJG9WS/Avroko-LexYard-JoeThomas-082025-6.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780867079-A1WETWWOW5ZTCT0RUO62/Avroko-LexYard-JoeThomas-082025-7.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780868702-UXOQIYVLWWDQCFYM8V58/Avroko-LexYard-JoeThomas-082025-8.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780870141-V6TZ0K0UZF874R2RLY6Z/Avroko-LexYard-JoeThomas-082025-9.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780871596-Y0HXBKBHK2OBBNX71LWX/Avroko-LexYard-JoeThomas-082025-10.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780873115-844BKA56OZK9NO5AAYA6/Avroko-LexYard-JoeThomas-082025-11.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780874727-46J1DS8LPJQS5E9DP81H/Avroko-LexYard-JoeThomas-082025-12.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780875894-LME75DOIUYJ124XG5QQI/Avroko-LexYard-JoeThomas-082025-13.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780877137-MFAIXSNUQV1QQX2A5FXR/Avroko-LexYard-JoeThomas-082025-14.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780878733-XN7BIGIRTYUUOVHZGE5F/Avroko-LexYard-JoeThomas-082025-15.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780881245-NXALSCZ5QAIGOFBGA42G/Avroko-LexYard-JoeThomas-082025-16.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1759780883076-J9GJSBMCY92FV8OCGVT6/Avroko-LexYard-JoeThomas-082025-17.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "piaule",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630264931098-8CEEDDPPWA47AGR3J6OI/JoeThomas-Piaule-NewYork-Catskills-1.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265128763-0UM98TC044L84U1C5EYG/JoeThomas-Piaule-NewYork-Catskills-6.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265182034-PI1ITR393JDSC58KYQIP/JoeThomas-Piaule-NewYork-Catskills-7.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265192217-I1HEXEJXIT5IHXP47GN8/JoeThomas-Piaule-NewYork-Catskills-8.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265223069-IG8VDMCXECL68996BE2H/JoeThomas-Piaule-NewYork-Catskills-9.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265266776-WLMNOJFX5QPS81AB5FYQ/JoeThomas-Piaule-NewYork-Catskills-10.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265357986-EPIXJEANXCYXF7YI21LO/JoeThomas-Piaule-NewYork-Catskills-12.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265374486-XFKXPMU3U4TKFGGM7FYI/JoeThomas-Piaule-NewYork-Catskills-13.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265415441-KR9BF34Q3NJYXWV0V8RX/JoeThomas-Piaule-NewYork-Catskills-15.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265424351-R1GENQI8D2HDVPHX4VO4/JoeThomas-Piaule-NewYork-Catskills-16.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630265448889-YZBWBDJVJ3T12BDESGOI/JoeThomas-Piaule-NewYork-Catskills-18.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1630266103600-91IIMGGZV9FY23YNAIMC/JoeThomas-Piaule-NewYork-Catskills-5.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "raffles",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1686252117146-512JS3RQ9XZG76ISE1JB/Joe-Thoams-Photography-Raffles-Boston-Hotel-1.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1686252117284-EM5AWJREBMF3IM5VU57X/Joe-Thoams-Photography-Raffles-Boston-Hotel-2.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1686252121056-TXA6OYSZGGR6DFNHUAC6/Joe-Thoams-Photography-Raffles-Boston-Hotel-3.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1686252121230-EW5Z2SZ9N6BTY8MCP6R4/Joe-Thoams-Photography-Raffles-Boston-Hotel-4.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1686252126687-H3KSXA6PLL0RLCPJ5C0C/Joe-Thoams-Photography-Raffles-Boston-Hotel-5.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1686252126870-JPMKQIOENHY5R8MP6HD7/Joe-Thoams-Photography-Raffles-Boston-Hotel-6.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1686252129515-50O4NZ3XUS3G26W9VSOI/Joe-Thoams-Photography-Raffles-Boston-Hotel-7.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "firehouse",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778692407-JFCFDZX6GKTDW7VMGPJJ/Joliet-Firehouse-Final-9949.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778702353-BW2SW7GGZJQDES3TABBQ/Joliet-Firehouse-Final-9920.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778723871-M89PZ1KKFA65PEUVG1NN/Joliet-Firehouse-Final-9632.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778763472-57OI6SL557PLQ8Y70305/Joliet-Firehouse-Final-9390.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778787962-IIKCN1CJK2I7UFNFCCPJ/Joliet-Firehouse-Final-9311.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778797603-ZLPFRRXUGVHGXGO4ZY1R/Joliet-Firehouse-Final-9258.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778806171-B7OHEY2HQDG4ZATNOX9I/Joliet-Firehouse-Final-9286.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778835407-GDZ31MM9GV1CFAZK4R4G/Joliet-Firehouse-Final-9206.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778868554-23U6RVYA1N7URQZ5QM1V/Joliet-Firehouse-Final-9109.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778881714-3FNTGDDARVXFLEU1J0VG/Joliet-Firehouse-Final-9020.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585778895551-CVSED5OVMWW7GF8O0WXC/Joliet-Firehouse-Final-8932.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/5e692638df65e5097490566e/1585779000120-IWWVBFMN6DDPH71YAUHF/Joliet-Firehouse-Final-9245.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "national",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134482163-A1H2JUOT8X9RSN74RLMT/The_National_CT_Interiors_0183.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134489343-L95SY87NUBEG3JPYKCJR/The_National_CT_Interiors_0124.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134499363-YDFKRTWCLUFGAHNPRFX3/The_National_CT_Interiors_0195.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134511487-O9EO8T2M20XAO3BRYEPS/The_National_CT_Interiors_0113.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134562731-29MSIXCBD98VVS5WYJUF/The_National_CT_Interiors_0050.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134571457-6RWMKQNPTZQV6KXM8I4A/The_National_CT_Interiors_0062.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134590691-PJKU7VEEMLQCURB5TFE9/The_National_CT_Interiors_0201.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "rosie",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493358438-RZ3C01JOXXVFSH1LHENP/0481_190820_Goodnight.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493436414-DDBYZZQ5DEWLBEUZWBKT/8452_190819_Goodnight.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493473880-1PVX9J9RDLBY8BA3GDTZ/8504_190819_Goodnight.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493481181-2B0NV031TI662VX3YTO2/8525_190819_Goodnight.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493487418-I9DVD7O5BZ51KG6P88NP/8572_190819_Goodnight.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493501603-KHZTNGG38RPQO0ST7TJZ/8476_190819_Goodnight.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "sapb",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409207359-42R4U3UWN54Z4H9KMLQR/Sant_Ambroeus_PB_Interiors_Dining_Room_155.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409340017-7XG123THBDBP1EAIQ1DM/Sant_Ambroeus_PB_Interiors_Dining_Room_139.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409409768-NJ8X8QMHKQ7C0J2IT942/Sant_Ambroeus_PB_Interiors_Dining_Room_112.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409466449-SSBUQ6V0QT4R3EO3DQ9L/Sant_Ambroeus_PB_Interiors_Dining_Room_126.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409616159-1E1LVRLEM6MWF2LV1FP9/Sant_Ambroeus_PB_Interiors_Dining_Room_024.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "sagres",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271062770-4E2BHCPFIPORKGTL3LSZ/experiemntal+porto+%C2%A9+mr.+tripper-1.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271072344-R55R4CZEESGGCXWU8N6P/experiemntal+porto+%C2%A9+mr.+tripper-5.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271081397-9JVPL1HDIBBKAKNQ7B4D/experiemntal+porto+%C2%A9+mr.+tripper-7.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271091055-3BPE2DXBXD3PULXMA8AP/experiemntal+porto+%C2%A9+mr.+tripper-9.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271096135-DVDU7WY76UW4L4W0CSWG/experiemntal+porto+%C2%A9+mr.+tripper-8.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271104467-1H4GC44NQ16128UG681O/experiemntal+porto+%C2%A9+mr.+tripper-10.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271120489-50GNA4BJYXWEWG9VV3T2/experiemntal+porto+%C2%A9+mr.+tripper-13.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271130489-SSTPCR5MW8PLKA57HCVS/experiemntal+porto+%C2%A9+mr.+tripper-16.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271136664-71D9L6YL2HMTHZB7B1Y5/experiemntal+porto+%C2%A9+mr.+tripper-17.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271145167-UHFG4GKQW699ZVM9RA4I/experiemntal+porto+%C2%A9+mr.+tripper-19.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271145225-VGURV7LQHHGFDN79D9VL/experiemntal+porto+%C2%A9+mr.+tripper-20.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271150372-MBRCH8KRD4XRFXA1EJYI/experiemntal+porto+%C2%A9+mr.+tripper-21.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271161469-OBD9YD251X1YVOFWIXNI/experiemntal+porto+%C2%A9+mr.+tripper-23.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271171080-P3KBSSKGE2BMRMJT32RS/experiemntal+porto+%C2%A9+mr.+tripper-25.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271179334-0OUPD8OLDU4C9E643BV7/experiemntal+porto+%C2%A9+mr.+tripper-26.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271185305-31XN3S8Z7D85585LBD09/experiemntal+porto+%C2%A9+mr.+tripper-28.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "montesol",
-   "urls": [
-    "http://static1.squarespace.com/static/55d6ed13e4b054689cae39ba/t/61447d8e3f6df22cb2d3a873/1631878594176/Montesol_AnaLui_Web-78.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431052372-LSZZRVSHCS2TEPU5HC43/montesol-experimental-mrtripper-14.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431071701-SYEZTZ9DVJVXRN1C3178/montesol-experimental-mrtripper-17.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431118470-0QO0O6E3QRENOZ3EOLGA/montesol-experimental-mrtripper-55.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431135087-CFNWA9FMW4YD71KXZ6Z6/montesol-experimental-mrtripper-61.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431177393-Y3NMSRH1ZDXW0OIAJCUH/montesol-experimental-mrtripper-84.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431194229-M50T6G3O4HSL79J0DF65/montesol-experimental-mrtripper-90.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431214266-JRU58LN6YU4RN8UL8CZT/montesol-experimental-mrtripper-103.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431232172-LIJZFY5IEN1TCLEHOR25/montesol-experimental-mrtripper-119.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431249075-UCGUMC8XEBXQ7TQTPP1V/montesol-experimental-mrtripper-120.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "vernick",
-   "urls": [
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Vernick-Fish-Philadelphia-2019-36.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Vernick-Fish-Philadelphia-2019-53.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Vernick-Fish-Philadelphia-2019-58.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Vernick-Fish-Philadelphia-2019-60.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Vernick-Fish-Philadelphia-2019-64.jpg"
-   ]
-  },
-  {
-   "id": "perle",
-   "urls": [
-    "https://design-milk.com/images/2026/07/CharlesandJulia-4762.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-4801.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-4805.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-4834.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-4879.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-4989.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-4996.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-5007.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-5027.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-5054.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-5075.jpg",
-    "https://design-milk.com/images/2026/07/CharlesandJulia-5089.jpg"
-   ]
-  },
-  {
-   "id": "rosemary",
-   "urls": [
-    "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/66a17eea63339536087d78b4/66e83ed974c13d6440215fa1/1728667059489/01_rosemary_april_2021_interiors17095_lo+res.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/0ad8a333-85a5-465b-967e-8585da9f1c38/rm-04.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/6ecfc253-fa27-4c7d-9309-eeb0767f4e5f/rm-02.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/8a8dfffb-f4d7-470a-92d0-876a9244a5c7/rm-03.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/aff85c66-7da8-4f73-9db7-4c65e18307ed/rm-06.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/bc5c9784-8ea6-47b5-b48b-96314cc8a81c/rm-08.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "lucine",
-   "urls": [
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_0.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_1.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_2.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_3.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_4.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_5.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_6.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_7.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_8.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_9.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_10.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_11.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_12.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_13.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_14.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_15.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_16.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_17.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_18.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_19.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_20.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_21.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_22.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_23.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_24.jpg",
-    "https://static-2026.dezeen.com/uploads/2024/08/hotel-lucine-kartwhee-studio-texas-motels-architecture_dezeen_2364_col_25.jpg"
-   ]
-  },
-  {
-   "id": "georgian",
-   "urls": [
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian1.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian2.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian3.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian4.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian5.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian6.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian7.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian8.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian9.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2023/12/the-georgian10.jpg"
-   ]
-  },
-  {
-   "id": "huntington",
-   "urls": [
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel1.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel2.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel3.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel4.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel5.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel6.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel7.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel8.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel9.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel10.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel11.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel12.jpg",
-    "https://hospitalitydesign.com/wp-content/uploads/2026/11/the-huntington-hotel13.jpg"
-   ]
-  },
-  {
-   "id": "colombe",
-   "urls": [
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs01.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs02.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs03.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs04.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs05.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs06.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs07.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs08.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs09.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs10.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs11.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs12.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs13.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs14.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs15.jpg",
-    "https://interiordesign.net/wp-content/uploads/2021/08/Interior-Design-Rottet-Studio-idx210801_rs16.jpg"
+    "https://images.ctfassets.net/k1tan84lsd0d/5Sg435E4In4Mo1VXU6Wwn8/7f934aa0f582b4a291aef48161446960/LeBonNosh_13.jpg?w=2500"
    ]
   }
  ]
