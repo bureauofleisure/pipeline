@@ -1,43 +1,43 @@
 {
  "job": "harvest",
- "at": "2026-12-14T00:09:27Z",
+ "at": "2026-12-20T14:56:33Z",
  "ok": true,
  "stats": {
-  "items": 258,
-  "pages_fetched": 258,
+  "items": 265,
+  "pages_fetched": 265,
   "page_errors": 0,
   "feeds": 27,
   "feed_errors": [],
-  "with_4_photos": 168,
+  "with_4_photos": 170,
   "sources": {
    "ArchDaily": {
     "pages": 4,
-    "median_text": 1205,
+    "median_text": 3707,
     "median_photos": 6
    },
    "Architectural Digest": {
-    "pages": 1,
-    "median_text": 6000,
+    "pages": 2,
+    "median_text": 4344,
     "median_photos": 1
    },
    "Atlas Obscura": {
-    "pages": 4,
-    "median_text": 4904,
+    "pages": 5,
+    "median_text": 3808,
     "median_photos": 1
    },
    "Conde Nast Traveler": {
-    "pages": 7,
+    "pages": 8,
     "median_text": 6000,
-    "median_photos": 2
+    "median_photos": 1
    },
    "Design Milk": {
-    "pages": 2,
-    "median_text": 6000,
-    "median_photos": 24
-   },
-   "Designboom architecture": {
     "pages": 5,
     "median_text": 6000,
+    "median_photos": 8
+   },
+   "Designboom architecture": {
+    "pages": 1,
+    "median_text": 5830,
     "median_photos": 1
    },
    "Dezeen Awards hospitality": {
@@ -57,8 +57,8 @@
    },
    "Dezeen interiors": {
     "pages": 12,
-    "median_text": 3469,
-    "median_photos": 16
+    "median_text": 3769,
+    "median_photos": 22
    },
    "Dezeen restaurants": {
     "pages": 12,
@@ -66,34 +66,34 @@
     "median_photos": 19
    },
    "Eater Austin": {
-    "pages": 8,
+    "pages": 9,
     "median_text": 6000,
     "median_photos": 2
    },
    "Eater Los Angeles": {
-    "pages": 7,
-    "median_text": 5054,
+    "pages": 9,
+    "median_text": 6000,
     "median_photos": 1
    },
    "Eater Miami": {
-    "pages": 6,
+    "pages": 7,
     "median_text": 6000,
     "median_photos": 1
    },
    "Eater New York": {
-    "pages": 7,
-    "median_text": 4473,
+    "pages": 8,
+    "median_text": 5953,
     "median_photos": 1
    },
    "Elle Decor": {
-    "pages": 8,
-    "median_text": 4135,
+    "pages": 5,
+    "median_text": 4856,
     "median_photos": 2
    },
    "Galerie": {
-    "pages": 1,
-    "median_text": 3719,
-    "median_photos": 25
+    "pages": 4,
+    "median_text": 5677,
+    "median_photos": 27
    },
    "Hotel Designs": {
     "pages": 11,
@@ -112,7 +112,7 @@
    },
    "Resy": {
     "pages": 1,
-    "median_text": 6000,
+    "median_text": 762,
     "median_photos": 3
    },
    "Sight Unseen": {
@@ -122,18 +122,18 @@
    },
    "Sleeper": {
     "pages": 12,
-    "median_text": 4286,
+    "median_text": 4481,
     "median_photos": 1
    },
    "The Spaces": {
-    "pages": 2,
-    "median_text": 2885,
+    "pages": 3,
+    "median_text": 1748,
     "median_photos": 0
    },
    "Wallpaper": {
-    "pages": 12,
-    "median_text": 5268,
-    "median_photos": 11
+    "pages": 9,
+    "median_text": 6000,
+    "median_photos": 17
    }
   }
  },

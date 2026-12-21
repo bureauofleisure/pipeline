@@ -3364,6 +3364,78 @@
    "auto": true,
    "platform": "unknown",
    "notes": "Added automatically from 2 credit(s) in the harvest, 2026-12-14."
+  },
+  {
+   "name": "Mikiko Kikuyama",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://mikikokikuyama.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "wordpress",
+   "notes": "Added automatically from 2 credit(s) in the harvest, 2026-12-20."
+  },
+  {
+   "name": "Marc Frames",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://marcframes.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "wordpress",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-20."
+  },
+  {
+   "name": "Aaron Dougherty",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.aarondoughertyphoto.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "squarespace",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-20."
+  },
+  {
+   "name": "Lacey Land",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.laceyland.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-20."
+  },
+  {
+   "name": "Mcguire McManus",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://www.mcguiremcmanus.com/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "squarespace",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-20."
+  },
+  {
+   "name": "Four Seasons",
+   "category": "photographer",
+   "tier": 1,
+   "region": "global",
+   "url": "https://fourseasons.studio/",
+   "feed": null,
+   "archive": true,
+   "auto": true,
+   "platform": "unknown",
+   "notes": "Added automatically from 1 credit(s) in the harvest, 2026-12-20."
   }
  ]
 }

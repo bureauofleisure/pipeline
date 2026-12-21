@@ -1,19 +1,19 @@
 {
-  "checked": "2026-12-13T22:53:36Z",
+  "checked": "2026-12-20T13:21:04Z",
   "sources": [
     {
       "name": "Dezeen interiors",
       "tier": 2,
       "category": "design_press",
-      "site": 200,
+      "site": "error: HTTPError",
       "feed": "200 lenient",
-      "items": 12
+      "items": 14
     },
     {
       "name": "Dezeen hotels",
       "tier": 2,
       "category": "design_press",
-      "site": 200,
+      "site": "error: HTTPError",
       "feed": "200 lenient",
       "items": 11
     },
@@ -21,7 +21,7 @@
       "name": "Dezeen bars",
       "tier": 2,
       "category": "design_press",
-      "site": 200,
+      "site": "error: HTTPError",
       "feed": "200 lenient",
       "items": 17
     },
@@ -29,7 +29,7 @@
       "name": "Dezeen restaurants",
       "tier": 2,
       "category": "design_press",
-      "site": 200,
+      "site": "error: HTTPError",
       "feed": "200 lenient",
       "items": 16
     },
@@ -55,7 +55,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 16
+      "items": 13
     },
     {
       "name": "Architectural Digest",
@@ -143,7 +143,7 @@
       "category": "design_press",
       "site": 200,
       "feed": "200 lenient",
-      "items": 24
+      "items": 23
     },
     {
       "name": "Roman and Williams",
@@ -501,7 +501,7 @@
       "name": "Dezeen Awards hospitality",
       "tier": 2,
       "category": "awards",
-      "site": 200,
+      "site": "error: HTTPError",
       "feed": "200 lenient",
       "items": 11
     },
@@ -1397,7 +1397,7 @@
       "name": "Don Riddle",
       "tier": 1,
       "category": "photographer",
-      "site": "error: URLError",
+      "site": "error: HTTPError",
       "feed": null,
       "items": 0
     },
@@ -1925,7 +1925,7 @@
       "name": "Casa Neos",
       "tier": 1,
       "category": "photographer",
-      "site": 200,
+      "site": "error: URLError",
       "feed": null,
       "items": 0
     },
@@ -2147,6 +2147,54 @@
     },
     {
       "name": "Rose Ink Workshop",
+      "tier": 1,
+      "category": "studio",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Matthieu Salvaing",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Camila Falquez",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Binyan Studios",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Sacha Maric",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Colin Clark",
+      "tier": 1,
+      "category": "photographer",
+      "site": 200,
+      "feed": null,
+      "items": 0
+    },
+    {
+      "name": "Ken Fulk",
       "tier": 1,
       "category": "studio",
       "site": 200,

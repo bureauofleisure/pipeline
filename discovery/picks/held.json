@@ -1,5 +1,5 @@
 {
- "about": "Picks viewed and validated but not yet batched. 2026-12-07: next free index 0057 (0054 to 0056 in batch 2026-W50; 0048 Bar Bardo rebatched there). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
+ "about": "Picks viewed and validated but not yet batched. 2026-12-14: next free index 0058 (0057 in batch 2026-W51). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
  "posts": [],
  "candidates": [
   {
@@ -27,8 +27,46 @@
    "designer": "Bétyle Studio",
    "credit": "Axel Aurejac",
    "source_url": "https://www.dezeen.com/2026/10/06/arcane-17-restaurant-betyle-studio/",
-   "viewed": "2026-12-07",
-   "note": "Basque and Catalan restaurant in the Marais; 9 of 12 Dezeen frames PASS 2026-12-07 (bar with marquetry hood, dining room, street view, tables, corner). Held only because Bar Bardo took the batch's one Dezeen slot (25% cap in a 4-post batch). Use next week; look for Bétyle Studio's own page first. Frame stems col_0, col_10, col_2-1, col_4, col_8 are the strongest; preview again before listing."
+   "viewed": "2026-12-14",
+   "note": "Basque and Catalan restaurant in the Marais; 9 of 12 Dezeen frames PASS 2026-12-07 (bar with marquetry hood, dining room, street view, tables, corner). Held only because Bar Bardo took the batch's one Dezeen slot (25% cap in a 4-post batch). Use next week; look for Bétyle Studio's own page first. Frame stems col_0, col_10, col_2-1, col_4, col_8 are the strongest; preview again before listing. 2026-12-14: previewed again, 7 of 10 PASS; col_2 and col_2-1 are the same street view (use one). Listed five: bar with marquetry hood, tables corner, dining corner with bar edge, panelling with banquette, street view. Axel Aurejac's own project page (axelaurejac.com/work/arcane-17) is lazy-loaded and gave no originals. Held again: the only other usable places this week were Oscuro Ramen (Dezeen) and Little Palm Island (US); with one US post the batch fails the 25% Dezeen cap and the 60% US floor.",
+   "photos": [
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_0.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_3.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_9.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_5.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/10/arcane-17-betyle-studio-restaurant-paris-france_dezeen_2364_col_2-1.jpg"
+   ]
+  },
+  {
+   "place": "Oscuro Ramen",
+   "neighborhood": "Roma",
+   "city": "Mexico City",
+   "designer": "García de Alba + Ponce Arquitectos",
+   "credit": "Alejandro Ramírez Orozco",
+   "source_url": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
+   "viewed": "2026-12-14",
+   "photos": [
+    "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_9.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_31.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_14.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_17.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_37.jpg"
+   ],
+   "note": "Mid-century Japanese ramen and hi-fi room in the 1908 Edificio Rio de Janeiro, walnut panelling, oak beam grid, olive velvet booths, terrazzo. Only 7 of 37 Dezeen frames PASS (most fail blockiness); col_17 and col_18 are the same view. Five listed: window dining room, portrait dining corner, enfilade, poster wall, street corner. Dezeen JPEGs have benched before after a PASS preview (Bar Bardo), so re-preview before batching and look for the studio's or photographer's originals. Word idea SMOKY or LACQUERED; BRING SOMEONE WHO HAS BEEN TO JAPAN. TWICE. (listening bar)."
+  },
+  {
+   "place": "Harbour Club",
+   "city": "Miami",
+   "credit": "Joe Thomas",
+   "source_url": "https://www.joethomasphoto.com/harbour-club/",
+   "viewed": "2026-12-14",
+   "photos": [
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173235375-67VM4Y91A4GAGJJO54ON/HarbourClub-202410-JoeThomas-13.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173237731-J7TL62YOD2U7R00JMNO6/HarbourClub-202410-JoeThomas-15.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173238390-JC1LYU7WP4LXO6C6MOVX/HarbourClub-202410-JoeThomas-18.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173242532-MHEYL01Y6CF5G8S8SWP4/HarbourClub-202410-JoeThomas-22.jpg?format=2500w"
+   ],
+   "note": "7 of 9 PASS; dining rooms with palm-leaf lamps and blue banquettes. Held: Joe Thomas took the batch's one photographer slot (Little Palm Island), designer and facts not yet sourced, and it may be a members' club (same question as the Harvard Club)."
   }
  ]
 }

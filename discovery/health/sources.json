@@ -1,16 +1,22 @@
 {
  "job": "sources",
- "at": "2026-12-13T22:53:36Z",
+ "at": "2026-12-20T13:21:04Z",
  "ok": true,
  "stats": {
-  "checked": 269,
+  "checked": 275,
   "unreachable": [
+   "Dezeen interiors",
+   "Dezeen hotels",
+   "Dezeen bars",
+   "Dezeen restaurants",
    "Hollie Bowden",
    "Ace Hotel press",
+   "Dezeen Awards hospitality",
    "Stack Studio",
    "Don Riddle",
    "Rockwell Group",
-   "Paul Bowyer"
+   "Paul Bowyer",
+   "Casa Neos"
   ],
   "feeds_with_no_items": [
    "Frame",

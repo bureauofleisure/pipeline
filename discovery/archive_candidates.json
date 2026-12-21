@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-14T00:21:15Z",
+ "searched": "2026-12-21T06:11:46Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,29 +7,21 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 1,
-  "results": 8,
-  "items_opened": 0,
+  "searches": 6,
+  "results": 26,
+  "items_opened": 1,
   "offtopic": 0,
   "rights": 0,
-  "size": 1,
+  "size": 0,
   "type": 0,
-  "errors": [
-   "search Millennium Biltmore Hotel Los Angeles lobby: HTTPError HTTP Error 503: Service Unavailable",
-   "search Menger Hotel San Antonio: HTTPError HTTP Error 503: Service Unavailable",
-   "search Bemelmans Bar Carlyle: HTTPError HTTP Error 525: <none>",
-   "search Caffe Reggio interior: HTTPError HTTP Error 503: Service Unavailable",
-   "search Russian and Turkish Baths East Village: TimeoutError The read operation timed out"
-  ],
+  "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 7,
-  "tif_header_misses": [
-   "bshaer/fl/fl0900/fl0981/sheet/00001u.tif: HTTP 404"
-  ],
+  "other_collections": 25,
+  "tif_header_ok": 1,
   "targets_tried": 6
  },
- "next_target": 14,
+ "next_target": 58,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -110,7 +102,7 @@
      "width": 4979,
      "height": 3618,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "harding, warren g. stewart, arthur w. roosevelt, theodore pershing, john j. \"black jack\" historic american buildings survey lansberry, homer h. cary, brian smalling, walter, jr menger, w. a. taft, william howard",
+     "author": "pershing, john j. \"black jack\" taft, william howard harding, warren g. smalling, walter, jr lansberry, homer h. stewart, arthur w. historic american buildings survey cary, brian roosevelt, theodore menger, w. a.",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/tx0164/",
@@ -562,7 +554,7 @@
      "width": 4965,
      "height": 3968,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "giebner, robert c reid, merrit goodman, barney dolbeer & carson lumber company betts, mary beth reid, james w rand, marvin coronado beach company hotel del coronado corporation historic american buildings survey san diego historical society klein, william story, h l alessio, john s goodman trust babcock, elisha chinese seven companies tarr, jashina a woodward garden conservatory lake, ronald j wisley, phillip p spreckels, john d borchers, perry e buckley, marcie",
+     "author": "chinese seven companies babcock, elisha betts, mary beth hotel del coronado corporation dolbeer & carson lumber company tarr, jashina a story, h l reid, james w klein, william spreckels, john d goodman, barney historic american buildings survey buckley, marcie alessio, john s reid, merrit woodward garden conservatory wisley, phillip p coronado beach company san diego historical society lake, ronald j giebner, robert c rand, marvin borchers, perry e goodman trust",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ca0567/",
@@ -595,7 +587,7 @@
      "width": 4937,
      "height": 3658,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e kliwinski, leonard jandoli, liz historic american buildings survey mann & stern",
+     "author": "kliwinski, leonard jandoli, liz historic american buildings survey mann & stern boucher, jack e",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0035/",
@@ -691,7 +683,7 @@
      "width": 3630,
      "height": 4970,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mccormick, brian historic american buildings survey boucher, jack e jandoli, liz",
+     "author": "mccormick, brian jandoli, liz boucher, jack e historic american buildings survey",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0036/",
@@ -703,7 +695,7 @@
      "width": 4863,
      "height": 3586,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "boucher, jack e wininski, daniel j jandoli, liz historic american buildings survey dolinsky, paul d mccall, gregory c",
+     "author": "mccall, gregory c jandoli, liz dolinsky, paul d wininski, daniel j historic american buildings survey boucher, jack e",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0034/",
@@ -715,7 +707,7 @@
      "width": 3625,
      "height": 4893,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "kliwinski, leonard jandoli, liz mccall, gregory schlefer, marion k. boucher, jack e. historic american buildings survey mann & stern peters, michael wininski, daniel mccormick, brian",
+     "author": "mccall, gregory kliwinski, leonard peters, michael boucher, jack e. mccormick, brian wininski, daniel historic american buildings survey schlefer, marion k. mann & stern jandoli, liz",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0031/",
@@ -776,18 +768,6 @@
      "provider": "Library of Congress"
     },
     {
-     "title": "Lobby of the historic Brown Palace Hotel in Denver. The hotel, one of the first to employ an \"atrium style\" with entire floors exposed to the lobby, was built in 1892 of sandstone and red granite",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/48600/48689u.tif",
-     "width": 10304,
-     "height": 7439,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2016-01-01",
-     "source_page": "http://www.loc.gov/item/2017885319/",
-     "provider": "Library of Congress"
-    },
-    {
      "title": "Photographer Carol M. Highsmith pauses in her shoot of the Cliff Palace ruins at Mesa Verde National Park in southwestern Colorado's Montezuma County. Photographer Christy Brown",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/37400/37483u.tif",
      "width": 11608,
@@ -836,7 +816,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 6
+   "count": 5
   },
   {
    "place": "Hotel Congress",
@@ -1309,7 +1289,7 @@
      "width": 5000,
      "height": 3562,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "whittlesey, charles boucher, jack e. historic american buildings survey",
+     "author": "historic american buildings survey boucher, jack e. whittlesey, charles",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/az0024/",
@@ -1421,6 +1401,18 @@
      "provider": "Library of Congress"
     },
     {
+     "title": "The historic Gadsden Hotel, a Douglas, Arizona, landmark building near the Mexican border",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55143u.tif",
+     "width": 3536,
+     "height": 2745,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018703131/",
+     "provider": "Library of Congress"
+    },
+    {
      "title": "Mural rendition of the historic Gadsden Hotel, outside the hotel in Douglas, Arizona, on the Mexican border",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/55100/55197u.tif",
      "width": 10966,
@@ -1445,7 +1437,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 3
+   "count": 4
   },
   {
    "place": "Marcus Whitman Hotel",
@@ -1626,6 +1618,38 @@
    "city": "New York",
    "era": "1921",
    "notes": "Added 2026-12-07: Theatre District dining room with the caricature walls, still trading.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Tam O'Shanter",
+   "city": "Los Angeles",
+   "era": "1922",
+   "notes": "Added 2026-12-14: Los Feliz Boulevard Scottish inn, still trading (Eater LA dining report 2026-12-09). Eater's three photos are not enough; look for a photographer's set or the restaurant's press page.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Little Palm Island",
+   "city": "Florida Keys",
+   "era": "1988",
+   "notes": "Added 2026-12-14: picked as 0057 from Joe Thomas's 2025 set (joethomasphoto.com/little-palm-island, 23 PASS frames). Remaining public-room frames could serve a second post later.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Formosa Cafe",
+   "city": "Los Angeles",
+   "era": "1939",
+   "notes": "Added 2026-12-14: West Hollywood bar in a 1902 Red Car trolley, restored 2019. Look for the restoration photographer's set first.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Cafe Carlyle",
+   "city": "New York",
+   "era": "1955",
+   "notes": "Added 2026-12-14: supper club in the Carlyle with Marcel Vertes murals, still trading. Look for Rosewood press photographs or a photographer's set.",
    "candidates": [],
    "count": 0
   }
