@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-21T06:11:46Z",
+ "searched": "2026-12-21T16:05:08Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,20 +8,19 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 26,
-  "items_opened": 1,
-  "offtopic": 0,
+  "results": 72,
+  "items_opened": 0,
+  "offtopic": 1,
   "rights": 0,
   "size": 0,
   "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 25,
-  "tif_header_ok": 1,
+  "other_collections": 71,
   "targets_tried": 6
  },
- "next_target": 58,
+ "next_target": 64,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1650,6 +1649,38 @@
    "city": "New York",
    "era": "1955",
    "notes": "Added 2026-12-14: supper club in the Carlyle with Marcel Vertes murals, still trading. Look for Rosewood press photographs or a photographer's set.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "The Georgian",
+   "city": "Santa Monica",
+   "era": "1933",
+   "notes": "Added 2026-12-21: Fettle restoration, photographed by Douglas Friedman. hospitalitydesign.com serves only small files; look for a press kit or the photographer's originals.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "The Huntington Hotel",
+   "city": "San Francisco",
+   "era": "1924",
+   "notes": "Added 2026-12-21: Reopened 2026-03-01, Ken Fulk, photographed by Douglas Friedman. kenfulk.com/portfolio/the-huntington-hotel builds its gallery in the browser, so the harvest sees no photos.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "La Colombe d'Or",
+   "city": "Houston",
+   "era": "1979",
+   "notes": "Added 2026-12-21: 1923 mansion, a hotel since 1979. Rottet Studio, photographed by Eric Laignel (interiordesign.net 2021-08-02).",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Jeffrey's",
+   "city": "Austin",
+   "era": "1975",
+   "notes": "Added 2026-12-21: Clayton Korte page, Casey Dunn photographs: 3 of 5 PASS on 2026-12-21, needs one more frame.",
    "candidates": [],
    "count": 0
   }
