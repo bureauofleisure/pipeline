@@ -189,6 +189,10 @@ def page_text(page):
 def full_text(page):
     """Whole-page text, for photo credits only: Dezeen prints 'Photography by' in the header, outside <article>."""
     t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", page, flags=re.S)
+    # 2026-12-22: a block ends a sentence. Without this a caption ran into the next heading, so roundups gave
+    # credits like "José Hevia La Casa del Pirata" and "Anson Smart Cinderella" (Dezeen, 2026-12-20 harvest).
+    t = re.sub(r"</(?:p|figcaption|h[1-6]|li|div|td|dd|dt|blockquote|section|figure|header|footer)\s*>|<br\s*/?>",
+               " . ", t, flags=re.I)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
 
 
