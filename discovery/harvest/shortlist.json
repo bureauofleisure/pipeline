@@ -1,225 +1,1455 @@
 {
- "harvested": "2026-12-22T18:46:13Z",
+ "harvested": "2026-12-21T14:20:42Z",
  "items": [
   {
-   "link": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
-   "page_error": "HTTPError: HTTP Error 403: Forbidden",
-   "photos": []
+   "link": "https://www.kenfulk.com/portfolio/felix-roasting-co",
+   "title": "",
+   "text": "Felix Roasting Co Creating a glorious space and crafting the best coffee with the utmost care, we have elevated what has become a major part of many people\u2019s lives and honoring it as a shared experience. Our goal for Felix Roasting Company was to create the antithesis to the industrial styling of cafe culture. Instead of live-edge wood, concrete and steel, we envisioned a luxurious, elegant and highly aesthetic cafe that, through its design, would elevate the ritual of the daily coffee. We referenced classical architecture and the sacred geometry used in cathedrals as a way to define the space and create a central focal point. We also looked to old European cafe culture in Vienna and Milan as well as the Secessionist movement to inspire our brand identity and custom patterns for the wallpapers and upholstery. Hospitality Branding New York, NY Coffee View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/durham-ranch",
+    "https://www.kenfulk.com/portfolio/felix-roasting-co",
+    "https://www.kenfulk.com/portfolio/global-express",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
   },
   {
-   "link": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/",
-   "page_error": "HTTPError: HTTP Error 403: Forbidden",
-   "photos": []
+   "link": "https://www.kenfulk.com/portfolio/henry-hall-and-legacy-records",
+   "title": "",
+   "text": "Henry Hall & Legacy Records As designer and creative director for Henry Hall, a ground-up 33-story residential tower in Hudson Yards, we conceived everything from the name, brand identity, uniforms, design and the first two floors of hospitality spaces, which includes the highly acclaimed Legacy Records restaurant. Combining classic architectural details with bold color, custom details, vintage furnishings and opinionated artwork, we took high style and amped it up for a new generation. Nothing is meant to be too precious or pristine. It\u2019s not a single style or period we\u2019re re-creating, just a beautifully appointed space that feels like home. Legacy Records was designed as a series of refined yet laid-back spaces that would shift from mornings as a midtown cafe to evenings as a Hudson Yards hotspot with an extra easygoing vibe to suit weekend brunch service. Branding Hospitality New York, NY Music View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/halfway-house",
+    "https://www.kenfulk.com/portfolio/henry-hall-and-legacy-records",
+    "https://www.kenfulk.com/portfolio/hummingbird-hill",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
   },
   {
-   "link": "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup/",
-   "page_error": "HTTPError: HTTP Error 403: Forbidden",
-   "photos": []
+   "link": "https://www.kenfulk.com/portfolio/leos-oyster-bar",
+   "title": "",
+   "text": "Leo's Oyster Bar | Ken Fulk Leo's Oyster Bar We set out to create what we fondly called \u201ca daytime drinking establishment.\u201d We quickly transformed a 1,500-square-foot space in the Financial District into a retro-styled oyster bar. Serving Champagne and craft cocktails alongside raw bar offerings and seafood classics, the clients wanted to evoke a dapper vintage style mixed with a dash of the exotic. With just 66 seats in total, Leo\u2019s Oyster Bar was designed to be a cozy and glamorous jewel in the heart of San Francisco. Hospitality San Francisco, CA View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/la-taurine",
+    "https://www.kenfulk.com/portfolio/leos-oyster-bar",
+    "https://www.kenfulk.com/portfolio/little-saint",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
   },
   {
-   "link": "https://www.designbitches.com/hospitality-retail/jane-jones",
-   "title": "Jane Jones \u2014 Design, Bitches",
-   "text": "JANE JONES View fullsize View fullsize View fullsize View fullsize View fullsize View fullsize View fullsize View fullsize View fullsize View fullsize View fullsize JANE JONES About the Showroom + Brand Development Location : Los Angeles, Echo Park, CA Size: 500 sf Design, Bitches has designed an intimate showroom and office for fine jewelry brand Jane Jones. After years of development, Jones launched her namesake line combining meticulous and traditional craftsmanship with a 21st century attitude. The design reflects the brand ethos \u2013 experimental, flashy and fun. Filled with bespoke details, the space is comfortable and unexpected. Custom furniture and displays were developed uniquely for the brand and dovetail with its focus on one-off collaborations and commissions. Machined and reflective materials, soft mohair and carpet in contrasting colors invite touch and create an atmosphere that is at once cozy and energizing. Locally fabricated custom couches and displays punctuate the space, nestled into a re-mixed cabinet system by Jean Nouvel for Reform. The fixtures and finishes are designed to be moved and re-used with future expansion in mind. Working within an ordinary envelope we have created a colorful launching pad for the young brand. The creative partnership between Jane Jones and Design, Bitches extends to an entire universe, from website to branding, packaging and physical showroom. We worked in collaboration with Jane to create a unified creative direction across all touchpoints \u2013 physical space, brand identity, packaging and web. A timeless, minimalist aesthetic and strong color palette embody Jane Jones\u2019 modern luxury. Team Architecture, Interior Design, Lighting Design: Design, Bitches General Contractor: Joe Pacheco Fabrication: AFM Photography: Ye Rin Mok D,B Team : Rebecca Rudolph, Catherine Johnson, Margerie Bonnet, Emilie Jia",
+   "link": "https://www.kenfulk.com/portfolio/casadonna",
+   "title": "",
+   "text": "Casadonna | Ken Fulk Casadonna Casadonna is an Italian restaurant created in partnership with Groot Hospitality and Tao Group. The dramatic setting\u2014on the ground level of a waterfront 1926 historic landmark, The Miami Women\u2019s Club\u2014was the primary design inspiration. From the start, designer and creative director Ken Fulk set out to pay tribute to the building\u2019s history, location and remarkable architecture, all while curating a newly transportive experience for Miami\u2019s next generation of culturally minded citizens. Hospitality Miami, FL View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/casa-grande",
+    "https://www.kenfulk.com/portfolio/casadonna",
+    "https://www.kenfulk.com/portfolio/chalet-style",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
+  },
+  {
+   "link": "https://www.kenfulk.com/portfolio/commodore-perry-estate",
+   "title": "",
+   "text": "Commodore Perry Estate Originally the home of Edgar and Lutie Perry, this 10-acre property was designed in the 1920s as a transportive oasis in the middle of Austin. The large Italianate mansion, with its formal gardens, is listed on the National Register of Historic Places. Perry sold the estate in 1944, declaring that the mansion was: \u201cA great place to throw a party, but too big to live in.\u201d As partner and creative director, Ken Fulk\u2014in collaboration with Auberge Resorts and architect Stefanos Polyzoides\u2014returned the property to its former glory and expanded to create a highly anticipated urban destination resort and private club, The Commodore Perry Estate. Hospitality Branding Austin, TX Estate View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/chalet-style",
+    "https://www.kenfulk.com/portfolio/commodore-perry-estate",
+    "https://www.kenfulk.com/portfolio/cypress-grove",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
+  },
+  {
+   "link": "https://www.kenfulk.com/portfolio/noda",
+   "title": "",
+   "text": "Noda The client came to us with the idea of a 10-seat, highly curated omakase restaurant featuring an undiscovered star sushi chef he had met in Japan. Scouting the site\u2019s unassuming and badly lit entrance, we accepted the challenge to create an 800-square- foot restaurant that would transport guests to a magical and unforgettable experience. Inspired by Japanese design traditions and the idea of finding an undiscovered hidden treasure, we transformed the challenging space into a mysterious jewel box with dark, glossy millwork, custom lighting and intriguing patterns. Hospitality Branding New York, NY Restaurant View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/miller-and-lux",
+    "https://www.kenfulk.com/portfolio/noda",
+    "https://www.kenfulk.com/portfolio/peep-show-s-big-reveal",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
+  },
+  {
+   "link": "https://www.kenfulk.com/portfolio/little-saint",
+   "title": "",
+   "text": "Little Saint | Ken Fulk Little Saint Little Saint is a 100% plant-based restaurant, coffee bar, wine lounge, cocktail bar and events venue located in downtown Healdsburg in Sonoma County, California. Born from a passionate collaboration between owners Laurie and Jeff Ubben, Executive Director Jenny Hess, and Creative Director Ken Fulk, Little Saint is dedicated to climate justice, animal welfare, and kindness for all beings with a mindfulness of sustainable practices and support for emerging makers and musicians. Hospitality Healdsburg, CA View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/leos-oyster-bar",
+    "https://www.kenfulk.com/portfolio/little-saint",
+    "https://www.kenfulk.com/portfolio/loomis-lodge",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
+  },
+  {
+   "link": "https://www.kenfulk.com/portfolio/sadelle-s-las-vegas",
+   "title": "",
+   "text": "Sadelle's Las Vegas At 10,000 square feet, the pastel, lacquered Sadelle\u2019s at the Bellagio is a feast for the senses. Following our renowned Las Vegas collaboration with Major Food Group on Carbone restaurant at Aria, we created our second outpost of Sadelle\u2019s, an all-day brasserie inspired by the exuberance of Belle Epoque Paris. Embracing the setting of the Bellagio conservatory, we enhanced the drama of the gardens outside the windows by bringing in florals and colorful patterns in the upholstery. We went all out and combined boathouse stripes with small-scale animal prints and florals and merged that with colorful stone, classic brass, wood and woven cane, for an overall effect that feels intriguing yet timeless. Branding Hospitality Las Vegas, NV Restaurant View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/russian-river-compound",
+    "https://www.kenfulk.com/portfolio/sadelle-s-las-vegas",
+    "https://www.kenfulk.com/portfolio/saint-josephs-arts-society",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
+  },
+  {
+   "link": "https://www.kenfulk.com/portfolio/domaine-de-la-cavaliere",
+   "title": "",
+   "text": "Domaine de la Cavali\u00e8re This 100-acre working farm is tucked against the Luberon mountains in southern France. Surrounded by vineyards and olive groves, Ken Fulk repaired the 17th-century farmhouse and revitalized the grand potager, bringing the property up to date as a peaceful getaway for long family vacations. Each room in the main house, which includes the former bergerie (now a dining room), a wine cave, two kitchens, living rooms, a library and eight bedrooms, has been furnished with a transportive mix of antique and modern pieces. Additional guest quarters were added in the former barn, along with a caretaker\u2019s studio, a modern gym and a fully outfitted hammam. Lavender-hued tennis courts, a folly-like greenhouse, and a well-equipped outdoor kitchen complete the estate. Residential Provence, FR Restoration View Grid / Gallery",
+   "photos": [],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://www.instagram.com/kenfulkinc/",
+    "https://www.kenfulk.com/",
+    "https://www.kenfulk.com/_next/static/css/f8be7c48d3875a46.css",
+    "https://www.kenfulk.com/about",
+    "https://www.kenfulk.com/apple-touch-icon-114x114.png",
+    "https://www.kenfulk.com/apple-touch-icon-120x120.png",
+    "https://www.kenfulk.com/apple-touch-icon-144x144.png",
+    "https://www.kenfulk.com/apple-touch-icon-152x152.png",
+    "https://www.kenfulk.com/apple-touch-icon-57x57.png",
+    "https://www.kenfulk.com/apple-touch-icon-60x60.png",
+    "https://www.kenfulk.com/apple-touch-icon-72x72.png",
+    "https://www.kenfulk.com/apple-touch-icon-76x76.png",
+    "https://www.kenfulk.com/collaborations",
+    "https://www.kenfulk.com/collections/Fine-art",
+    "https://www.kenfulk.com/collections/all-lighting",
+    "https://www.kenfulk.com/collections/all-products-Garden",
+    "https://www.kenfulk.com/collections/best-in-show",
+    "https://www.kenfulk.com/collections/candles-and-scents_all",
+    "https://www.kenfulk.com/collections/decorative-accessories",
+    "https://www.kenfulk.com/collections/furniture",
+    "https://www.kenfulk.com/collections/tabletop",
+    "https://www.kenfulk.com/collections/textiles",
+    "https://www.kenfulk.com/discover",
+    "https://www.kenfulk.com/faq",
+    "https://www.kenfulk.com/favicon-128.png",
+    "https://www.kenfulk.com/favicon-16x16.png",
+    "https://www.kenfulk.com/favicon-196x196.png",
+    "https://www.kenfulk.com/favicon-32x32.png",
+    "https://www.kenfulk.com/favicon-96x96.png",
+    "https://www.kenfulk.com/perennials-sutherland-x-ken-fulk",
+    "https://www.kenfulk.com/pierre-frey-x-ken-fulk",
+    "https://www.kenfulk.com/portfolio",
+    "https://www.kenfulk.com/portfolio/dirty-french",
+    "https://www.kenfulk.com/portfolio/domaine-de-la-cavaliere",
+    "https://www.kenfulk.com/portfolio/duncan-house",
+    "https://www.kenfulk.com/privacy-policy",
+    "https://www.kenfulk.com/products/ken-fulk-gift-card",
+    "https://www.kenfulk.com/search",
+    "https://www.kenfulk.com/shipping-and-returns-policy",
+    "https://www.kenfulk.com/terms-of-use",
+    "https://www.kenfulk.com/the-ken-edit",
+    "https://www.kenfulk.com/the-rug-co-x-ken-fulk",
+    "https://www.kenfulk.com/the-urban-electric-co-x-ken-fulk",
+    "https://www.kenfulk.com/trade-program",
+    "https://www.kenfulk.com/who-we-are",
+    "https://www.tiktok.com/@kenfulk"
+   ]
+  },
+  {
+   "link": "https://www.robertmckinley.com/the-national/",
+   "title": "The National Restaurant | Interior Design \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services",
+   "text": "The National Restaurant | Interior Design \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services Menu prev / next 1 2 3 4 5 6 7 8 9 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7",
    "photos": [
     {
-     "url": "http://static1.squarespace.com/static/62a7bdffa920394b61e1f996/62a7c66666a92635d80dcd87/6913b87f5ac36879fbc3a5a5/1797643508333/DB_Hospitality%2BRetail_JaneJones_08.jpg?format=1500w",
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134482163-A1H2JUOT8X9RSN74RLMT/The_National_CT_Interiors_0183.jpg",
      "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/0b1f7309-6be5-4337-bf9b-a37a4885f0b4/DB_Hospitality%2BRetail_JaneJones_09.jpg",
-     "width_hint": 2001
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134482163-A1H2JUOT8X9RSN74RLMT/The_National_CT_Interiors_0183.jpg?format=1500w",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/0b1f7309-6be5-4337-bf9b-a37a4885f0b4/DB_Hospitality%2BRetail_JaneJones_09.jpg?format=1000w",
-     "width_hint": 1000
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134489343-L95SY87NUBEG3JPYKCJR/The_National_CT_Interiors_0124.jpg",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/0b1f7309-6be5-4337-bf9b-a37a4885f0b4/DB_Hospitality%2BRetail_JaneJones_09.jpg?format=100w",
-     "width_hint": 100
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134489343-L95SY87NUBEG3JPYKCJR/The_National_CT_Interiors_0124.jpg?format=1500w",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/0b1f7309-6be5-4337-bf9b-a37a4885f0b4/DB_Hospitality%2BRetail_JaneJones_09.jpg?format=1500w",
-     "width_hint": 1500
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134499363-YDFKRTWCLUFGAHNPRFX3/The_National_CT_Interiors_0195.jpg",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/0b1f7309-6be5-4337-bf9b-a37a4885f0b4/DB_Hospitality%2BRetail_JaneJones_09.jpg?format=2500w",
-     "width_hint": 2500
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134499363-YDFKRTWCLUFGAHNPRFX3/The_National_CT_Interiors_0195.jpg?format=1500w",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/0b1f7309-6be5-4337-bf9b-a37a4885f0b4/DB_Hospitality%2BRetail_JaneJones_09.jpg?format=300w",
-     "width_hint": 300
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134511487-O9EO8T2M20XAO3BRYEPS/The_National_CT_Interiors_0113.jpg",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/0b1f7309-6be5-4337-bf9b-a37a4885f0b4/DB_Hospitality%2BRetail_JaneJones_09.jpg?format=500w",
-     "width_hint": 500
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134511487-O9EO8T2M20XAO3BRYEPS/The_National_CT_Interiors_0113.jpg?format=1500w",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/0b1f7309-6be5-4337-bf9b-a37a4885f0b4/DB_Hospitality%2BRetail_JaneJones_09.jpg?format=750w",
-     "width_hint": 750
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134562731-29MSIXCBD98VVS5WYJUF/The_National_CT_Interiors_0050.jpg",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3e496437-beea-4490-9046-c03276d38e00/DB_Hospitality%2BRetail_JaneJones_01.jpg",
-     "width_hint": 2001
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134562731-29MSIXCBD98VVS5WYJUF/The_National_CT_Interiors_0050.jpg?format=1500w",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3e496437-beea-4490-9046-c03276d38e00/DB_Hospitality%2BRetail_JaneJones_01.jpg?format=1000w",
-     "width_hint": 1000
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134571457-6RWMKQNPTZQV6KXM8I4A/The_National_CT_Interiors_0062.jpg",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3e496437-beea-4490-9046-c03276d38e00/DB_Hospitality%2BRetail_JaneJones_01.jpg?format=100w",
-     "width_hint": 100
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134571457-6RWMKQNPTZQV6KXM8I4A/The_National_CT_Interiors_0062.jpg?format=1500w",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3e496437-beea-4490-9046-c03276d38e00/DB_Hospitality%2BRetail_JaneJones_01.jpg?format=1500w",
-     "width_hint": 1500
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134590691-PJKU7VEEMLQCURB5TFE9/The_National_CT_Interiors_0201.jpg",
+     "width_hint": 0
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3e496437-beea-4490-9046-c03276d38e00/DB_Hospitality%2BRetail_JaneJones_01.jpg?format=2500w",
-     "width_hint": 2500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3e496437-beea-4490-9046-c03276d38e00/DB_Hospitality%2BRetail_JaneJones_01.jpg?format=300w",
-     "width_hint": 300
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3e496437-beea-4490-9046-c03276d38e00/DB_Hospitality%2BRetail_JaneJones_01.jpg?format=500w",
-     "width_hint": 500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3e496437-beea-4490-9046-c03276d38e00/DB_Hospitality%2BRetail_JaneJones_01.jpg?format=750w",
-     "width_hint": 750
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/4147126f-c067-49a8-b3a8-cf5034f48fc6/DB_Hospitality%2BRetail_JaneJones_03.jpg",
-     "width_hint": 2001
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/4147126f-c067-49a8-b3a8-cf5034f48fc6/DB_Hospitality%2BRetail_JaneJones_03.jpg?format=1000w",
-     "width_hint": 1000
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/4147126f-c067-49a8-b3a8-cf5034f48fc6/DB_Hospitality%2BRetail_JaneJones_03.jpg?format=100w",
-     "width_hint": 100
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/4147126f-c067-49a8-b3a8-cf5034f48fc6/DB_Hospitality%2BRetail_JaneJones_03.jpg?format=1500w",
-     "width_hint": 1500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/4147126f-c067-49a8-b3a8-cf5034f48fc6/DB_Hospitality%2BRetail_JaneJones_03.jpg?format=2500w",
-     "width_hint": 2500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/4147126f-c067-49a8-b3a8-cf5034f48fc6/DB_Hospitality%2BRetail_JaneJones_03.jpg?format=300w",
-     "width_hint": 300
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/4147126f-c067-49a8-b3a8-cf5034f48fc6/DB_Hospitality%2BRetail_JaneJones_03.jpg?format=500w",
-     "width_hint": 500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/4147126f-c067-49a8-b3a8-cf5034f48fc6/DB_Hospitality%2BRetail_JaneJones_03.jpg?format=750w",
-     "width_hint": 750
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/628bda59-4bcb-44d0-b7bb-3cc9c7a421b3/DB_Hospitality%2BRetail_JaneJones_07.jpg",
-     "width_hint": 4103
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/628bda59-4bcb-44d0-b7bb-3cc9c7a421b3/DB_Hospitality%2BRetail_JaneJones_07.jpg?format=1000w",
-     "width_hint": 1000
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/628bda59-4bcb-44d0-b7bb-3cc9c7a421b3/DB_Hospitality%2BRetail_JaneJones_07.jpg?format=100w",
-     "width_hint": 100
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/628bda59-4bcb-44d0-b7bb-3cc9c7a421b3/DB_Hospitality%2BRetail_JaneJones_07.jpg?format=1500w",
-     "width_hint": 1500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/628bda59-4bcb-44d0-b7bb-3cc9c7a421b3/DB_Hospitality%2BRetail_JaneJones_07.jpg?format=2500w",
-     "width_hint": 2500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/628bda59-4bcb-44d0-b7bb-3cc9c7a421b3/DB_Hospitality%2BRetail_JaneJones_07.jpg?format=300w",
-     "width_hint": 300
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/628bda59-4bcb-44d0-b7bb-3cc9c7a421b3/DB_Hospitality%2BRetail_JaneJones_07.jpg?format=500w",
-     "width_hint": 500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/628bda59-4bcb-44d0-b7bb-3cc9c7a421b3/DB_Hospitality%2BRetail_JaneJones_07.jpg?format=750w",
-     "width_hint": 750
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/670836ae-c54c-48a8-894c-e425fba27fb2/DB_Hospitality%2BRetail_JaneJones_13.jpg",
-     "width_hint": 2001
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/670836ae-c54c-48a8-894c-e425fba27fb2/DB_Hospitality%2BRetail_JaneJones_13.jpg?format=1000w",
-     "width_hint": 1000
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/670836ae-c54c-48a8-894c-e425fba27fb2/DB_Hospitality%2BRetail_JaneJones_13.jpg?format=100w",
-     "width_hint": 100
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/670836ae-c54c-48a8-894c-e425fba27fb2/DB_Hospitality%2BRetail_JaneJones_13.jpg?format=1500w",
-     "width_hint": 1500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/670836ae-c54c-48a8-894c-e425fba27fb2/DB_Hospitality%2BRetail_JaneJones_13.jpg?format=2500w",
-     "width_hint": 2500
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/670836ae-c54c-48a8-894c-e425fba27fb2/DB_Hospitality%2BRetail_JaneJones_13.jpg?format=300w",
-     "width_hint": 300
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/670836ae-c54c-48a8-894c-e425fba27fb2/DB_Hospitality%2BRetail_JaneJones_13.jpg?format=500w",
-     "width_hint": 500
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455134590691-PJKU7VEEMLQCURB5TFE9/The_National_CT_Interiors_0201.jpg?format=1500w",
+     "width_hint": 0
     }
    ],
-   "credits": [
-    "Ye Rin Mok"
-   ],
+   "credits": [],
    "warnings": [],
    "links": [
-    "http://static1.squarespace.com/static/62a7bdffa920394b61e1f996/62a7c66666a92635d80dcd87/6913b87f5ac36879fbc3a5a5/1797643508333/DB_Hospitality%2BRetail_JaneJones_08.jpg",
-    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.accordion/afeffd4c-b89b-4468-8918-244f0c1525dc_494/website.components.accordion.styles.css",
-    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/32845361-f12d-40f5-a86d-346c8beffcd0_1101/website.components.html.styles.css",
-    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageLayout/3407257d-4f01-4de1-bcc0-95b02997bf3e_345/website.components.imageLayout.styles.css",
-    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/266973e0-f900-4272-b51b-fb97a1df2498_879/website.components.socialLinks.styles.css",
+    "http://www.robertmckinley.com/the-national",
     "https://file.squarespace-cdn.com",
     "https://images.squarespace-cdn.com",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/318e3425-8f59-4f38-9e22-8fd42693b72f/favicon.ico",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1458602479660-1O739IMIH4OR6TE50NBZ/favicon.ico",
     "https://p.typekit.net",
-    "https://static1.squarespace.com/static/custom-css/62a7bdffa920394b61e1f996/62a7bdffa920394b61e1f9b0/31/custom.css",
-    "https://static1.squarespace.com/static/versioned-site-css/62a7bdffa920394b61e1f996/223/5c5a519771c10ba3470d8101/62a7bdffa920394b61e1f9b0/1863/site.css",
-    "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/versioned-assets/1797522857278-V4HDQ8JLGI71I0NGCRO8/static.css",
+    "https://static1.squarespace.com/static/custom-css/565cfcd0e4b02e26d389800e/565cfcd0e4b02e26d3898015/0/custom.css",
+    "https://static1.squarespace.com/static/sitecss/565cfcd0e4b02e26d389800e/146/4fd11f32c4aad9b01c9e624c/565cfcd0e4b02e26d3898015/1363/site.css",
     "https://use.typekit.net",
-    "https://www.designbitches.com/",
-    "https://www.designbitches.com/about",
-    "https://www.designbitches.com/arts-culture",
-    "https://www.designbitches.com/brand-design-integration",
-    "https://www.designbitches.com/cart",
-    "https://www.designbitches.com/contact",
-    "https://www.designbitches.com/health-wellness",
-    "https://www.designbitches.com/hospitality-retail",
-    "https://www.designbitches.com/hospitality-retail/jane-jones",
-    "https://www.designbitches.com/hospitality-retail/roadrunner-coffee",
-    "https://www.designbitches.com/hospitality-retail/stile-dtla-hotel",
-    "https://www.designbitches.com/lectures",
-    "https://www.designbitches.com/practice",
-    "https://www.designbitches.com/press-awards",
-    "https://www.designbitches.com/projects",
-    "https://www.designbitches.com/residential",
-    "https://www.designbitches.com/team-archive",
-    "https://www.designbitches.com/universal/svg/social-accounts.svg",
-    "https://www.designbitches.com/work-education",
-    "https://www.instagram.com/design_bitches/"
+    "https://www.robertmckinley.com/",
+    "https://www.robertmckinley.com/about",
+    "https://www.robertmckinley.com/collaboration",
+    "https://www.robertmckinley.com/coming-soon",
+    "https://www.robertmckinley.com/contact",
+    "https://www.robertmckinley.com/hospitality",
+    "https://www.robertmckinley.com/installations",
+    "https://www.robertmckinley.com/press",
+    "https://www.robertmckinley.com/residential"
+   ]
+  },
+  {
+   "link": "https://www.robertmckinley.com/rosie-cannonball/",
+   "title": "Rosie Cannonball \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services",
+   "text": "Rosie Cannonball \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services Menu prev / next 1 2 3 4 5 6 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7",
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493358438-RZ3C01JOXXVFSH1LHENP/0481_190820_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493358438-RZ3C01JOXXVFSH1LHENP/0481_190820_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493436414-DDBYZZQ5DEWLBEUZWBKT/8452_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493436414-DDBYZZQ5DEWLBEUZWBKT/8452_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493473880-1PVX9J9RDLBY8BA3GDTZ/8504_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493473880-1PVX9J9RDLBY8BA3GDTZ/8504_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493481181-2B0NV031TI662VX3YTO2/8525_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493481181-2B0NV031TI662VX3YTO2/8525_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493487418-I9DVD7O5BZ51KG6P88NP/8572_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493487418-I9DVD7O5BZ51KG6P88NP/8572_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493501603-KHZTNGG38RPQO0ST7TJZ/8476_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587493501603-KHZTNGG38RPQO0ST7TJZ/8476_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "http://www.robertmckinley.com/rosie-cannonball",
+    "https://file.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1458602479660-1O739IMIH4OR6TE50NBZ/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/custom-css/565cfcd0e4b02e26d389800e/565cfcd0e4b02e26d3898015/0/custom.css",
+    "https://static1.squarespace.com/static/sitecss/565cfcd0e4b02e26d389800e/146/4fd11f32c4aad9b01c9e624c/565cfcd0e4b02e26d3898015/1363/site.css",
+    "https://use.typekit.net",
+    "https://www.robertmckinley.com/",
+    "https://www.robertmckinley.com/about",
+    "https://www.robertmckinley.com/collaboration",
+    "https://www.robertmckinley.com/coming-soon",
+    "https://www.robertmckinley.com/contact",
+    "https://www.robertmckinley.com/hospitality",
+    "https://www.robertmckinley.com/installations",
+    "https://www.robertmckinley.com/press",
+    "https://www.robertmckinley.com/residential"
+   ]
+  },
+  {
+   "link": "https://www.robertmckinley.com/march-restaurant/",
+   "title": "March Restaurant \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services",
+   "text": "March Restaurant \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services Menu prev / next 1 2 3 4 \u00b7 \u00b7 \u00b7 \u00b7",
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1666383434495-Y84C27F2FMGTIUV9LBA4/dyptch1.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1666383434495-Y84C27F2FMGTIUV9LBA4/dyptch1.png?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1666383462629-RTZ7ICZHQV35EFSBHQ4G/8483_201110_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1666383462629-RTZ7ICZHQV35EFSBHQ4G/8483_201110_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1666383479327-GHKF6BWBE0ANQ2LLTQTB/dyptch2.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1666383479327-GHKF6BWBE0ANQ2LLTQTB/dyptch2.png?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1666383507908-SKY6EOVLPJFDG31892NU/8467_201110_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1666383507908-SKY6EOVLPJFDG31892NU/8467_201110_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "http://www.robertmckinley.com/march-restaurant",
+    "https://file.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1458602479660-1O739IMIH4OR6TE50NBZ/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/custom-css/565cfcd0e4b02e26d389800e/565cfcd0e4b02e26d3898015/0/custom.css",
+    "https://static1.squarespace.com/static/sitecss/565cfcd0e4b02e26d389800e/146/4fd11f32c4aad9b01c9e624c/565cfcd0e4b02e26d3898015/1363/site.css",
+    "https://use.typekit.net",
+    "https://www.robertmckinley.com/",
+    "https://www.robertmckinley.com/about",
+    "https://www.robertmckinley.com/collaboration",
+    "https://www.robertmckinley.com/coming-soon",
+    "https://www.robertmckinley.com/contact",
+    "https://www.robertmckinley.com/hospitality",
+    "https://www.robertmckinley.com/installations",
+    "https://www.robertmckinley.com/press",
+    "https://www.robertmckinley.com/residential"
+   ]
+  },
+  {
+   "link": "https://www.robertmckinley.com/sant-ambroeus-palm-beach/",
+   "title": "Sant Ambroeus Palm Beach \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services",
+   "text": "Sant Ambroeus Palm Beach \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services Menu prev / next 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7 \u00b7",
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409207359-42R4U3UWN54Z4H9KMLQR/Sant_Ambroeus_PB_Interiors_Dining_Room_155.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409207359-42R4U3UWN54Z4H9KMLQR/Sant_Ambroeus_PB_Interiors_Dining_Room_155.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409340017-7XG123THBDBP1EAIQ1DM/Sant_Ambroeus_PB_Interiors_Dining_Room_139.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409340017-7XG123THBDBP1EAIQ1DM/Sant_Ambroeus_PB_Interiors_Dining_Room_139.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409409768-NJ8X8QMHKQ7C0J2IT942/Sant_Ambroeus_PB_Interiors_Dining_Room_112.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409409768-NJ8X8QMHKQ7C0J2IT942/Sant_Ambroeus_PB_Interiors_Dining_Room_112.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409466449-SSBUQ6V0QT4R3EO3DQ9L/Sant_Ambroeus_PB_Interiors_Dining_Room_126.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409466449-SSBUQ6V0QT4R3EO3DQ9L/Sant_Ambroeus_PB_Interiors_Dining_Room_126.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409616159-1E1LVRLEM6MWF2LV1FP9/Sant_Ambroeus_PB_Interiors_Dining_Room_024.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1488409616159-1E1LVRLEM6MWF2LV1FP9/Sant_Ambroeus_PB_Interiors_Dining_Room_024.jpg?format=1500w",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "http://www.robertmckinley.com/sant-ambroeus-palm-beach",
+    "https://file.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1458602479660-1O739IMIH4OR6TE50NBZ/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/custom-css/565cfcd0e4b02e26d389800e/565cfcd0e4b02e26d3898015/0/custom.css",
+    "https://static1.squarespace.com/static/sitecss/565cfcd0e4b02e26d389800e/146/4fd11f32c4aad9b01c9e624c/565cfcd0e4b02e26d3898015/1363/site.css",
+    "https://use.typekit.net",
+    "https://www.robertmckinley.com/",
+    "https://www.robertmckinley.com/about",
+    "https://www.robertmckinley.com/collaboration",
+    "https://www.robertmckinley.com/coming-soon",
+    "https://www.robertmckinley.com/contact",
+    "https://www.robertmckinley.com/hospitality",
+    "https://www.robertmckinley.com/installations",
+    "https://www.robertmckinley.com/press",
+    "https://www.robertmckinley.com/residential"
+   ]
+  },
+  {
+   "link": "https://www.robertmckinley.com/sant-ambroeus-w-4th/",
+   "title": "Sant Ambroeus West Village | Interior Design \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services",
+   "text": "Sant Ambroeus West Village | Interior Design \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services Menu prev / next 1 2 3 \u00b7 \u00b7 \u00b7",
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141013534-1P8TS0O9ET3PLS1YMH23/StAmbroeus_2.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141013534-1P8TS0O9ET3PLS1YMH23/StAmbroeus_2.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141014978-A5SYYXSXV33K7MZ2RBXW/StAmbroeus_1.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141014978-A5SYYXSXV33K7MZ2RBXW/StAmbroeus_1.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141017422-RQ2JDVT8D8Q896JEVQOR/StAmbroeus_3.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455141017422-RQ2JDVT8D8Q896JEVQOR/StAmbroeus_3.jpg?format=1500w",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "http://www.robertmckinley.com/sant-ambroeus-w-4th",
+    "https://file.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1458602479660-1O739IMIH4OR6TE50NBZ/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/custom-css/565cfcd0e4b02e26d389800e/565cfcd0e4b02e26d3898015/0/custom.css",
+    "https://static1.squarespace.com/static/sitecss/565cfcd0e4b02e26d389800e/146/4fd11f32c4aad9b01c9e624c/565cfcd0e4b02e26d3898015/1363/site.css",
+    "https://use.typekit.net",
+    "https://www.robertmckinley.com/",
+    "https://www.robertmckinley.com/about",
+    "https://www.robertmckinley.com/collaboration",
+    "https://www.robertmckinley.com/coming-soon",
+    "https://www.robertmckinley.com/contact",
+    "https://www.robertmckinley.com/hospitality",
+    "https://www.robertmckinley.com/installations",
+    "https://www.robertmckinley.com/press",
+    "https://www.robertmckinley.com/residential"
+   ]
+  },
+  {
+   "link": "https://www.robertmckinley.com/montrose-cheese-wine/",
+   "title": "Montrose Cheese & Wine \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services",
+   "text": "Montrose Cheese & Wine \u2014 Studio Robert McKinley | Top Interior Design, Branding, and Creative Services Menu prev / next 1 2 3 4 \u00b7 \u00b7 \u00b7 \u00b7",
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587492692514-4PH8AUNJMZLM4MBQ2PNF/8158_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587492692514-4PH8AUNJMZLM4MBQ2PNF/8158_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587492722441-AMG8GCVSC55KQ6TB5TLR/8263_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587492722441-AMG8GCVSC55KQ6TB5TLR/8263_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587492753593-5U7EIC40VSF2N1B9WEFA/8281_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587492753593-5U7EIC40VSF2N1B9WEFA/8281_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587492807467-ZFDGX0P9IR0KNX6KP76K/8284_190819_Goodnight.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1587492807467-ZFDGX0P9IR0KNX6KP76K/8284_190819_Goodnight.jpg?format=1500w",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "http://www.robertmckinley.com/montrose-cheese-wine",
+    "https://file.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1458602479660-1O739IMIH4OR6TE50NBZ/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/custom-css/565cfcd0e4b02e26d389800e/565cfcd0e4b02e26d3898015/0/custom.css",
+    "https://static1.squarespace.com/static/sitecss/565cfcd0e4b02e26d389800e/146/4fd11f32c4aad9b01c9e624c/565cfcd0e4b02e26d3898015/1363/site.css",
+    "https://use.typekit.net",
+    "https://www.robertmckinley.com/",
+    "https://www.robertmckinley.com/about",
+    "https://www.robertmckinley.com/collaboration",
+    "https://www.robertmckinley.com/coming-soon",
+    "https://www.robertmckinley.com/contact",
+    "https://www.robertmckinley.com/hospitality",
+    "https://www.robertmckinley.com/installations",
+    "https://www.robertmckinley.com/press",
+    "https://www.robertmckinley.com/residential"
+   ]
+  },
+  {
+   "link": "https://chzon.com/experimental-porto-infante-sagres",
+   "title": "Dorothee Meilichzon",
+   "text": "Dorothee Meilichzon Menu Experimental PORTO INFANTE SAGRES Porto - Portugal december 2026 As is so often the case in our work, we sought to pay tribute to the city of Porto: its history, its traditions and its distinctive character. The Hotel Infante Sagres is a historic building, filled with mouldings, wood panelling and vividly coloured historic stained glass, which we wanted to balance with timeless elements that would not clash with the hotel's classicism. We therefore designed furniture inspired by the Art Deco movement, which is very present in Porto, most notably in the remarkable Batalha cinema and the pink Art Deco Casa de Serralves. Another subject of great importance to us in Porto's history, and one we wanted to tell, is the Douro River. Vital to the city's geography, it carried barrels of port wine from the vineyard-covered hills further upstream down to the Atlantic Ocean, from where they were shipped to England in particular and to other European countries. We therefore sought to celebrate the river through frescoes and decorative elements, such as a triple stained-glass window at the hotel entrance, handmade locally, depicting the Douro and its banks. We also celebrated it through a plaster d\u00e9cor spread across four bas-reliefs that we designed for the restaurant, also handmade locally. These bas-reliefs portray the Douro in its different moods, including the turbulent states that can stir it. In a more poetic way, we also evoked it through friezes recalling its waves: on the door frames at the entrance to the rooms, in details at the top of the desks, and in the marble surrounding the mirrors and bathtubs. Another important element of Porto's architecture is the iron rings on building fa\u00e7ades, once used to hang fishing nets. As they are so emblematic of the city, we chose to use them as decoration in the bedrooms and corridors: in plaster on the walls, and in black iron on the headboards and four-poster beds. We also made extensive use of local marble, in pink, green and grey, in both the bathrooms and the furniture. Finally, we designed all of the project's furniture and had every piece made by local craftsmen, celebrating the richness of Portuguese craftsmanship. Client : Experimental* Interior Architecture + Design : Dorothee Meilichzon Graphic Design : Justine Goutal Photos : Patrick Locqueneux & Francisco Nogueira Experimental PORTO INFANTE SAGRES Porto - Portugal december 2026 As is so often the case in our work, we sought to pay tribute to the city of Porto: its history, its traditions and its distinctive character. The Hotel Infante Sagres is a historic building, filled with mouldings, wood panelling and vividly coloured historic stained glass, which we wanted to balance with timeless elements that would not clash with the hotel's classicism. We therefore designed furniture inspired by the Art Deco movement, which is very present in Porto, most notably in the remarkable Batalha cinema and the pink Art Deco Casa de Serralves. Another subject of great importance to us in Porto's history, and one we wanted to tell, is the Douro River. Vital to the city's geography, it carried barrels of port wine from the vineyard-covered hills further upstream down to the Atlantic Ocean, from where they were shipped to England in particular and to other European countries. We therefore sought to celebrate the river through frescoes and decorative elements, such as a triple stained-glass window at the hotel entrance, handmade locally, depicting the Douro and its banks. We also celebrated it through a plaster d\u00e9cor spread across four bas-reliefs that we designed for the restaurant, also handmade locally. These bas-reliefs portray the Douro in its different moods, including the turbulent states that can stir it. In a more poetic way, we also evoked it through friezes recalling its waves: on the door frames at the entrance to the rooms, in details at the top of the desks, and in the marble surrounding the mirrors and bathtubs. Another important element of Porto's architecture is the iron rings on building fa\u00e7ades, once used to hang fishing nets. As they are so emblematic of the city, we chose to use them as decoration in the bedrooms and corridors: in plaster on the walls, and in black iron on the headboards and four-poster beds. We also made extensive use of local marble, in pink, green and grey, in both the bathrooms and the furniture. Finally, we designed all of the project's furniture and had every piece made by local craftsmen, celebrating the richness of Portuguese craftsmanship. Client : Experimental* Interior Architecture + Design : Dorothee Meilichzon Graphic Design : Justine Goutal Photos : Patrick Locqueneux & Francisco Nogueira --> Summary Block This block is invalid. Please check the block settings and try again. Aenean eu leo Quam Quisque iaculis facilisis lacinia. Mauris euismod pellentesque tellus sit amet mollis. Read more \u2192",
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271062770-4E2BHCPFIPORKGTL3LSZ/experiemntal+porto+%C2%A9+mr.+tripper-1.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271072344-R55R4CZEESGGCXWU8N6P/experiemntal+porto+%C2%A9+mr.+tripper-5.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271081397-9JVPL1HDIBBKAKNQ7B4D/experiemntal+porto+%C2%A9+mr.+tripper-7.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271091055-3BPE2DXBXD3PULXMA8AP/experiemntal+porto+%C2%A9+mr.+tripper-9.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271096135-DVDU7WY76UW4L4W0CSWG/experiemntal+porto+%C2%A9+mr.+tripper-8.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271104467-1H4GC44NQ16128UG681O/experiemntal+porto+%C2%A9+mr.+tripper-10.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271120489-50GNA4BJYXWEWG9VV3T2/experiemntal+porto+%C2%A9+mr.+tripper-13.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271130489-SSTPCR5MW8PLKA57HCVS/experiemntal+porto+%C2%A9+mr.+tripper-16.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271136664-71D9L6YL2HMTHZB7B1Y5/experiemntal+porto+%C2%A9+mr.+tripper-17.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271145167-UHFG4GKQW699ZVM9RA4I/experiemntal+porto+%C2%A9+mr.+tripper-19.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271145225-VGURV7LQHHGFDN79D9VL/experiemntal+porto+%C2%A9+mr.+tripper-20.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271150372-MBRCH8KRD4XRFXA1EJYI/experiemntal+porto+%C2%A9+mr.+tripper-21.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271161469-OBD9YD251X1YVOFWIXNI/experiemntal+porto+%C2%A9+mr.+tripper-23.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271171080-P3KBSSKGE2BMRMJT32RS/experiemntal+porto+%C2%A9+mr.+tripper-25.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271179334-0OUPD8OLDU4C9E643BV7/experiemntal+porto+%C2%A9+mr.+tripper-26.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271185305-31XN3S8Z7D85585LBD09/experiemntal+porto+%C2%A9+mr.+tripper-28.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271191168-4ADBHE3PD6HHXKS2EAGV/experiemntal+porto+%C2%A9+mr.+tripper-29.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271202469-A5OKH9MZQ2E8Z6UK2MMB/experiemntal+porto+%C2%A9+mr.+tripper-34.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271202487-VXPZNNLZNGOJ2EY3YILQ/experiemntal+porto+%C2%A9+mr.+tripper-35.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271207740-DA7K0MGWUXLR3GSKCH6I/experiemntal+porto+%C2%A9+mr.+tripper-36.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271207759-J9BKZIGV7XOHH5A70GNL/experiemntal+porto+%C2%A9+mr.+tripper-37.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271216740-I4VKF38IZ22TYQ9Y5QSU/experiemntal+porto+%C2%A9+mr.+tripper-38.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271228879-D7M6RESRIJ1M8UKR5QON/experiemntal+porto+%C2%A9+mr.+tripper-41.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271228923-E2SEHFKA0I7JEJI3YU70/experiemntal+porto+%C2%A9+mr.+tripper-40.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271245344-77032K7SAIERI98JEEQB/experiemntal+porto+%C2%A9+mr.+tripper-43.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271245350-YJSMBE0PI2YWL7M9O52X/experiemntal+porto+%C2%A9+mr.+tripper-44.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271259457-SRU1V9TY3V1ARDZ4BSTQ/experiemntal+porto+%C2%A9+mr.+tripper-46.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271266467-NZHX8JXL6PNW1DIX9B7F/experiemntal+porto+%C2%A9+mr.+tripper-47.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271274047-ZO1L4QBAC7MIHTOAGGD8/experiemntal+porto+%C2%A9+mr.+tripper-51.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271274054-4ZXL7SOIPR0RGF2YI5R6/experiemntal+porto+%C2%A9+mr.+tripper-50.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271288764-0X50TCKH4MPR4DYAMGYW/experiemntal+porto+%C2%A9+mr.+tripper-56.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271305197-AKJJEGFWDTE1XED6RMGB/experiemntal+porto+%C2%A9+mr.+tripper-60.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271309604-77AIBC4XV829ZQQNFFEK/experiemntal+porto+%C2%A9+mr.+tripper-61.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271318116-KJ0T94R7P0KYOITYLTYM/experiemntal+porto+%C2%A9+mr.+tripper-63.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271530688-RRB54LJT09KB68LFXGXR/experiemntal+porto+%C2%A9+mr.+tripper-47.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1797271539732-R701XIS2IFC04D2IP1R2/experiemntal+porto+%C2%A9+mr.+tripper-45.jpg",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://chzon.com/",
+    "https://chzon.com/about",
+    "https://chzon.com/airport",
+    "https://chzon.com/bars",
+    "https://chzon.com/blog",
+    "https://chzon.com/hotels",
+    "https://chzon.com/other",
+    "https://chzon.com/restaurants",
+    "https://chzon.com/retail",
+    "https://chzon.com/universal/svg/social-accounts.svg",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/e0ed8886-e682-46e8-903e-427249548c72_878/website.components.socialLinks.styles.css",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.summary/6490dc43-cac6-4f19-b4dc-c895e420434a_818/website.components.summary.styles.css",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1505898232973-Z68ZXQZ5AJ14WAU0Q4LB/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/sitecss/55d6ed13e4b054689cae39ba/95/50521cf884aeb45fa5cfdb80/55d6ed13e4b054689cae39c4/968/site.css",
+    "https://use.typekit.net",
+    "https://www.chzon.com/experimental-porto-infante-sagres",
+    "https://www.instagram.com/dorotheemeilichzon/"
+   ]
+  },
+  {
+   "link": "https://chzon.com/hotel-des-grands-boulevards",
+   "title": "Dorothee Meilichzon",
+   "text": "Dorothee Meilichzon Menu HOTEL des GRANDS BOULEVARDS Paris 17 bvd Poissonni\u00e8re - Paris II 2018 Back when the Grands Boulevards were still a leafy promenade and the French Revolution was in full swing in 1789, this private mansion was built. Three centuries later, the H\u00f4tel des Grands Boulevards was born. The rooms play with the splendour of the period: canopy beds, glass-fronted cupboards and red marble, much loved by Louis XVI, are paired with a more rustic aesthetic \u2014 antique linen, textured plaster walls, weathered wooden furniture and bronze wall sconces with a beautifully aged patina. Set between the street and an inner courtyard, the hotel reveals itself only after passing through the building\u2019s entrance porch. A hidden retreat, a little secret tucked away from the bustle of the city. It is home to a generous restaurant led by Giovanni Passerini and an intimate cocktail bar beloved by the Experimental Group. Set back from the street, as was customary at the time, the building offers a wealth of terraces and courtyards in which to gather and unwind. An outdoor bar, yoga classes, lush greenery and open-air grills bring these spaces to life, blurring the boundaries between indoors and out. Client : Experimental Group Chef : Giovanni Passerini Interior architecture + Design : Dorothee Meilichzon Illustration + logo : Apolline Risser Photos : Karel Balas & Paul Bowyer HOTEL des GRANDS BOULEVARDS Paris 17 bvd Poissonni\u00e8re - Paris II 2018 Back when the Grands Boulevards were still a leafy promenade and the French Revolution was in full swing in 1789, this private mansion was built. Three centuries later, the H\u00f4tel des Grands Boulevards was born. The rooms play with the splendour of the period: canopy beds, glass-fronted cupboards and red marble, much loved by Louis XVI, are paired with a more rustic aesthetic \u2014 antique linen, textured plaster walls, weathered wooden furniture and bronze wall sconces with a beautifully aged patina. Set between the street and an inner courtyard, the hotel reveals itself only after passing through the building\u2019s entrance porch. A hidden retreat, a little secret tucked away from the bustle of the city. It is home to a generous restaurant led by Giovanni Passerini and an intimate cocktail bar beloved by the Experimental Group. Set back from the street, as was customary at the time, the building offers a wealth of terraces and courtyards in which to gather and unwind. An outdoor bar, yoga classes, lush greenery and open-air grills bring these spaces to life, blurring the boundaries between indoors and out. Client : Experimental Group Chef : Giovanni Passerini Interior architecture + Design : Dorothee Meilichzon Illustration + logo : Apolline Risser Photos : Karel Balas & Paul Bowyer --> Summary Block This block is invalid. Please check the block settings and try again. Aenean eu leo Quam Quisque iaculis facilisis lacinia. Mauris euismod pellentesque tellus sit amet mollis. Read more \u2192",
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1516613573563-JW6I48VOPFY4A28TIZVE/GRAND_BVD%C2%A9Karel_Balas_001.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1516613603753-7SO1HCZ57GJ3RW5OEM66/GRAND_BVD%C2%A9Karel_Balas_002.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1516613862635-9RTADXLXNZ0GK1Z2TN9Q/GRAND_BVD%C2%A9Karel_Balas_003.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1546961759869-09IX28F9YWE8CFDMV3XW/GRAND_BVD%C2%A9Karel_Balas_110.jpg",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://chzon.com/",
+    "https://chzon.com/about",
+    "https://chzon.com/airport",
+    "https://chzon.com/bars",
+    "https://chzon.com/blog",
+    "https://chzon.com/hotels",
+    "https://chzon.com/other",
+    "https://chzon.com/restaurants",
+    "https://chzon.com/retail",
+    "https://chzon.com/universal/svg/social-accounts.svg",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/e0ed8886-e682-46e8-903e-427249548c72_878/website.components.socialLinks.styles.css",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.summary/6490dc43-cac6-4f19-b4dc-c895e420434a_818/website.components.summary.styles.css",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1505898232973-Z68ZXQZ5AJ14WAU0Q4LB/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/sitecss/55d6ed13e4b054689cae39ba/95/50521cf884aeb45fa5cfdb80/55d6ed13e4b054689cae39c4/968/site.css",
+    "https://use.typekit.net",
+    "https://www.chzon.com/hotel-des-grands-boulevards",
+    "https://www.instagram.com/dorotheemeilichzon/"
+   ]
+  },
+  {
+   "link": "https://chzon.com/menorca-experimental",
+   "title": "Dorothee Meilichzon",
+   "text": "Dorothee Meilichzon Menu HOTEL MENORCA experimental Sant Lloren\u00e7 - Menorca - Balearic Islands - Spain 2019 43 rooms, 1 vegetable garden, 9 private houses with swimming pools, 1 indoor restaurant and cocktail bar, 30 hectares, 1 large outdoor swimming pool, 1 poolside cocktail bar, 1 outdoor restaurant\u2026 Menorca Experimental is a 30-hectare estate near Alaior, Menorca, imagined as the summer residence of an artist who exists only in our imagination. Just as Mir\u00f3 found inspiration in Mallorca, Dal\u00ed in Cadaqu\u00e9s, and Picasso on the French Riviera, this is a place devoted to drawing, contemplation, meditation, music, swimming, watching the sunset and, above all, taking the time to do nothing, surrounded by an extraordinary landscape. The overall aesthetic of the hotel was conceived as an invitation to creativity and inspiration. Doroth\u00e9e Meilichzon and her team began by drawing on Menorca\u2019s traditional craftsmanship and local materials: stone, built-in concrete furniture, terracotta, semicircular forms, architraves, wooden shutters, leather and reclaimed materials from the estate\u2019s former farm buildings, including wooden beams, roof tiles and mar\u00e8s stone. These elements were combined with distinctive details and bespoke designs: colourful door architraves, rounded concrete headboards and bathroom vanities, vibrant combinations of cement and lacquer, terracotta, and handmade glazed tiles. The furniture was crafted by local artisans on the island, following Doroth\u00e9e\u2019s designs. Doroth\u00e9e also collaborated with a number of talented creatives to create a unique, handcrafted experience in Menorca: KAREL BALAS created all the graphic elements, including a hand-drawn alphabet and a series of illustrations inspired by the ink drawings of Mir\u00f3 and Picasso. LRNCE designed a collection of bespoke handwoven blankets, made in Marrakech exclusively for the hotel. Their illustrations echo Karel\u2019s drawings and Doroth\u00e9e\u2019s colour palette. L\u00e9a Munsch hand-shaped large-scale light fixtures from a specially developed clay, working from Doroth\u00e9e\u2019s designs. The outdoor spaces are an essential part of the project. We preserved the local plant species, allowing nature to continue reclaiming the estate and maintaining its original character. A vegetable garden supplies the restaurant and cocktail bar with fresh fruit and vegetables, further connecting the project to its landscape and its Mediterranean roots. Client : Experimental Group Interior Architecture + Design : Dorothee Meilichzon Graphic Design : Fovea - Karel Balas Photography : Karel Balas HOTEL MENORCA experimental Sant Lloren\u00e7 - Menorca - Balearic Islands - Spain 2019 43 rooms, 1 vegetable garden, 9 private houses with swimming pools, 1 indoor restaurant and cocktail bar, 30 hectares, 1 large outdoor swimming pool, 1 poolside cocktail bar, 1 outdoor restaurant\u2026 Menorca Experimental is a 30-hectare estate near Alaior, Menorca, imagined as the summer residence of an artist who exists only in our imagination. Just as Mir\u00f3 found inspiration in Mallorca, Dal\u00ed in Cadaqu\u00e9s, and Picasso on the French Riviera, this is a place devoted to drawing, contemplation, meditation, music, swimming, watching the sunset and, above all, taking the time to do nothing, surrounded by an extraordinary landscape. The overall aesthetic of the hotel was conceived as an invitation to creativity and inspiration. Doroth\u00e9e Meilichzon and her team began by drawing on Menorca\u2019s traditional craftsmanship and local materials: stone, built-in concrete furniture, terracotta, semicircular forms, architraves, wooden shutters, leather and reclaimed materials from the estate\u2019s former farm buildings, including wooden beams, roof tiles and mar\u00e8s stone. These elements were combined with distinctive details and bespoke designs: colourful door architraves, rounded concrete headboards and bathroom vanities, vibrant combinations of cement and lacquer, terracotta, and handmade glazed tiles. The furniture was crafted by local artisans on the island, following Doroth\u00e9e\u2019s designs. Doroth\u00e9e also collaborated with a number of talented creatives to create a unique, handcrafted experience in Menorca: KAREL BALAS created all the graphic elements, including a hand-drawn alphabet and a series of illustrations inspired by the ink drawings of Mir\u00f3 and Picasso. LRNCE designed a collection of bespoke handwoven blankets, made in Marrakech exclusively for the hotel. Their illustrations echo Karel\u2019s drawings and Doroth\u00e9e\u2019s colour palette. L\u00e9a Munsch hand-shaped large-scale light fixtures from a specially developed clay, working from Doroth\u00e9e\u2019s designs. The outdoor spaces are an essential part of the project. We preserved the local plant species, allowing nature to continue reclaiming the estate and maintaining its original character. A vegetable garden supplies the restaurant and cocktail bar with fresh fruit and vegetables, further connecting the project to its landscape and its Mediterranean roots. Client : Experimental Group Interior Architecture + Design : Dorothee Meilichzon Graphic Design : Fovea - Karel Balas Photography : Karel Balas --> Summary Block This block is invalid. Please check the block settings and try again. Aenean eu leo Quam Quisque iaculis facilisis lacinia. Mauris euismod pellentesque tellus sit amet mollis. Read more \u2192",
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1555346923136-W43PHKY3E4CLLHS1QTJT/Menorca_Experimental%C2%A9Karel_Balas_0033.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1555346959156-RMJRB8JW0DKY46W2SF77/Menorca_Experimental%C2%A9Karel_Balas_0021.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1555346973111-JEHT4MFX4T04SJJBAAYA/Menorca_Experimental%C2%A9Karel_Balas_0015.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1555346988405-U73B9E69IV7HJFMQ3S8Z/Menorca_Experimental%C2%A9Karel_Balas_0011.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1555347013793-QJ8AVAUOFI66907RNFNA/Menorca_Experimental%C2%A9Karel_Balas_0006.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1555347058839-95SQDSRN0M8AMDRYFMB0/Menorca_Experimental%C2%A9Karel_Balas_0011.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1557989763620-2E5TQO00H24GXI03DAUC/Menorca_Experimental%C2%A9Karel_Balas_0013.jpg",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://chzon.com/",
+    "https://chzon.com/about",
+    "https://chzon.com/airport",
+    "https://chzon.com/bars",
+    "https://chzon.com/blog",
+    "https://chzon.com/hotels",
+    "https://chzon.com/other",
+    "https://chzon.com/restaurants",
+    "https://chzon.com/retail",
+    "https://chzon.com/universal/svg/social-accounts.svg",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/e0ed8886-e682-46e8-903e-427249548c72_878/website.components.socialLinks.styles.css",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.summary/6490dc43-cac6-4f19-b4dc-c895e420434a_818/website.components.summary.styles.css",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1505898232973-Z68ZXQZ5AJ14WAU0Q4LB/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/sitecss/55d6ed13e4b054689cae39ba/95/50521cf884aeb45fa5cfdb80/55d6ed13e4b054689cae39c4/968/site.css",
+    "https://use.typekit.net",
+    "https://www.chzon.com/menorca-experimental",
+    "https://www.instagram.com/dorotheemeilichzon/"
+   ]
+  },
+  {
+   "link": "https://chzon.com/hotel-montesol",
+   "title": "Dorothee Meilichzon",
+   "text": "Dorothee Meilichzon Menu Gran Hotel MONTESOL Ibiza Passeig de Vara de Rey - Ibiza - Balearic Islands - Spain april 2023 Following the renovation of Sabbaba restaurant and its rooftop in 2021, we went on to renovate the rooms of this legendary Ibiza hotel, the first to open on the island. Dating back to 1933, the building features a Neo-Colonial architectural style, with columns, pediments and arches painted in pale yellow and white. For the interiors, we developed a colour palette that echoes the pale yellow of the fa\u00e7ade while drawing on Ayurvedic principles. To counterbalance the heat outside, we introduced cooler, calming colours throughout the hotel: solar tones in the communal areas and lunar hues in the bedrooms, with shades of white, blue, grey, pale green and soft pastels. We embraced Ibiza\u2019s bohemian spirit through an abundance of fabrics, patterns, fringes and pompoms, pairing them with light wood, colourful rugs and richly textured walls. We even created a bespoke shell-textured wall finish for the hotel, pressing seashells into the lime plaster by hand, one by one. The hotel is bursting with colour, reflecting the joy and tolerance that define Ibiza. Cosmic shapes and playful details appear throughout the interiors. In every room, an oversized moon is carved into the wall, creating an opening between the bedroom and the bathroom. We designed iron chairs featuring a moon motif, added brass suns to the walls and introduced wavy lines throughout the spaces. Other distinctive details include handmade masks by Anna Alexandra in Mallorca and the Playdough stool by Diego Faivre. Tiles also play an important role in the design. Traditional zellige tiles in shades of orange, brown and off-white line the minibar niches. The wardrobe doors feature interlocking jigsaw-puzzle shapes and a high-gloss lacquer finish. The bathroom vanities are made from French lava stone and paired with generously proportioned, sculptural mirrors in walnut and lacquer \u2014 and, of course, a few little pompoms to complete the look. Client : Experimental Group Interior Architecture + Design : Dorothee Meilichzon Graphic Design : Studio l\u2019Etiquette Photos : Karel Balas & Patrick Locqueneux Gran Hotel MONTESOL Ibiza Passeig de Vara de Rey - Ibiza - Balearic Islands - Spain april 2023 Following the renovation of Sabbaba restaurant and its rooftop in 2021, we went on to renovate the rooms of this legendary Ibiza hotel, the first to open on the island. Dating back to 1933, the building features a Neo-Colonial architectural style, with columns, pediments and arches painted in pale yellow and white. For the interiors, we developed a colour palette that echoes the pale yellow of the fa\u00e7ade while drawing on Ayurvedic principles. To counterbalance the heat outside, we introduced cooler, calming colours throughout the hotel: solar tones in the communal areas and lunar hues in the bedrooms, with shades of white, blue, grey, pale green and soft pastels. We embraced Ibiza\u2019s bohemian spirit through an abundance of fabrics, patterns, fringes and pompoms, pairing them with light wood, colourful rugs and richly textured walls. We even created a bespoke shell-textured wall finish for the hotel, pressing seashells into the lime plaster by hand, one by one. The hotel is bursting with colour, reflecting the joy and tolerance that define Ibiza. Cosmic shapes and playful details appear throughout the interiors. In every room, an oversized moon is carved into the wall, creating an opening between the bedroom and the bathroom. We designed iron chairs featuring a moon motif, added brass suns to the walls and introduced wavy lines throughout the spaces. Other distinctive details include handmade masks by Anna Alexandra in Mallorca and the Playdough stool by Diego Faivre. Tiles also play an important role in the design. Traditional zellige tiles in shades of orange, brown and off-white line the minibar niches. The wardrobe doors feature interlocking jigsaw-puzzle shapes and a high-gloss lacquer finish. The bathroom vanities are made from French lava stone and paired with generously proportioned, sculptural mirrors in walnut and lacquer \u2014 and, of course, a few little pompoms to complete the look. Client : Experimental Group Interior Architecture + Design : Dorothee Meilichzon Graphic Design : Studio l\u2019Etiquette Photos : Karel Balas & Patrick Locqueneux --> Summary Block This block is invalid. Please check the block settings and try again. Aenean eu leo Quam Quisque iaculis facilisis lacinia. Mauris euismod pellentesque tellus sit amet mollis. Read more \u2192",
+   "photos": [
+    {
+     "url": "http://static1.squarespace.com/static/55d6ed13e4b054689cae39ba/t/61447d8e3f6df22cb2d3a873/1631878594176/Montesol_AnaLui_Web-78.jpg?format=1500w",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1631878546574-WZTJFKB81LIONKYBYA2J/Montesol_AnaLui_Web-78.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431052372-LSZZRVSHCS2TEPU5HC43/montesol-experimental-mrtripper-14.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431071701-SYEZTZ9DVJVXRN1C3178/montesol-experimental-mrtripper-17.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431118470-0QO0O6E3QRENOZ3EOLGA/montesol-experimental-mrtripper-55.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431135087-CFNWA9FMW4YD71KXZ6Z6/montesol-experimental-mrtripper-61.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431177393-Y3NMSRH1ZDXW0OIAJCUH/montesol-experimental-mrtripper-84.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431194229-M50T6G3O4HSL79J0DF65/montesol-experimental-mrtripper-90.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431214266-JRU58LN6YU4RN8UL8CZT/montesol-experimental-mrtripper-103.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431232172-LIJZFY5IEN1TCLEHOR25/montesol-experimental-mrtripper-119.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431249075-UCGUMC8XEBXQ7TQTPP1V/montesol-experimental-mrtripper-120.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1687431316269-BEMY1T20LIYZSZJ0OZQR/montesol-experimental-mrtripper-84.jpg",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "http://static1.squarespace.com/static/55d6ed13e4b054689cae39ba/t/61447d8e3f6df22cb2d3a873/1631878594176/Montesol_AnaLui_Web-78.jpg",
+    "https://chzon.com/",
+    "https://chzon.com/about",
+    "https://chzon.com/airport",
+    "https://chzon.com/bars",
+    "https://chzon.com/blog",
+    "https://chzon.com/hotels",
+    "https://chzon.com/other",
+    "https://chzon.com/restaurants",
+    "https://chzon.com/retail",
+    "https://chzon.com/universal/svg/social-accounts.svg",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/e0ed8886-e682-46e8-903e-427249548c72_878/website.components.socialLinks.styles.css",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.summary/6490dc43-cac6-4f19-b4dc-c895e420434a_818/website.components.summary.styles.css",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1505898232973-Z68ZXQZ5AJ14WAU0Q4LB/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/sitecss/55d6ed13e4b054689cae39ba/95/50521cf884aeb45fa5cfdb80/55d6ed13e4b054689cae39c4/968/site.css",
+    "https://use.typekit.net",
+    "https://www.chzon.com/hotel-montesol",
+    "https://www.instagram.com/dorotheemeilichzon/"
+   ]
+  },
+  {
+   "link": "https://chzon.com/henrietta-hotel",
+   "title": "Dorothee Meilichzon",
+   "text": "Dorothee Meilichzon Menu HENRIETTA hotel London 14/15 Henrietta St - Covent Garden - London 2017 The Henrietta Hotel was my first hotel project in London, and my fourth project in the city with the Experimental Group. The hotel features 18 rooms and a restaurant led by chef Ollie Dabbous. My first source of inspiration was the street itself. I always try to begin with the neighbourhood. On Henrietta Street, the buildings are very traditional, with understated fa\u00e7ades, yet an extraordinary variety of rooflines and window ornamentation. Each building has its own rich and distinctive character. This reminded me of classical architectural ornamentation \u2014 arches, capitals and bas-reliefs \u2014 as well as the magnificent door surrounds often found in Milanese apartments. Inspired by these references, I designed oversized headboards conceived as bas-reliefs, combining different elements: mirrors, fabric panels upholstered in Rubelli fabrics, and hand-painted patterns, all assembled by hand. The doors are topped with decorative capitals, and a glazed capital separates the bathroom from the bedroom. For the bedroom carpets, I designed a pattern inspired by the shapes of mosa\u00efque casson , while all the skirting boards are made from white Carrara marble. Four distinct colour schemes bring individuality to the hotel\u2019s 18 rooms, ensuring that each has its own character. The bedside lights are made of brass and rise unusually high, integrated into the bedside tables. As I often enjoy mixing styles and periods, I also introduced references to the 1970s, designing a small armchair inspired by Pierre Paulin\u2019s work and incorporating brushed aluminium details. In the bathrooms, the vanity area was conceived as a fountain: two large pieces of granite meet at a right angle, creating a sculptural form inspired by the architecture of one of the buildings on Henrietta Street. A large mirror rests above this composition. The flooring offers a more traditional touch, with black-and-white octagonal tiles and cabochons. * HENRIETTA HOTEL HAS BEEN SHORTLISTED IN THE BEST URBAN HOTELS BY WALLPAPER IN 2017* Client : Experimental Group Chef : Italian Supper club Interior Architecture + Design : Dorothee Meilichzon Graphic Design : Dorothee Meilichzon Photos : Karel Balas & Paul Bowyer HENRIETTA hotel London 14/15 Henrietta St - Covent Garden - London 2017 The Henrietta Hotel was my first hotel project in London, and my fourth project in the city with the Experimental Group. The hotel features 18 rooms and a restaurant led by chef Ollie Dabbous. My first source of inspiration was the street itself. I always try to begin with the neighbourhood. On Henrietta Street, the buildings are very traditional, with understated fa\u00e7ades, yet an extraordinary variety of rooflines and window ornamentation. Each building has its own rich and distinctive character. This reminded me of classical architectural ornamentation \u2014 arches, capitals and bas-reliefs \u2014 as well as the magnificent door surrounds often found in Milanese apartments. Inspired by these references, I designed oversized headboards conceived as bas-reliefs, combining different elements: mirrors, fabric panels upholstered in Rubelli fabrics, and hand-painted patterns, all assembled by hand. The doors are topped with decorative capitals, and a glazed capital separates the bathroom from the bedroom. For the bedroom carpets, I designed a pattern inspired by the shapes of mosa\u00efque casson , while all the skirting boards are made from white Carrara marble. Four distinct colour schemes bring individuality to the hotel\u2019s 18 rooms, ensuring that each has its own character. The bedside lights are made of brass and rise unusually high, integrated into the bedside tables. As I often enjoy mixing styles and periods, I also introduced references to the 1970s, designing a small armchair inspired by Pierre Paulin\u2019s work and incorporating brushed aluminium details. In the bathrooms, the vanity area was conceived as a fountain: two large pieces of granite meet at a right angle, creating a sculptural form inspired by the architecture of one of the buildings on Henrietta Street. A large mirror rests above this composition. The flooring offers a more traditional touch, with black-and-white octagonal tiles and cabochons. * HENRIETTA HOTEL HAS BEEN SHORTLISTED IN THE BEST URBAN HOTELS BY WALLPAPER IN 2017* Client : Experimental Group Chef : Italian Supper club Interior Architecture + Design : Dorothee Meilichzon Graphic Design : Dorothee Meilichzon Photos : Karel Balas & Paul Bowyer --> Summary Block This block is invalid. Please check the block settings and try again. Aenean eu leo Quam Quisque iaculis facilisis lacinia. Mauris euismod pellentesque tellus sit amet mollis. Read more \u2192",
+   "photos": [
+    {
+     "url": "https://assets.squarespace.com/universal/images-v6/configuration/placeholder/3x4-placeholder-image-3-new.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493297978634-0S44S2D4GH0D7S85PXAB/Henrietta+Hotel+%40karelbalas+12.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493297983409-BPW4NL7CJS9177JPNNWZ/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.53.11.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298020226-N0TUUN61N4VZNKX8Q8N8/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.53.32.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298031202-V63CLLTWAZI1PRN8AE71/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.53.04.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298031563-XBQVXUNHISEA0XPLG0I5/Henrietta+Hotel+%40karelbalas+14.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298054765-GAOJDS9J8SUB75JR76YD/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.53.38.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298099071-1KHZIWWO8TALAOZST2T2/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.53.49.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298109939-G5QM37PTLOYA0NE0D7MI/Henrietta+Hotel+%40karelbalas+18.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298138556-K8VMIWJIB0OLRZCI8QUQ/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.54.00.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298155287-CUB9NG54A2R2U5MZ57V0/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.53.55.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298182255-SM38BZIL0ENNDE74G43H/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.54.06.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298217593-ZJU84A63KM7A9B3GYEL7/Henrietta+Hotel+%40karelbalas+20.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298226289-46P0ZNKH4TQD4DQ0BA9N/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.54.19.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298247876-W3WQQ1Q3ULY0NIM4E0XU/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.54.13.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298284790-FF4JD2WFZTD8OYLSHX1Z/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.54.25.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298295975-T2DR2HI8I09ZM21PYDO3/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.54.31.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298322223-I06XH5FFO5FDQ9TIMTHX/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.54.38.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298349666-FSKPAFH7PIXOOQTIBXCE/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.56.49.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298364643-0C2MN6XY1196NR9YULWX/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.56.42.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298455044-GEF1M5HSEZ3TC3SLF1TC/Henrietta+Hotel+%40karelbalas+21.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298473875-EPD7R4TBS9EAEJ6KX2CX/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.56.54.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298547379-8BZFDX2P6OTRGO4TACFZ/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.57.17.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298592073-15TXSSBTH63L7IWX5EJ1/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.57.11.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298669127-AVN63E84919Y69O0KECA/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.57.30.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298795595-GRT13VPGOO28TX5RF6G2/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.57.46.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298956232-GKDJYA1MA7IZTZHDYUOX/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.57.56.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298975611-39R5HCZSTZULW68QGHO1/Henrietta+Hotel+%40karelbalas+23.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493298980285-38KRNJ9W3F1P3OV13SO0/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.58.04.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299073255-QYOZ8CPXBJK9BAT7127W/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.58.16.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299159165-S9KI8CV8791V9B2SUB5W/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.58.09.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299300882-9GB9JC1AEF8NH0UON2DQ/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.58.26.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299328710-XL836EWOC1R121H87LL6/Capture+d%E2%80%99e%CC%81cran+2017-04-27+a%CC%80+14.58.34.png",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299336066-SKCRA029JPWP1JCGZ6LO/Henrietta+Hotel+%40karelbalas+24.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299384913-96KY3FPR7BAA2RHPI1OS/Henrietta+Hotel+%40paulbowyer+38.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299406127-D4GYX67EQE2RO1Q16SYG/Henrietta+Hotel+%40karelbalas+26.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299473409-2VIUYFVRHPR1Y64BXGRW/Henrietta+Hotel+%40paulbowyer+40.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299694757-O0GOJXCR6O5XAS7OS96I/Henrietta+Hotel+%40paulbowyer+46.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299735075-6SRPU7FONKADH43U7O4K/Henrietta+Hotel+%40karelbalas+28.jpg",
+     "width_hint": 0
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1493299774449-KWS4MUXGF7OMCZQNX2S6/Henrietta+Hotel+%40paulbowyer+41.jpg",
+     "width_hint": 0
+    }
+   ],
+   "credits": [],
+   "warnings": [],
+   "links": [
+    "https://chzon.com/",
+    "https://chzon.com/about",
+    "https://chzon.com/airport",
+    "https://chzon.com/bars",
+    "https://chzon.com/blog",
+    "https://chzon.com/hotels",
+    "https://chzon.com/other",
+    "https://chzon.com/restaurants",
+    "https://chzon.com/retail",
+    "https://chzon.com/universal/svg/social-accounts.svg",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/e0ed8886-e682-46e8-903e-427249548c72_878/website.components.socialLinks.styles.css",
+    "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.summary/6490dc43-cac6-4f19-b4dc-c895e420434a_818/website.components.summary.styles.css",
+    "https://images.squarespace-cdn.com",
+    "https://images.squarespace-cdn.com/content/v1/55d6ed13e4b054689cae39ba/1505898232973-Z68ZXQZ5AJ14WAU0Q4LB/favicon.ico",
+    "https://p.typekit.net",
+    "https://static1.squarespace.com/static/sitecss/55d6ed13e4b054689cae39ba/95/50521cf884aeb45fa5cfdb80/55d6ed13e4b054689cae39c4/968/site.css",
+    "https://use.typekit.net",
+    "https://www.chzon.com/henrietta-hotel",
+    "https://www.instagram.com/dorotheemeilichzon/"
    ]
   }
  ]
