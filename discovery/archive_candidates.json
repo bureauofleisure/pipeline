@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-22T23:31:04Z",
+ "searched": "2026-12-23T06:30:11Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,23 +8,20 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 21,
-  "items_opened": 2,
-  "offtopic": 0,
+  "results": 39,
+  "items_opened": 13,
+  "offtopic": 1,
   "rights": 0,
-  "size": 1,
+  "size": 6,
   "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 18,
-  "tif_header_ok": 2,
-  "tif_header_misses": [
-   "bshaer/fl/fl0900/fl0981/sheet/00001u.tif: HTTP 404"
-  ],
+  "other_collections": 19,
+  "tif_header_ok": 19,
   "targets_tried": 6
  },
- "next_target": 14,
+ "next_target": 20,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -308,7 +305,7 @@
      "width": 5755,
      "height": 4485,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "lapidus, morris gottscho-schleisner, inc",
+     "author": "gottscho-schleisner, inc lapidus, morris",
      "collection": "Gottscho-Schleisner Collection, Library of Congress",
      "date": "1955-01-01",
      "source_page": "http://www.loc.gov/item/2018727401/",
