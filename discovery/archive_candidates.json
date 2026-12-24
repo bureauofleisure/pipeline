@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-24T06:42:22Z",
+ "searched": "2026-12-24T19:13:33Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,22 +7,25 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 5,
-  "results": 23,
-  "items_opened": 0,
-  "offtopic": 0,
+  "searches": 6,
+  "results": 152,
+  "items_opened": 38,
+  "offtopic": 6,
   "rights": 0,
-  "size": 0,
-  "type": 0,
-  "errors": [
-   "search Madonna Inn San Luis Obispo: HTTPError HTTP Error 503: Service Unavailable"
-  ],
+  "size": 16,
+  "type": 1,
+  "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 23,
+  "other_collections": 88,
+  "tif_header_ok": 52,
+  "tif_header_misses": [
+   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
+   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404"
+  ],
   "targets_tried": 6
  },
- "next_target": 38,
+ "next_target": 44,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -555,7 +558,7 @@
      "width": 4965,
      "height": 3968,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "chinese seven companies babcock, elisha betts, mary beth hotel del coronado corporation dolbeer & carson lumber company tarr, jashina a story, h l reid, james w klein, william spreckels, john d goodman, barney historic american buildings survey buckley, marcie alessio, john s reid, merrit woodward garden conservatory wisley, phillip p coronado beach company san diego historical society lake, ronald j giebner, robert c rand, marvin borchers, perry e goodman trust",
+     "author": "lake, ronald j story, h l giebner, robert c reid, merrit wisley, phillip p woodward garden conservatory goodman, barney borchers, perry e alessio, john s rand, marvin hotel del coronado corporation spreckels, john d historic american buildings survey chinese seven companies reid, james w tarr, jashina a coronado beach company betts, mary beth buckley, marcie dolbeer & carson lumber company babcock, elisha san diego historical society goodman trust klein, william",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ca0567/",
@@ -588,7 +591,7 @@
      "width": 4937,
      "height": 3658,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "kliwinski, leonard jandoli, liz historic american buildings survey mann & stern boucher, jack e",
+     "author": "mann & stern kliwinski, leonard jandoli, liz historic american buildings survey boucher, jack e",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0035/",
@@ -684,7 +687,7 @@
      "width": 3630,
      "height": 4970,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mccormick, brian jandoli, liz boucher, jack e historic american buildings survey",
+     "author": "mccormick, brian historic american buildings survey boucher, jack e jandoli, liz",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0036/",
@@ -696,7 +699,7 @@
      "width": 4863,
      "height": 3586,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mccall, gregory c jandoli, liz dolinsky, paul d wininski, daniel j historic american buildings survey boucher, jack e",
+     "author": "wininski, daniel j jandoli, liz historic american buildings survey boucher, jack e mccall, gregory c dolinsky, paul d",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0034/",
@@ -708,7 +711,7 @@
      "width": 3625,
      "height": 4893,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mccall, gregory kliwinski, leonard peters, michael boucher, jack e. mccormick, brian wininski, daniel historic american buildings survey schlefer, marion k. mann & stern jandoli, liz",
+     "author": "mccormick, brian peters, michael mann & stern mccall, gregory kliwinski, leonard wininski, daniel jandoli, liz historic american buildings survey schlefer, marion k. boucher, jack e.",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0031/",
@@ -769,6 +772,18 @@
      "provider": "Library of Congress"
     },
     {
+     "title": "Lobby of the historic Brown Palace Hotel in Denver. The hotel, one of the first to employ an \"atrium style\" with entire floors exposed to the lobby, was built in 1892 of sandstone and red granite",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/48600/48689u.tif",
+     "width": 10304,
+     "height": 7439,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2016-01-01",
+     "source_page": "http://www.loc.gov/item/2017885319/",
+     "provider": "Library of Congress"
+    },
+    {
      "title": "Photographer Carol M. Highsmith pauses in her shoot of the Cliff Palace ruins at Mesa Verde National Park in southwestern Colorado's Montezuma County. Photographer Christy Brown",
      "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/37400/37483u.tif",
      "width": 11608,
@@ -817,7 +832,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 5
+   "count": 6
   },
   {
    "place": "Hotel Congress",
