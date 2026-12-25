@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-25T06:56:31Z",
+ "searched": "2026-12-25T18:57:59Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,24 +8,20 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 89,
-  "items_opened": 37,
-  "offtopic": 4,
+  "results": 35,
+  "items_opened": 1,
+  "offtopic": 0,
   "rights": 0,
-  "size": 2,
-  "type": 1,
+  "size": 0,
+  "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 45,
-  "tif_header_ok": 37,
-  "tif_header_misses": [
-   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404",
-   "vices/master/pnp/highsm/54300/54367u.tif: TimeoutError"
-  ],
+  "other_collections": 34,
+  "tif_header_ok": 1,
   "targets_tried": 6
  },
- "next_target": 50,
+ "next_target": 56,
  "targets": [
   {
    "place": "Rainbow Room",
