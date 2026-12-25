@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-24T19:13:33Z",
+ "searched": "2026-12-25T06:56:31Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,24 +8,24 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 152,
-  "items_opened": 38,
-  "offtopic": 6,
+  "results": 89,
+  "items_opened": 37,
+  "offtopic": 4,
   "rights": 0,
-  "size": 16,
+  "size": 2,
   "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 88,
-  "tif_header_ok": 52,
+  "other_collections": 45,
+  "tif_header_ok": 37,
   "tif_header_misses": [
-   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
-   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404"
+   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404",
+   "vices/master/pnp/highsm/54300/54367u.tif: TimeoutError"
   ],
   "targets_tried": 6
  },
- "next_target": 44,
+ "next_target": 50,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1305,22 +1305,10 @@
      "width": 5000,
      "height": 3562,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "historic american buildings survey boucher, jack e. whittlesey, charles",
+     "author": "whittlesey, charles historic american buildings survey boucher, jack e.",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/az0024/",
-     "provider": "Library of Congress"
-    },
-    {
-     "title": "Entrance to the El Tovar Hotel, the signature 1905 lodge at Grand Canyon National Park, which protects a large portion of a steep-sided and winding gorge carved by the Colorado River across northern i",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/54300/54367u.tif",
-     "width": 10970,
-     "height": 5705,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2018-01-01",
-     "source_page": "http://www.loc.gov/item/2018702403/",
      "provider": "Library of Congress"
     },
     {
@@ -1396,7 +1384,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 8
+   "count": 7
   },
   {
    "place": "Gadsden Hotel",
