@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-26T06:36:02Z",
+ "searched": "2026-12-26T13:41:41Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,7 +7,7 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 1,
+  "searches": 0,
   "results": 0,
   "items_opened": 0,
   "offtopic": 0,
@@ -15,17 +15,18 @@
   "size": 0,
   "type": 0,
   "errors": [
-   "search Joe's Stone Crab Miami Beach: JSONDecodeError Expecting value: line 1 column 1 (char 0)",
-   "search Arnaud's restaurant New Orleans: HTTPError HTTP Error 503: Service Unavailable",
-   "search Sardi's restaurant New York: HTTPError HTTP Error 520: <none>",
-   "search Tam O'Shanter Inn Los Angeles: HTTPError HTTP Error 503: Service Unavailable",
-   "search Little Palm Island: HTTPError HTTP Error 503: Service Unavailable"
+   "search Formosa Cafe West Hollywood: HTTPError HTTP Error 520: <none>",
+   "search Cafe Carlyle: HTTPError HTTP Error 525: <none>",
+   "search Georgian Hotel Santa Monica: HTTPError HTTP Error 520: <none>",
+   "search Huntington Hotel San Francisco: HTTPError HTTP Error 520: <none>",
+   "search La Colombe d'Or Houston: HTTPError HTTP Error 525: <none>",
+   "search Jeffrey's restaurant Austin: HTTPError HTTP Error 503: Service Unavailable"
   ],
   "rights_seen": {},
   "sample_files": null,
   "targets_tried": 6
  },
- "next_target": 62,
+ "next_target": 0,
  "targets": [
   {
    "place": "Rainbow Room",
