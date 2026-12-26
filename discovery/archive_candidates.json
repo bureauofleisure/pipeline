@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-25T18:57:59Z",
+ "searched": "2026-12-26T06:36:02Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,21 +7,25 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 6,
-  "results": 35,
-  "items_opened": 1,
+  "searches": 1,
+  "results": 0,
+  "items_opened": 0,
   "offtopic": 0,
   "rights": 0,
   "size": 0,
   "type": 0,
-  "errors": [],
+  "errors": [
+   "search Joe's Stone Crab Miami Beach: JSONDecodeError Expecting value: line 1 column 1 (char 0)",
+   "search Arnaud's restaurant New Orleans: HTTPError HTTP Error 503: Service Unavailable",
+   "search Sardi's restaurant New York: HTTPError HTTP Error 520: <none>",
+   "search Tam O'Shanter Inn Los Angeles: HTTPError HTTP Error 503: Service Unavailable",
+   "search Little Palm Island: HTTPError HTTP Error 503: Service Unavailable"
+  ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 34,
-  "tif_header_ok": 1,
   "targets_tried": 6
  },
- "next_target": 56,
+ "next_target": 62,
  "targets": [
   {
    "place": "Rainbow Room",
