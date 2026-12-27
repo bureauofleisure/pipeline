@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-26T22:24:18Z",
+ "searched": "2026-12-27T06:27:41Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,23 +8,24 @@
  ],
  "stats": {
   "searches": 3,
-  "results": 35,
-  "items_opened": 0,
+  "results": 4,
+  "items_opened": 2,
   "offtopic": 0,
   "rights": 0,
   "size": 0,
   "type": 0,
   "errors": [
-   "search Schrafft's restaurant: HTTPError HTTP Error 503: Service Unavailable",
-   "search Grand Central Oyster Bar interior: HTTPError HTTP Error 503: Service Unavailable",
-   "search Driskill Hotel lobby Austin: HTTPError HTTP Error 525: <none>"
+   "search Clifton's Cafeteria Los Angeles: HTTPError HTTP Error 503: Service Unavailable",
+   "search Bemelmans Bar Carlyle: HTTPError HTTP Error 503: Service Unavailable",
+   "search Venetian Pool Coral Gables: HTTPError HTTP Error 522: <none>"
   ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 35,
+  "other_collections": 2,
+  "tif_header_ok": 2,
   "targets_tried": 6
  },
- "next_target": 6,
+ "next_target": 12,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -105,7 +106,7 @@
      "width": 4979,
      "height": 3618,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "pershing, john j. \"black jack\" smalling, walter, jr lansberry, homer h. roosevelt, theodore taft, william howard historic american buildings survey cary, brian harding, warren g. stewart, arthur w. menger, w. a.",
+     "author": "historic american buildings survey taft, william howard cary, brian smalling, walter, jr stewart, arthur w. roosevelt, theodore menger, w. a. pershing, john j. \"black jack\" lansberry, homer h. harding, warren g.",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/tx0164/",
