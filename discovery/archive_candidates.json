@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-27T06:27:41Z",
+ "searched": "2026-12-27T13:54:23Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,25 +7,21 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 3,
-  "results": 4,
-  "items_opened": 2,
+  "searches": 6,
+  "results": 44,
+  "items_opened": 11,
   "offtopic": 0,
   "rights": 0,
-  "size": 0,
+  "size": 5,
   "type": 0,
-  "errors": [
-   "search Clifton's Cafeteria Los Angeles: HTTPError HTTP Error 503: Service Unavailable",
-   "search Bemelmans Bar Carlyle: HTTPError HTTP Error 503: Service Unavailable",
-   "search Venetian Pool Coral Gables: HTTPError HTTP Error 522: <none>"
-  ],
+  "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 2,
-  "tif_header_ok": 2,
+  "other_collections": 28,
+  "tif_header_ok": 16,
   "targets_tried": 6
  },
- "next_target": 12,
+ "next_target": 18,
  "targets": [
   {
    "place": "Rainbow Room",
