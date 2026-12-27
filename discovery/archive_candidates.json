@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-27T13:54:23Z",
+ "searched": "2026-12-27T15:38:00Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -7,21 +7,22 @@
   "Historic American Buildings Survey, Library of Congress"
  ],
  "stats": {
-  "searches": 6,
-  "results": 44,
-  "items_opened": 11,
-  "offtopic": 0,
+  "searches": 5,
+  "results": 3,
+  "items_opened": 0,
+  "offtopic": 1,
   "rights": 0,
-  "size": 5,
+  "size": 0,
   "type": 0,
-  "errors": [],
+  "errors": [
+   "search Raleigh Hotel Miami Beach pool: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+  ],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 28,
-  "tif_header_ok": 16,
+  "other_collections": 2,
   "targets_tried": 6
  },
- "next_target": 18,
+ "next_target": 24,
  "targets": [
   {
    "place": "Rainbow Room",

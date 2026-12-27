@@ -1,78 +1,53 @@
 {
  "job": "harvest",
- "at": "2026-12-20T14:56:33Z",
- "ok": true,
+ "at": "2026-12-27T15:35:27Z",
+ "ok": false,
  "stats": {
-  "items": 265,
-  "pages_fetched": 265,
-  "page_errors": 0,
+  "items": 279,
+  "pages_fetched": 279,
+  "page_errors": 60,
   "feeds": 27,
   "feed_errors": [],
-  "with_4_photos": 170,
+  "with_4_photos": 138,
   "sources": {
    "ArchDaily": {
-    "pages": 4,
-    "median_text": 3707,
+    "pages": 5,
+    "median_text": 996,
     "median_photos": 6
    },
    "Architectural Digest": {
-    "pages": 2,
-    "median_text": 4344,
-    "median_photos": 1
+    "pages": 3,
+    "median_text": 6000,
+    "median_photos": 2
    },
    "Atlas Obscura": {
-    "pages": 5,
-    "median_text": 3808,
-    "median_photos": 1
+    "pages": 2,
+    "median_text": 4767,
+    "median_photos": 3
    },
    "Conde Nast Traveler": {
+    "pages": 7,
+    "median_text": 6000,
+    "median_photos": 2
+   },
+   "Design Milk": {
+    "pages": 3,
+    "median_text": 4679,
+    "median_photos": 5
+   },
+   "Designboom architecture": {
+    "pages": 1,
+    "median_text": 6000,
+    "median_photos": 1
+   },
+   "Eater Austin": {
     "pages": 8,
     "median_text": 6000,
     "median_photos": 1
    },
-   "Design Milk": {
-    "pages": 5,
-    "median_text": 6000,
-    "median_photos": 8
-   },
-   "Designboom architecture": {
-    "pages": 1,
-    "median_text": 5830,
-    "median_photos": 1
-   },
-   "Dezeen Awards hospitality": {
-    "pages": 12,
-    "median_text": 3588,
-    "median_photos": 3
-   },
-   "Dezeen bars": {
-    "pages": 12,
-    "median_text": 3529,
-    "median_photos": 15
-   },
-   "Dezeen hotels": {
-    "pages": 12,
-    "median_text": 3599,
-    "median_photos": 23
-   },
-   "Dezeen interiors": {
-    "pages": 12,
-    "median_text": 3769,
-    "median_photos": 22
-   },
-   "Dezeen restaurants": {
-    "pages": 12,
-    "median_text": 3214,
-    "median_photos": 19
-   },
-   "Eater Austin": {
-    "pages": 9,
-    "median_text": 6000,
-    "median_photos": 2
-   },
    "Eater Los Angeles": {
-    "pages": 9,
-    "median_text": 6000,
+    "pages": 8,
+    "median_text": 3843,
     "median_photos": 1
    },
    "Eater Miami": {
@@ -81,19 +56,19 @@
     "median_photos": 1
    },
    "Eater New York": {
-    "pages": 8,
-    "median_text": 5953,
+    "pages": 9,
+    "median_text": 5921,
     "median_photos": 1
    },
    "Elle Decor": {
     "pages": 5,
-    "median_text": 4856,
+    "median_text": 4260,
     "median_photos": 2
    },
    "Galerie": {
     "pages": 4,
-    "median_text": 5677,
-    "median_photos": 27
+    "median_text": 6000,
+    "median_photos": 19
    },
    "Hotel Designs": {
     "pages": 12,
@@ -106,9 +81,9 @@
     "median_photos": 16
    },
    "Openhouse": {
-    "pages": 6,
+    "pages": 7,
     "median_text": 6000,
-    "median_photos": 6
+    "median_photos": 7
    },
    "Resy": {
     "pages": 1,
@@ -126,16 +101,18 @@
     "median_photos": 1
    },
    "The Spaces": {
-    "pages": 3,
-    "median_text": 1748,
+    "pages": 4,
+    "median_text": 1926,
     "median_photos": 0
    },
    "Wallpaper": {
-    "pages": 9,
-    "median_text": 6000,
-    "median_photos": 17
+    "pages": 4,
+    "median_text": 5465,
+    "median_photos": 11
    }
   }
  },
- "problems": []
+ "problems": [
+  "60 of 279 article pages failed (most common: HTTPError: HTTP Error 403: Forbidden, 60 times)"
+ ]
 }
