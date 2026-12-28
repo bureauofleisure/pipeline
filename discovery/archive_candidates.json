@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-28T07:19:39Z",
+ "searched": "2026-12-28T23:00:19Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,20 +8,26 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 8,
-  "items_opened": 1,
-  "offtopic": 0,
+  "results": 91,
+  "items_opened": 15,
+  "offtopic": 5,
   "rights": 0,
-  "size": 0,
-  "type": 0,
+  "size": 18,
+  "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 7,
-  "tif_header_ok": 1,
+  "other_collections": 52,
+  "tif_header_ok": 29,
+  "tif_header_misses": [
+   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
+   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404",
+   "vices/master/pnp/highsm/64900/64943u.tif: TimeoutError",
+   "ter/pnp/gsc/5a25000/5a25500/5a25514u.tif: TimeoutError"
+  ],
   "targets_tried": 6
  },
- "next_target": 36,
+ "next_target": 42,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -554,7 +560,7 @@
      "width": 4965,
      "height": 3968,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "lake, ronald j story, h l giebner, robert c reid, merrit wisley, phillip p woodward garden conservatory goodman, barney borchers, perry e alessio, john s rand, marvin hotel del coronado corporation spreckels, john d historic american buildings survey chinese seven companies reid, james w tarr, jashina a coronado beach company betts, mary beth buckley, marcie dolbeer & carson lumber company babcock, elisha san diego historical society goodman trust klein, william",
+     "author": "woodward garden conservatory betts, mary beth goodman, barney coronado beach company hotel del coronado corporation san diego historical society story, h l buckley, marcie lake, ronald j reid, merrit tarr, jashina a giebner, robert c babcock, elisha wisley, phillip p rand, marvin reid, james w alessio, john s goodman trust spreckels, john d chinese seven companies historic american buildings survey klein, william borchers, perry e dolbeer & carson lumber company",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ca0567/",
@@ -587,7 +593,7 @@
      "width": 4937,
      "height": 3658,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mann & stern kliwinski, leonard jandoli, liz historic american buildings survey boucher, jack e",
+     "author": "jandoli, liz mann & stern boucher, jack e historic american buildings survey kliwinski, leonard",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0035/",
@@ -615,18 +621,6 @@
      "collection": "Carol M. Highsmith Archive, Library of Congress",
      "date": "2020-01-01",
      "source_page": "http://www.loc.gov/item/2020741781/",
-     "provider": "Library of Congress"
-    },
-    {
-     "title": "The 1915 Renaissance-revival style Fordyce Bathhouse in Hot Springs, a city in central Arkansas' Ouachita Mountains",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/64900/64943u.tif",
-     "width": 13281,
-     "height": 9545,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2020-01-01",
-     "source_page": "http://www.loc.gov/item/2020741782/",
      "provider": "Library of Congress"
     },
     {
@@ -683,7 +677,7 @@
      "width": 3630,
      "height": 4970,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mccormick, brian historic american buildings survey boucher, jack e jandoli, liz",
+     "author": "boucher, jack e mccormick, brian historic american buildings survey jandoli, liz",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0036/",
@@ -695,7 +689,7 @@
      "width": 4863,
      "height": 3586,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "wininski, daniel j jandoli, liz historic american buildings survey boucher, jack e mccall, gregory c dolinsky, paul d",
+     "author": "dolinsky, paul d jandoli, liz wininski, daniel j mccall, gregory c boucher, jack e historic american buildings survey",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0034/",
@@ -707,14 +701,14 @@
      "width": 3625,
      "height": 4893,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "mccormick, brian peters, michael mann & stern mccall, gregory kliwinski, leonard wininski, daniel jandoli, liz historic american buildings survey schlefer, marion k. boucher, jack e.",
+     "author": "jandoli, liz mann & stern schlefer, marion k. wininski, daniel peters, michael boucher, jack e. mccall, gregory mccormick, brian historic american buildings survey kliwinski, leonard",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/ar0031/",
      "provider": "Library of Congress"
     }
    ],
-   "count": 12
+   "count": 11
   },
   {
    "place": "Essex House",
@@ -733,21 +727,9 @@
      "date": "1963-01-01",
      "source_page": "http://www.loc.gov/item/2018733178/",
      "provider": "Library of Congress"
-    },
-    {
-     "title": "Essex House, Central Park South. Lobby, long view to 58th St.",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/gsc/5a25000/5a25500/5a25514u.tif",
-     "width": 6370,
-     "height": 5103,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "raymond loewy associates gottscho-schleisner, inc",
-     "collection": "Gottscho-Schleisner Collection, Library of Congress",
-     "date": "1957-01-01",
-     "source_page": "http://www.loc.gov/item/2018729481/",
-     "provider": "Library of Congress"
     }
    ],
-   "count": 2
+   "count": 1
   },
   {
    "place": "Brown Palace Hotel",
@@ -1682,6 +1664,38 @@
    "city": "Austin",
    "era": "1975",
    "notes": "Added 2026-12-21: Clayton Korte page, Casey Dunn photographs: 3 of 5 PASS on 2026-12-21, needs one more frame.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "The Breakers",
+   "city": "Palm Beach",
+   "era": "1926",
+   "notes": "Added 2026-12-28: built as 0072 from Tihany Design's restaurant photos; the 1926 lobby and Circle frames on tihanydesign.com are under the crop gate.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Hotel Clermont",
+   "city": "Atlanta",
+   "era": "1924",
+   "notes": "Added 2026-12-28: 1924 Bonaventure Arms, a hotel since 1939, reopened 2018 (Reunion Goods & Services). reunion.gs frames mostly have models; three clean room frames (lobby desk, bar, lounge).",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "The Point",
+   "city": "Saranac Lake",
+   "era": "1933",
+   "notes": "Added 2026-12-28: 1930-33 Rockefeller great camp by William G. Distin, a hotel since the 1980s, 11 rooms. Galerie 2026-12 article serves only 3 frames; find the venue press kit or photographer.",
+   "candidates": [],
+   "count": 0
+  },
+  {
+   "place": "Hotel Monteleone Carousel Bar",
+   "city": "New Orleans",
+   "era": "1949",
+   "notes": "Added 2026-12-28: Julie Soefer's Monteleone set is lifestyle with models; needs room-only frames of the 1949 Carousel Bar.",
    "candidates": [],
    "count": 0
   }
