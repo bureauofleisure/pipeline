@@ -1,263 +1,166 @@
 {
  "sets": [
   {
-   "id": "sisters",
+   "id": "fedora",
    "urls": [
-    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/1702059791147-RA5H535C34LOB7YEQVPK/1.png?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/2f252f7b-fde6-46ee-9d69-9f54038cbee5/Sisters_021.JPG?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/4e37ce72-d284-4f18-980a-e329efb83371/Sisters_013.JPG?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/ef630097-779a-4bc5-9682-1f79f46c40f1/1.jpg?format=2500w"
+    "https://cdn.sanity.io/images/xu6tp6ce/production/282099e474a498c0df3472ba15baa5c23a4a85d5-3500x2334.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/b0a7e51721a8361577457384c3c60bff7bce6a42-3500x2335.jpg"
    ]
   },
   {
-   "id": "bavel",
+   "id": "raf",
    "urls": [
-    "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/t/680806d3002095413033ff21/1745356499440/landing-01.png?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/be7dc3c3-79ae-4dc6-8123-4fa6d56d4692/HERO_V6.1.png?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/d1d2fa9a-7fae-411d-8e43-6e31fdceef91/bavel-002.jpg?format=2500w"
+    "https://cdn.sanity.io/images/xu6tp6ce/production/64a3d25f59256396156ac538b2a5de1bb6ebf415-1920x1280.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/a27d2b55f842665c52fa08954118c0a813da243f-1920x1280.jpg"
    ]
   },
   {
-   "id": "letrente",
+   "id": "chatwal",
    "urls": [
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-0200.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-05-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-17-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-19-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-203-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-21-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-23-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-25-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-27-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-32-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-33-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-34-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-36-scaled.jpg"
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055682102-BSPPSUSRZ0I3ZF273YEZ/ChatwalLodge-JoeThomas-062022-3.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055685316-GUZUVCGJI85PMGIH8GCE/ChatwalLodge-JoeThomas-062022-2.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055686780-MYF9VYYP50V2AUM94BYQ/ChatwalLodge-JoeThomas-062022-7.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055689040-3C48OTDW3DPWHNQ4QPFK/ChatwalLodge-JoeThomas-062022-10.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055692062-NL1IQF7FD1054GVQT1JZ/ChatwalLodge-JoeThomas-062022-18.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055692471-I43ZO7C29EA01QUQSJN4/ChatwalLodge-JoeThomas-062022-21.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055695318-SR7XA05STXX6V4E0WK9T/ChatwalLodge-JoeThomas-062022-22.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055696015-T3D28ZO7N1F3H5X0XYON/ChatwalLodge-JoeThomas-062022-24.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055698595-93QECNXJY578IW0FUSZG/ChatwalLodge-JoeThomas-062022-26.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055699921-WHFOL5OWBF8HOW38ME52/ChatwalLodge-JoeThomas-062022-27.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055700090-JB692I9V364WCUJOL72V/ChatwalLodge-JoeThomas-062022-49.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055701652-HAJYH7UQVV74JQRR1HGV/ChatwalLodge-JoeThomas-062022-51.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055702360-0958REFFES123RCPJDLA/ChatwalLodge-JoeThomas-062022-56.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055704447-YM8WMGQEA3GPIEYJ5J4G/ChatwalLodge-JoeThomas-062022-57.jpeg?format=2500w"
    ]
   },
   {
-   "id": "kissabo",
+   "id": "pinewood",
    "urls": [
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-1.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-10.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-12.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-13.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-14.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-16.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-17.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-18.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-19.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-20.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-3.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-5.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-6.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-7.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-8.jpg",
-    "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-9.jpg"
+    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/1615505452902-6XD9XWGVQ8AMPT85PDXE/Reunion_PinewoodSocial_Lanes%2BBanquet.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/ef4cda24-bdb6-44c3-9798-b4a80a5bef87/Reunion_PinewoodSocial_Lounge.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/ce3112e6-42ec-4d1b-8acf-4ac8c6e6944c/Reunion_PinewoodSocial_Reception.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/fc664534-8417-4d2c-9cb4-7e7f62f2fed7/Reunion_PinewoodSocial_Wall.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/619e7780-ca33-4f40-bc83-c00e82cff272/Reunion_PinewoodSocial_BallReturn.jpg?format=2500w"
    ]
   },
   {
-   "id": "lafayette",
+   "id": "societe",
    "urls": [
-    "https://cdn.sanity.io/images/xu6tp6ce/production/e9f9459f769223efcf9eaad4624b957f826c9cba-1920x1280.jpg",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/4d2d2e9998b513f79ee3d6ecaaa6e8bbae37f076-1920x2881.webp",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/516a65ab413486e32a479d9d009fb734d75b6c9f-1920x2881.webp",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/7530c6399a1727c4d22efdb7ec97806a13a2bf04-1333x2000.jpg",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/0097e5a52ec089ee63dfdadc13f66d606d85edee-1920x1280.jpg",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/2cbef107ae8884e441f9dcb6016ccad9726ebb26-1333x2000.jpg",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/fbbb65fe2b81cbb7db2c323f5216a15d9ecbbc3e-1333x2000.jpg",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/95119ef91659fdd8d3fc2964536feab650d146a4-1333x2000.jpg",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/5ede3a3b04ad4a0bcb39c1efa0d54f2ac3974412-1333x2000.jpg",
-    "https://cdn.sanity.io/images/xu6tp6ce/production/629b97892b90c766749a293862653f6adf34ee12-1920x1280.jpg"
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1689964182361-9POO25MPORBW5GUZJ4KI/BHDM_HYATT_2_025+%281%29.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/afe9ad75-50b5-4b3c-80bb-d6a460781120/BHDM_HYATT_2_006+%281%29.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/08903d4d-9cee-4e85-81b0-679e1c6133ff/BHDM_HYATT_2_016+%281%29.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1689964432046-HRYA8WQZS4DIOW9UNFOQ/BHDM_HYATT_2_207+%281%29.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/40e3d5a1-b27a-48fb-a7ce-e4cf6dd464a8/BHDM_HYATT_2_044+%281%29.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0041214d-22be-4146-b62a-79bc9749b25f/BHDM_HYATT_2_203+%281%29.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1689964950942-XP0D55EOGLPG30TIGIT5/BHDM_HYATT_2_032+%281%29.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/f3bbf6ea-cd5a-44d3-b039-3d84b2173bec/BHDM_HYATT_2_055.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/993c9c40-548a-496a-b56e-6c71c6bf873d/BHDM_HYATT_2_366.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/4ea93a66-86ab-4273-a612-cfc13e4b77aa/BHDM_HYATT_2_370.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/9037da38-a5e6-48b1-939b-1737746149ac/BHDM_HYATT_2_376.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/7fe84437-fb05-4526-9c36-7cc5bdab9846/BHDM_HYATT_2_369.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/51f26c3c-e436-4afd-abd1-f7338eda0cb9/BHDM_HYATT_2_385.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1689965416097-T8E65S4315DFE18QKQVB/BHDM_HYATT_2_287_HDR+%281%29.jpg?format=2500w"
    ]
   },
   {
-   "id": "cafechelsea",
+   "id": "marion",
    "urls": [
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/8e45587b-fafb-4196-9090-9761e911d68c/cafechelsea_alexstaniloff-8.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/2ed7ed88-4b93-47ad-8789-103e64f74187/cafechelsea_alexstaniloff-9.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/779c2875-52a3-43de-b432-81265b8516d5/cafechelsea_alexstaniloff-1.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/9dd30821-6a30-4a4c-9c20-2af170db5ef6/cafechelsea_alexstaniloff-2.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/b04a84cf-f46e-45a9-8577-5e54034f6e87/cafechelsea_alexstaniloff-10.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/67c0cacb-78a9-4a27-a0a5-c9db8c7e7ea3/cafechelsea_alexstaniloff-3.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/cbdfc61a-0065-457d-9b71-f99064a6933a/cafechelsea_alexstaniloff-11.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/59797484-45e8-4d2f-9f0c-7ed9f0eefc34/cafechelsea_alexstaniloff-4.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/a58bd1e8-1fa4-4403-b6ef-8005f2a57913/cafechelsea_alexstaniloff-5.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/da999856-bf76-423c-a473-7c8d2a466ca2/cafechelsea_alexstaniloff-6.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/7377bdda-8585-4ba6-86cd-6500652d647b/cafechelsea_alexstaniloff-7.jpg?format=2500w"
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140683689-8Y52CF4TCVZ69OVV4NTV/1+Marion_Details_042.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270562764-771D3X6D823D7YTC8WDZ/dyptch+1.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140595095-PGBPZN62RJRI4NR2JYZE/4+Marion_Bar.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270598240-NHX1CPNS5U38MX0X4G7N/dyptch+2.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140620255-PE2G4CT9XKWB0MQHY5XC/7+Marion_Interiors_122.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140661800-TTHAGODDDHSTYP0X8MZ3/8+Marion_Interiors_148.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140662870-UOOXGH9UKEBG5T3D1HPJ/9+Marion_Interiors_158.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270690811-1MMWNEJLKR27GTGZLS17/dyptch+3.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140617059-ACFPR02XTVNNMFQGT2Z9/12+Marion_Interiors_041.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140609756-RT7ZI78PB0O9JIR33132/13+Marion_Interiors_078.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140643836-5SFT20L2VMXYS39BONX9/14+Marion_Interiors_302.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270869171-QTFLCRWUPKD23LCVGWI4/dyptch+4.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140606488-3IO7UTW4OMYPWI4YDYF9/16+Marion_Interiors_337.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140573253-QGEIV2WKZTOYJKA5L5IL/17+Marion_Interiors_213.jpg?format=2500w"
    ]
   },
   {
-   "id": "clermont",
+   "id": "newbury",
    "urls": [
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/1617309347038-WPQA60P31F90ZQYKCLUP/1+Reunion_Clermont_Lobby.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/e267602a-9d64-4e07-bdbe-fbaffbaedd2e/CLE-L-168.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/a4d6d249-dd69-4e8c-93b5-665d273767b4/CLE-A-510-013.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/1e48aec8-814d-45e4-bdf6-efd9363f2c3e/CLE-A-023.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/1615592738802-9M5T74FAZE8CGDWYSHT9/CLE-L-042.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/4a88a1a3-c63a-4c4e-845c-06e665920e73/CLE-L-046-2.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/8c950d3f-1c75-4498-80ce-329da0a77faa/CLE-L-055.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/abc5b545-9f81-4a34-9fc5-7ec42245cacf/CLE-L-361.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/2f7902c7-4fa8-4b78-96ce-02a56a45428f/CLE-A-076.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/27ca30d9-587b-400b-b278-8a84bff89e31/CLE-A--3.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/09d5446b-cdd2-45d3-a75b-9c4846dc4ef9/CLE-A-508-205.jpg+.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/605d19a3-1f3b-4a03-ab20-d26dd71bcd9b/CLE-L-074.jpg?format=2500w"
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103863891-F4SWHQ645S7MCMYP6W2W/Newbury-Hotel-Boston-JoeThomas-2.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710115402-9YJAP75SXCOIXZTJUWAR/NewburyHotel-Lifestyle-JoeThomas-072024-8.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103861395-CG756LBZ15CSOCMJJWWX/Newbury-Hotel-Boston-JoeThomas-7.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710117098-NV1V3VVV82IQZIFWRCS0/NewburyHotel-Lifestyle-JoeThomas-072024-16.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103850438-NBQ1PV8W0F0LWGG2XC6I/Newbury-Hotel-Boston-JoeThomas-4.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710120601-3M5FH3ZGROIZKB92329P/NewburyHotel-Lifestyle-JoeThomas-072024-35.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710119350-XIO8OLSWY1B51WHDAWIP/NewburyHotel-Lifestyle-JoeThomas-072024-34.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103853040-45D9IQ3B7RNYW09TF009/Newbury-Hotel-Boston-JoeThomas-5.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103855771-7937YKN06MWJFAZNHR6A/Newbury-Hotel-Boston-JoeThomas-6.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710118193-M37PESTFQUBH43KLFLG5/NewburyHotel-Lifestyle-JoeThomas-072024-23.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103986864-GPY01IVI761YB3PSSNEM/Newbury-Hotel-Boston-JoeThomas-3.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710117692-ONT4LE9C2SVZ1H42AMMR/NewburyHotel-Lifestyle-JoeThomas-072024-21.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103858716-MF3G2AA9XITPMLPP9MQL/Newbury-Hotel-Boston-JoeThomas-1.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710118680-W1DI363UEEQH1IHOXG25/NewburyHotel-Lifestyle-JoeThomas-072024-32.jpg?format=2500w"
    ]
   },
   {
-   "id": "breakers",
+   "id": "omars",
    "urls": [
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Breakers_Lobby_Wide-copia.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2019-117.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-145.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/HMF-The-Breakers-Palm-Beach-43.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-148.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Flagler-Steakhouse-Palm-Beach-13.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Flagler-Steakhouse-Palm-Beach-46.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-151.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2017-125_edit.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2017-Seafood-Bar-161.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-154.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/Henrys-Palm-Beach_011.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-156.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2019-164-copia.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2024/10/Flagler-Club-Room_Project-1.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2024/10/Flagler-Club-Room_Project-2.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2024/10/Flagler-Club-Room_Project-4.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2024/10/Flagler-Club-Room_Project-3.jpg",
-    "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2019-99.jpg"
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734188876-SA1NJUX6L7UDTA44G1JB/image-asset.png?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734240586-FNOY6LT29W0OT3LQMZ1Y/Omars-24.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734405532-WKMM7WQ9EG06VCIPDH0D/image-asset.png?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734553906-11HMG2850Z8E5O9VCK23/Omars-107.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502747790536-KEV532MB1TX96VLP3GBB/image-asset.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734769984-UUE609R8OUYSIB9W7668/Omars-96.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735808833-HTO645GKOVEK5HK92HU5/image-asset.png?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735027194-36NLR4VY0WMQ1DWFOT7J/04+-+La+Ranita+4.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735102798-SX2T2Q9OD7OLVAA10YX6/image-asset.png?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735136964-C8OB5OEJKSBKA0HO7TVA/Omars-342.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735288771-Y6OKQGBA83RQX8PMBZXU/image-asset.png?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735391323-D5IQ77G4XT244PYTLMUD/Omars-188.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735511374-PE5SBGTX9KH02UNLEKNB/image-asset.jpeg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735563633-X6O1CYRBCPLPO5VA165E/image-asset.jpeg?format=2500w"
    ]
   },
   {
-   "id": "ruschmeyers",
+   "id": "straker",
    "urls": [
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075417188-43VEOD0AKH0Y9C68YK3M/Driveway+Sign01.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075513063-DGMG1KB30MN8PP3DRI9S/Lobby+Exterior+Walkway01.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075507333-RPBNY6A39VG6KJV5KURE/Lobby+Walkway+Night03.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075522484-A7MSGHPHVRLHE1EQIAGA/LOBBY01.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075522759-DDABZF5IMUSQJAYLU9SZ/LOBBY02.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075530753-0INRXXBPQZX20EF2V4SL/LOBBY04.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075407205-JJ6O023P3ENVRSPZN19V/Door+Fronts03.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075543413-E3GI77GC4SUHISGRH3YV/ROOM+FIVE01.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075550933-8WMZG1Z6ZF17B4H7OH1K/ROOM+FIVE03.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075558811-U5GHIMHT37DZXQQWMAGH/RSHMYRS01.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075568720-O5YNALXG626RCXFLK4ZL/RSHMYRS06.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075575590-6GY2X96HFYCFC0ZVCZSG/RSHMYRS08.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075589062-K5RL6E0BI5LK828TD8C2/RSHMYRS14.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075592244-XTO785NUWF4W9AHXPC7V/RSHMYRS15.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075599213-GCOP6K6KHKVZSNYS003J/RSHMYRS18.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075601385-GVOFUV4OHGFGMEC94KKO/RSHMYRS19.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075424345-0IZO5FASL5S1J82UHEZL/Fascade02.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075390085-ZWO6M7I6FU2SLXJ4OBXI/Candles01.jpg?format=2500w"
+    "https://cdn.sanity.io/images/xu6tp6ce/production/3445ffefe8ceeb999c82d8f5209fe8b453cfe725-1800x2696.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/88d9f32fab38b31d21a65bc593d2f701f02fa06c-1800x2696.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/4eaef5c16ff74ee6b5149631bc66e2f8d98560a9-1800x2696.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/b25007752e742695cb173c8881cc49a440a6924d-1800x2696.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/31a386abf384b6cd9d5c5ab4feca3587bbb2d0d8-1800x2696.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/d34f06162359f0a724095e85b17c2e176847ef92-1800x2696.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/4ff06bb87cdd5b39650529b0528f2ec18c8bc58c-1800x2696.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/4f167d768179aa4cc2b126714e158bb57b11977e-1800x2696.jpg",
+    "https://cdn.sanity.io/images/xu6tp6ce/production/c0155babeb8a24481044ec7956a60ac914a6c573-1800x2696.jpg"
    ]
   },
   {
-   "id": "monteleone",
+   "id": "felice64",
    "urls": [
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/9626_241126_BienvilleHouse.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9749.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0417_241126_BienvilleHouse.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0220.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A1760.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0150_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/9184_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0699_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/Z94A1118.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0916_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9384.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/9436_241126_BienvilleHouse.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/DJI_0422.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/0930_240909_Monteleone.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1-scaled.jpg"
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140188616-D3J69D2M7X1X2WIFZ645/1_A7N1233.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140212262-GEHFQPCBKK1L2MZMBZYI/2_A7N1236.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140175769-9UCQHBGNR2IT24DSTAGK/3_A7N1198.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140163699-T3VS99POLO4LD9S5UQC0/4_A7N1193.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140209690-4Q8E2MK2KNAMF89ZRUZR/5_A7N1194.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140203093-QCGLYCNEPX4VYMTNI7AU/6_A7N1226.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140155262-1TFVO7QP2QA7UYCM2B6S/7_A7N1200.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140182902-XX5MWJAWP6OJG500X67N/8_A7N1201.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140160713-E82QJ6W3UXQ3XRJEIBMD/9_A7N1203.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140176940-E9QQR32AW6O18SATE1LV/10_A7N1205.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140167380-7KVKY2U5M9MBQG7IA1NV/11_A7N1206.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140185756-E7BV93Y3EM912Q8DWMRL/15_A7N1218.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140202847-YV4MOPZ4T0SXHUWIXG04/12_A7N1212.jpg?format=2500w",
+    "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140195190-3OFANVLQ8EOL89SMFMME/13_A7N1211.jpg?format=2500w"
    ]
   },
   {
-   "id": "saintcecilia",
+   "id": "clarks",
    "urls": [
-    "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_pooldusk_NS-scaled.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_historicbuilding_CD-scaled.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_bungalowinterior4_NS-scaled.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_bungalowrestroom_NS-scaled.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_suite7_NS-scaled.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_bungalowporch2_NS-scaled.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_bungalowentrance_NS-scaled.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_poolpatio_NS-scaled.jpg"
-   ]
-  },
-  {
-   "id": "jeffreys",
-   "urls": [
-    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-dusk219268.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-shot31971-2.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-shot21946.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-curve2051.jpg",
-    "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-shot11914.jpg"
-   ]
-  },
-  {
-   "id": "hirschen",
-   "urls": [
-    "https://openhouse-magazine.com/wp-content/uploads/IMG_4512-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/IMG_5020-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/IMG_5021-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/IMG_5051-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/IMG_5064-scaled.jpg",
-    "https://openhouse-magazine.com/wp-content/uploads/IMG_5349.jpg"
-   ]
-  },
-  {
-   "id": "magnifique",
-   "urls": [
-    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/12/G7A5686-le-magnifique-bd.jpg"
-   ]
-  },
-  {
-   "id": "thepoint",
-   "urls": [
-    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/12/001_JC3_3195_edit.jpg",
-    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/12/JC3_0100.jpg",
-    "https://cdn.galeriemagazine.com/wp-content/uploads/2026/12/JC3_0267.jpg"
-   ]
-  },
-  {
-   "id": "lodgeroom",
-   "urls": [
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/1657231049896-I55HLIOCR93E7D1FBKPR/Lodge+_Roomt_01.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/1f69a705-291e-4c0a-9b9f-95aa1262e52e/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_04.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/875b56db-b359-44c7-8872-f5faf8d6e49b/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_18.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/8c8da267-ba5e-4bc7-98fa-2a715583a396/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_20.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/b43e858b-c03e-4924-8fab-d0bfff359dcf/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_14.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/d3a3bc05-2a5b-440b-8cb1-892786df4cf5/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_17.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/34e0d693-e55c-424a-aa4e-782a5dfeef9a/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_19.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/b1b31a3e-089f-4ed6-9dca-d9ca43f7c539/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_16.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/115cf149-7736-43cc-9eaa-5611a86684e1/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_03.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/9ac848b2-8b8e-47e9-9682-e61770261143/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_13.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/f079b4a9-932a-4728-a994-de7547c51e27/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_15.jpg?format=2500w",
-    "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3fbf58f7-a056-49c2-9765-d87bdf20b09a/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_08.jpg?format=2500w"
-   ]
-  },
-  {
-   "id": "ace",
-   "urls": [
-    "https://images.ctfassets.net/k1tan84lsd0d/eIc1LREfjDkj2iZPGU3RT/821cf42fe9acbeafff46eea8fb939404/AcePalmSprings_1.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/7pbq1boH0zKTs8XJwfxCNn/907a2d73b545bffe44a17bc10a8de2de/AcePalmSprings_2.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/6U7ClhyTEyX8vV69MlqDF3/43253bcc3f3ebf513a1a4e469a96d8d3/AcePalmSprings_3.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/4cJ9hHu1PSeCoVyXWjL28D/a80a1b9a684b41f1ecc39fca22f7e5db/AcePalmSprings_4.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/mLcJQAxKLh5BrJLYSDieb/1f9e38c1be1b40b8d726c0d4a9660a4e/AcePalmSprings_5.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/6o1axiN9ixrX2TBExGmEkH/cfdf46cf21c92aab9f829594712d4522/AcePalmSprings_6.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/5460l9xcTEpiI8OzlGv2Wm/d8ef50e233088da6d7291de406f8d7ac/AcePalmSprings_7.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/608gtOvCxuX4Sdm5XbAOUc/f0379ce5c3f7632458536378ca377195/AcePalmSprings_8.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/7oWLWfnFLAuRz9IHYswbWv/035b953c13a323e7815b696d8f61f1a5/AcePalmSprings_9.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/6KI7GmpAvzOqYijhK32d71/80e920487d38f4eabdeed0c6d525dd9a/AcePalmSprings_10.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/6hAXZvHelGAzYDkT6mEBLg/7561b5a7ba195b6e5308869a6f2e97f5/AcePalmSprings_11.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/4fnrZodHjOcphuWA8K8DA0/6c497788e982daa2bc217fc036600fff/AcePalmSprings_12.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/2UmjLf6IeTGJ0jl3VTvKdD/aa9dccfe22c486b63d7a0e9a4657d33a/AcePalmSprings_13.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/1fb3f0tVdyi7nAWRNZlpzG/c309f93f9e430f16b3a777091a1e2f2b/AcePalmSprings_14.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/6Zufh3YhFIRplVfu9StlHt/e2d16d06ee3efce311350c9c5652b00b/AcePalmSprings_15.jpg?w=2500",
-    "https://images.ctfassets.net/k1tan84lsd0d/5vWOTj1NwUBmZXySqtr6UI/4b2cbaabcfbb47cb2d0728e21384e1f1/AcePalmSprings_16.jpg?w=2500"
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_patio-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_bar2-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_overallwithpeople-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_sashimihands-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_tiledetail-scaled.jpg",
+    "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_entry-scaled.jpg"
    ]
   }
  ]
