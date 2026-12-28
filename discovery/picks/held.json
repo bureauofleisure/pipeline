@@ -1,5 +1,5 @@
 {
- "about": "Picks viewed and validated but not yet batched. 2026-12-21: next free index 0070 (0058 to 0069 in batch 2026-W52). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
+ "about": "Picks viewed and validated but not yet batched. 2026-12-28: next free index 0075 (0070 to 0074 in batch 2026-W53). Entries under candidates have no index yet; they get one when used. Remove an entry from this file when it is batched.",
  "posts": [],
  "candidates": [
   {
@@ -51,38 +51,6 @@
     "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1733173242532-MHEYL01Y6CF5G8S8SWP4/HarbourClub-202410-JoeThomas-22.jpg?format=2500w"
    ],
    "note": "7 of 9 PASS; dining rooms with palm-leaf lamps and blue banquettes. Held: Joe Thomas took the batch's one photographer slot (Little Palm Island), designer and facts not yet sourced, and it may be a members' club (same question as the Harvard Club)."
-  },
-  {
-   "place": "Central Station Hotel",
-   "city": "Memphis",
-   "designer": "",
-   "credit": "Julie Soefer",
-   "source_url": "https://www.juliesoefer.com/hotels/the-central-station-memphis-curio-collection/",
-   "viewed": "2026-12-21",
-   "photos": [
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis11.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis3.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis13.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis15.jpg",
-    "https://www.juliesoefer.com/wp-content/uploads/2025/05/JS-Curio-Memphis12.jpg"
-   ],
-   "note": "1914 train station, record-library lobby. Five PASS. Held: Mills House took the batch's Julie Soefer slot. Facts at hospitalitydesign.com/projects/hotels-resorts/central-station-hotel-memphis (not read yet). Lobby 9 at dusk is too dark for the set."
-  },
-  {
-   "place": "Le Fernet",
-   "city": "",
-   "designer": "Rodolphe Parente",
-   "credit": "Giulio Ghirardi",
-   "source_url": "https://www.rodolpheparente.com/interieurs/le-fernet/",
-   "viewed": "2026-12-21",
-   "photos": [
-    "https://www.rodolpheparente.com/site/assets/files/1865/le-fernet_c_giulio-ghirardi1.2400x0.jpg",
-    "https://www.rodolpheparente.com/site/assets/files/1865/le-fernet_c_giulio-ghirardi10.2400x0.jpg",
-    "https://www.rodolpheparente.com/site/assets/files/1866/le-fernet_c_giulio-ghirardi4.2400x0.jpg",
-    "https://www.rodolpheparente.com/site/assets/files/1867/le-fernet_c_giulio-ghirardi5.2400x0.jpg",
-    "https://www.rodolpheparente.com/site/assets/files/1862/le-fernet_c_giulio-ghirardi2.2400x0.jpg"
-   ],
-   "note": "Bar and restaurant, burgundy and brass, mosaic floor. Five PASS and the tones match closely. Held: Le Provençal took the studio's slot. City, opening date and facts still to source."
   },
   {
    "place": "Rose Mary",

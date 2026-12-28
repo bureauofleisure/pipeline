@@ -598,6 +598,43 @@
     "Jeffrey's restaurant Austin"
    ],
    "notes": "Added 2026-12-21: Clayton Korte page, Casey Dunn photographs: 3 of 5 PASS on 2026-12-21, needs one more frame."
+  },
+  {
+   "place": "The Breakers",
+   "city": "Palm Beach",
+   "era": "1926",
+   "queries": [
+    "Breakers Hotel Palm Beach"
+   ],
+   "notes": "Added 2026-12-28: built as 0072 from Tihany Design's restaurant photos; the 1926 lobby and Circle frames on tihanydesign.com are under the crop gate."
+  },
+  {
+   "place": "Hotel Clermont",
+   "city": "Atlanta",
+   "era": "1924",
+   "queries": [
+    "Clermont Hotel Atlanta"
+   ],
+   "notes": "Added 2026-12-28: 1924 Bonaventure Arms, a hotel since 1939, reopened 2018 (Reunion Goods & Services). reunion.gs frames mostly have models; three clean room frames (lobby desk, bar, lounge)."
+  },
+  {
+   "place": "The Point",
+   "city": "Saranac Lake",
+   "era": "1933",
+   "queries": [
+    "Camp Wonundra Saranac Lake",
+    "The Point Saranac Lake"
+   ],
+   "notes": "Added 2026-12-28: 1930-33 Rockefeller great camp by William G. Distin, a hotel since the 1980s, 11 rooms. Galerie 2026-12 article serves only 3 frames; find the venue press kit or photographer."
+  },
+  {
+   "place": "Hotel Monteleone Carousel Bar",
+   "city": "New Orleans",
+   "era": "1949",
+   "queries": [
+    "Carousel Bar Monteleone"
+   ],
+   "notes": "Added 2026-12-28: Julie Soefer's Monteleone set is lifestyle with models; needs room-only frames of the 1949 Carousel Bar."
   }
  ]
 }
