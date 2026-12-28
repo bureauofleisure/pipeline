@@ -1,0 +1,30 @@
+{
+  "index": "0072",
+  "place": "The Breakers",
+  "status": "BENCHED",
+  "notes": [
+    "photo 1 wide-angle lean +5.7 deg left as shot",
+    "photo 2 straightened -2.4 deg",
+    "HOLD: slides do not match"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "46484aff6405",
+  "built": "2026-12-28",
+  "edited_at": "",
+  "photos_sig": "140be5f72947",
+  "meta": {
+    "neighborhood": "Palm Beach",
+    "city": "Palm Beach",
+    "category": "Hotel",
+    "word": "GLAMOROUS",
+    "reminds": "a Palm Beach debutante season",
+    "credit": "",
+    "designer": "Tihany Design",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://tihanydesign.com/projects/the-breakers",
+    "bring": "BRING WHOEVER ORDERS FOR THE TABLE."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "index": "0062",
+  "place": "Le Bon Nosh",
+  "status": "BUILT",
+  "notes": [],
+  "grade": "v1.2",
+  "entry_hash": "16f5ff186507",
+  "built": "2026-12-21",
+  "edited_at": "",
+  "photos_sig": "039440a4f7f1",
+  "meta": {
+    "neighborhood": "Buckhead",
+    "city": "Atlanta",
+    "category": "Restaurant",
+    "word": "PLUSH",
+    "reminds": "a Vuillard breakfast room",
+    "credit": "Anthony Tahlier",
+    "designer": "Commune Design",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://www.communedesign.com/portfolio/hospitality/le-bon-nosh",
+    "bring": "BRING SOMEONE WHO ALWAYS ORDERS DESSERT."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0062/01.jpg?v=16f5ff186507",
+    "https://bureauofleisure.github.io/pipeline/posts/0062/02.jpg?v=16f5ff186507",
+    "https://bureauofleisure.github.io/pipeline/posts/0062/03.jpg?v=16f5ff186507",
+    "https://bureauofleisure.github.io/pipeline/posts/0062/04.jpg?v=16f5ff186507",
+    "https://bureauofleisure.github.io/pipeline/posts/0062/05.jpg?v=16f5ff186507",
+    "https://bureauofleisure.github.io/pipeline/posts/0062/06.jpg?v=16f5ff186507"
+  ],
+  "archive": "5 originals (4.6 MB), 5 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    2,
+    5,
+    4,
+    3
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0062\nLE BON NOSH. BUCKHEAD, ATLANTA.\nOPENED 2021.\nHAND-PAINTED SILK BY DE GOURNAY.\nCALACATTA TUCCI COUNTER. MOHAIR BANQUETTES.\nWALNUT TAMBOUR BAR. TWO FLOORS.\nBRING SOMEONE WHO ALWAYS ORDERS DESSERT.\nIN A WORD: PLUSH.",
+  "alt_text": "Le Bon Nosh, Buckhead, Atlanta. A candlelit dining room with bentwood chairs in rust velvet, a landscape painting and a curved plaster staircase."
+}

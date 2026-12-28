@@ -1,0 +1,46 @@
+{
+  "index": "0060",
+  "place": "The Pearl",
+  "status": "BUILT",
+  "notes": [
+    "photo 5 straightened -2.9 deg",
+    "photo 3 dropped: did not match the set"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "53787e39ed4d",
+  "built": "2026-12-21",
+  "edited_at": "",
+  "photos_sig": "8ee48f28bbb8",
+  "meta": {
+    "neighborhood": "Downtown",
+    "city": "Nantucket",
+    "category": "Restaurant",
+    "word": "SWELL",
+    "reminds": "Something's Gotta Give, by the harbor",
+    "credit": "Matt Kisiday",
+    "designer": "Home Studios",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://homestudios.nyc/the-pearl",
+    "bring": "BRING YOUR SISTER. SHE HAS OPINIONS ABOUT CHAIRS."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0060/01.jpg?v=53787e39ed4d",
+    "https://bureauofleisure.github.io/pipeline/posts/0060/02.jpg?v=53787e39ed4d",
+    "https://bureauofleisure.github.io/pipeline/posts/0060/03.jpg?v=53787e39ed4d",
+    "https://bureauofleisure.github.io/pipeline/posts/0060/04.jpg?v=53787e39ed4d",
+    "https://bureauofleisure.github.io/pipeline/posts/0060/05.jpg?v=53787e39ed4d"
+  ],
+  "archive": "5 originals (3.1 MB), 5 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0060\nTHE PEARL. NANTUCKET, MASSACHUSETTS.\nAN 1850S BUILDING ON FEDERAL STREET.\nFIRST OPENED 1999. REDONE 2023.\nFLORAL MIRROR BY PAUL CLIFFORD.\nZELLIGE FIREPLACES. WHITE OAK CHAIRS.\nBRING YOUR SISTER. SHE HAS OPINIONS ABOUT CHAIRS.\nIN A WORD: SWELL.",
+  "alt_text": "The Pearl, Downtown, Nantucket. A small marble-topped bar seen through a scalloped arch, with striped round-backed stools and a terracotta tiled floor."
+}

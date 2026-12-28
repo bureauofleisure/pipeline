@@ -1,0 +1,47 @@
+{
+  "index": "0070",
+  "place": "Lodge Room",
+  "status": "BUILT",
+  "notes": [
+    "photo 4 straightened -7.3 deg",
+    "photo 4 dropped: did not match the set",
+    "photo 6 dropped: did not match the set"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "c181dccf3df1",
+  "built": "2026-12-28",
+  "edited_at": "",
+  "photos_sig": "84c6b615fe20",
+  "meta": {
+    "neighborhood": "Highland Park",
+    "city": "Los Angeles",
+    "category": "Bar",
+    "word": "MIDNIGHT",
+    "reminds": "the Black Lodge in Twin Peaks",
+    "credit": "Laure Joliet",
+    "designer": "Design, Bitches",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://www.designbitches.com/hospitality-retail/lodge-room-checker-hall-performance-music-restaurant-bar-reuse-historic-renovation-culture-performance-arts",
+    "bring": "BRING THE ONE WHO PHOTOGRAPHS THE BATHROOM."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0070/01.jpg?v=c181dccf3df1",
+    "https://bureauofleisure.github.io/pipeline/posts/0070/02.jpg?v=c181dccf3df1",
+    "https://bureauofleisure.github.io/pipeline/posts/0070/03.jpg?v=c181dccf3df1",
+    "https://bureauofleisure.github.io/pipeline/posts/0070/04.jpg?v=c181dccf3df1",
+    "https://bureauofleisure.github.io/pipeline/posts/0070/05.jpg?v=c181dccf3df1"
+  ],
+  "archive": "6 originals (4.0 MB), 6 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    5,
+    3,
+    2
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0070\nLODGE ROOM. HIGHLAND PARK, LOS ANGELES.\nA MASONIC TEMPLE, OPENED 1923.\nCHERRY WOOD PANELLING. EGYPTIAN SCENES.\nA MUSIC ROOM FOR 500 SINCE 2017.\nADAPTIVE REUSE BY DESIGN, BITCHES.\nBRING THE ONE WHO PHOTOGRAPHS THE BATHROOM.\nIN A WORD: MIDNIGHT.",
+  "alt_text": "Lodge Room, Highland Park, Los Angeles. A dark green bar room with a long counter, back-lit bottle shelves, a brass ceiling light and paintings on the walls of a former Masonic temple."
+}

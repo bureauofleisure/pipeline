@@ -1,0 +1,47 @@
+{
+  "index": "0056",
+  "place": "888",
+  "status": "BUILT",
+  "notes": [
+    "photo 5 straightened -1.1 deg",
+    "photo 5 keystone corrected +1.6 deg",
+    "photo 2 dropped: did not match the set"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "e47a2473e6fb",
+  "built": "2026-12-07",
+  "edited_at": "",
+  "photos_sig": "f3d87d26aad0",
+  "meta": {
+    "neighborhood": "Downtown",
+    "city": "Nashville",
+    "category": "Bar",
+    "word": "VELVET",
+    "reminds": "a Shibuya jazz kissa at 2am",
+    "credit": "",
+    "designer": "Commune Design",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://www.communedesign.com/portfolio/hospitality/888",
+    "bring": "BRING THE FRIEND WHO LAUGHS FUNNY."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0056/01.jpg?v=e47a2473e6fb",
+    "https://bureauofleisure.github.io/pipeline/posts/0056/02.jpg?v=e47a2473e6fb",
+    "https://bureauofleisure.github.io/pipeline/posts/0056/03.jpg?v=e47a2473e6fb",
+    "https://bureauofleisure.github.io/pipeline/posts/0056/04.jpg?v=e47a2473e6fb",
+    "https://bureauofleisure.github.io/pipeline/posts/0056/05.jpg?v=e47a2473e6fb"
+  ],
+  "archive": "5 originals (7.2 MB), 5 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0056\n888. DOWNTOWN, NASHVILLE.\nA RECORD BAR AND SUSHI RESTAURANT.\nAFTER THE JAZZ KISSAS OF JAPAN. COMMUNE, 2024.\nRECYCLED GYM FLOORS, PLYWOOD, DENIM BATTING.\nCUSTOM SPEAKERS BY DEVON TURNBULL.\nBRING THE FRIEND WHO LAUGHS FUNNY.\nIN A WORD: VELVET.",
+  "alt_text": "888, Downtown, Nashville. A warm wood-panelled record bar with a ceiling of round lights, green booths, paper lamps and coloured velvet curtains."
+}

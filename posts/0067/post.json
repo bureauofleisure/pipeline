@@ -1,0 +1,45 @@
+{
+  "index": "0067",
+  "place": "Hotel Lucine",
+  "status": "BUILT",
+  "notes": [],
+  "grade": "v1.2",
+  "entry_hash": "05fd3d3e7cd8",
+  "built": "2026-12-21",
+  "edited_at": "",
+  "photos_sig": "090fcc88f6da",
+  "meta": {
+    "neighborhood": "The Seawall",
+    "city": "Galveston",
+    "category": "Hotel",
+    "word": "UNHURRIED",
+    "reminds": "the Caribbean Motel, Wildwood Crest",
+    "credit": "Johanna Andruchovici",
+    "designer": "Kartwheel Studio",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://www.dezeen.com/2024/08/07/kartwheel-studio-renovates-texas-beach-motel-to-honour-and-revamp-mid-century-past/",
+    "bring": "BRING THE FRIEND WHO SENDS YOU PLACES LIKE THIS."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0067/01.jpg?v=05fd3d3e7cd8",
+    "https://bureauofleisure.github.io/pipeline/posts/0067/02.jpg?v=05fd3d3e7cd8",
+    "https://bureauofleisure.github.io/pipeline/posts/0067/03.jpg?v=05fd3d3e7cd8",
+    "https://bureauofleisure.github.io/pipeline/posts/0067/04.jpg?v=05fd3d3e7cd8",
+    "https://bureauofleisure.github.io/pipeline/posts/0067/05.jpg?v=05fd3d3e7cd8",
+    "https://bureauofleisure.github.io/pipeline/posts/0067/06.jpg?v=05fd3d3e7cd8"
+  ],
+  "archive": "5 originals (7.1 MB), 5 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    2,
+    4,
+    3,
+    5
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0067\nHOTEL LUCINE. GALVESTON, TEXAS.\nBUILT 1963 AS THE TREASURE ISLE MOTEL.\n61 ROOMS. REOPENED 2023.\nPOOL TILE MADE IN GRANADA, NICARAGUA.\nSISAL AND MAHOGANY IN THE DEN.\nBRING THE FRIEND WHO SENDS YOU PLACES LIKE THIS.\nIN A WORD: UNHURRIED.",
+  "alt_text": "Hotel Lucine, The Seawall, Galveston. A motel pool at dusk between two rows of white balconies with coloured soffits, lined with fringed umbrellas."
+}

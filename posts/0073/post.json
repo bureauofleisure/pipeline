@@ -1,0 +1,45 @@
+{
+  "index": "0073",
+  "place": "Central Station Hotel",
+  "status": "BUILT",
+  "notes": [
+    "photo 3 straightened +4.9 deg"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "b423f79bfac1",
+  "built": "2026-12-28",
+  "edited_at": "",
+  "photos_sig": "2c79871ec5f7",
+  "meta": {
+    "neighborhood": "South Main",
+    "city": "Memphis",
+    "category": "Hotel",
+    "word": "SUAVE",
+    "reminds": "a Stax Records listening party",
+    "credit": "Julie Soefer",
+    "designer": "LRK, interiors Looney & Associates",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://www.juliesoefer.com/hotels/the-central-station-memphis-curio-collection/",
+    "bring": "BRING SOMEONE WHO TELLS A LONG STORY WELL."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0073/01.jpg?v=b423f79bfac1",
+    "https://bureauofleisure.github.io/pipeline/posts/0073/02.jpg?v=b423f79bfac1",
+    "https://bureauofleisure.github.io/pipeline/posts/0073/03.jpg?v=b423f79bfac1",
+    "https://bureauofleisure.github.io/pipeline/posts/0073/04.jpg?v=b423f79bfac1",
+    "https://bureauofleisure.github.io/pipeline/posts/0073/05.jpg?v=b423f79bfac1"
+  ],
+  "archive": "4 originals (4.0 MB), 4 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    3,
+    4,
+    2
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0073\nCENTRAL STATION HOTEL. SOUTH MAIN, MEMPHIS.\nA TRAIN STATION, OPENED 1914.\nA HOTEL SINCE 2019. AMTRAK STILL STOPS HERE.\n2,500 LPS AND 1,000 45S IN THE LOBBY.\nA DJ BOOTH BUILT FROM A CHURCH ORGAN.\nBRING SOMEONE WHO TELLS A LONG STORY WELL.\nIN A WORD: SUAVE.",
+  "alt_text": "Central Station Hotel, South Main, Memphis. A tall railway waiting hall with clerestory windows, a ring chandelier and a red neon Central Station sign over the old departures board."
+}

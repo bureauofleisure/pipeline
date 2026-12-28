@@ -1,0 +1,47 @@
+{
+  "index": "0059",
+  "place": "Hotel Lucile",
+  "status": "BUILT",
+  "notes": [
+    "photo 3 straightened -0.6 deg"
+  ],
+  "grade": "v1.2",
+  "entry_hash": "a53f0f3fea61",
+  "built": "2026-12-21",
+  "edited_at": "",
+  "photos_sig": "d2446ce2d73e",
+  "meta": {
+    "neighborhood": "Silver Lake",
+    "city": "Los Angeles",
+    "category": "Hotel",
+    "word": "DEBONAIR",
+    "reminds": "Peggy Guggenheim's Venice, in Silver Lake",
+    "credit": "Chase Daniel",
+    "designer": "Electric Bowery",
+    "designer_handle": "",
+    "venue_handle": "",
+    "photographer_handle": "",
+    "source_handle": "",
+    "source_url": "https://electricbowery.com/hotel-lucile/",
+    "bring": "BRING SOMEONE WHO ASKS WHO DID THE INTERIORS."
+  },
+  "slides": [
+    "https://bureauofleisure.github.io/pipeline/posts/0059/01.jpg?v=a53f0f3fea61",
+    "https://bureauofleisure.github.io/pipeline/posts/0059/02.jpg?v=a53f0f3fea61",
+    "https://bureauofleisure.github.io/pipeline/posts/0059/03.jpg?v=a53f0f3fea61",
+    "https://bureauofleisure.github.io/pipeline/posts/0059/04.jpg?v=a53f0f3fea61",
+    "https://bureauofleisure.github.io/pipeline/posts/0059/05.jpg?v=a53f0f3fea61",
+    "https://bureauofleisure.github.io/pipeline/posts/0059/06.jpg?v=a53f0f3fea61"
+  ],
+  "archive": "5 originals (1.6 MB), 5 new",
+  "cover_source_photo": 1,
+  "slide_sources": [
+    1,
+    4,
+    2,
+    5,
+    3
+  ],
+  "caption_card": "BUREAU OF LEISURE NO. 0059\nHOTEL LUCILE. SILVER LAKE, LOS ANGELES.\nBUILT 1931 AS A PRESBYTERIAN CHURCH.\n25 ROOMS. THE STAINED GLASS STAYED.\nMURALS BY ERIN LYNN WELSH.\nA BAR, A RESTAURANT, A ROOFTOP GARDEN.\nBRING SOMEONE WHO ASKS WHO DID THE INTERIORS.\nIN A WORD: DEBONAIR.",
+  "alt_text": "Hotel Lucile, Silver Lake, Los Angeles. A round green velvet booth set in a white plaster arch, under a paper lantern and a narrow stained glass window."
+}
