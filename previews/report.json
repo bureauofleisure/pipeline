@@ -1,1907 +1,1184 @@
 {
  "sets": [
   {
-   "id": "sisters",
+   "id": "fedora",
    "photos": [
     {
      "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/1702059791147-RA5H535C34LOB7YEQVPK/1.png?format=2500w",
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/282099e474a498c0df3472ba15baa5c23a4a85d5-3500x2334.jpg",
      "ok": true,
-     "width": 1566,
-     "height": 2088,
-     "bytes": 5047951,
-     "format": "PNG",
-     "gate": "PASS"
+     "width": 3500,
+     "height": 2334,
+     "bytes": 392335,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.69)"
     },
     {
      "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/2f252f7b-fde6-46ee-9d69-9f54038cbee5/Sisters_021.JPG?format=2500w",
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/b0a7e51721a8361577457384c3c60bff7bce6a42-3500x2335.jpg",
      "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 470714,
+     "width": 3500,
+     "height": 2335,
+     "bytes": 583082,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.50)"
+    }
+   ],
+   "sheets": [
+    "fedora-1.jpg"
+   ]
+  },
+  {
+   "id": "raf",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/64a3d25f59256396156ac538b2a5de1bb6ebf415-1920x1280.jpg",
+     "ok": true,
+     "width": 1920,
+     "height": 1280,
+     "bytes": 241379,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/a27d2b55f842665c52fa08954118c0a813da243f-1920x1280.jpg",
+     "ok": true,
+     "width": 1920,
+     "height": 1280,
+     "bytes": 383809,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "raf-1.jpg"
+   ]
+  },
+  {
+   "id": "chatwal",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055682102-BSPPSUSRZ0I3ZF273YEZ/ChatwalLodge-JoeThomas-062022-3.jpeg?format=2500w",
+     "ok": true,
+     "width": 2400,
+     "height": 3000,
+     "bytes": 1507628,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/4e37ce72-d284-4f18-980a-e329efb83371/Sisters_013.JPG?format=2500w",
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055685316-GUZUVCGJI85PMGIH8GCE/ChatwalLodge-JoeThomas-062022-2.jpeg?format=2500w",
      "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 302299,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 561085,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055686780-MYF9VYYP50V2AUM94BYQ/ChatwalLodge-JoeThomas-062022-7.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 696582,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
      "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/65735eea6b402b3eeb7152f1/ef630097-779a-4bc5-9682-1f79f46c40f1/1.jpg?format=2500w",
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055689040-3C48OTDW3DPWHNQ4QPFK/ChatwalLodge-JoeThomas-062022-10.jpeg?format=2500w",
      "ok": true,
      "width": 2500,
      "height": 1667,
-     "bytes": 480767,
+     "bytes": 446733,
      "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "sisters-1.jpg"
-   ]
-  },
-  {
-   "id": "bavel",
-   "photos": [
-    {
-     "n": 1,
-     "url": "http://static1.squarespace.com/static/669706a5f1a64d69d49bc441/t/680806d3002095413033ff21/1745356499440/landing-01.png?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1502,
-     "bytes": 7474038,
-     "format": "PNG",
-     "gate": "PASS"
+     "gate": "FAIL: grade HOLD: brightness"
     },
     {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/1239dd81-d52a-417c-b807-a7a353af7621/bavel-05.jpeg?format=2500w",
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055692062-NL1IQF7FD1054GVQT1JZ/ChatwalLodge-JoeThomas-062022-18.jpeg?format=2500w",
      "ok": true,
-     "width": 1280,
-     "height": 1920,
-     "bytes": 697583,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1445403,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/5c3edda7-77dc-4a3b-8c91-db0a0419d235/bavel-001.jpg?format=2500w",
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055692471-I43ZO7C29EA01QUQSJN4/ChatwalLodge-JoeThomas-062022-21.jpeg?format=2500w",
      "ok": true,
      "width": 2500,
      "height": 1667,
-     "bytes": 1164421,
+     "bytes": 1426552,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055695318-SR7XA05STXX6V4E0WK9T/ChatwalLodge-JoeThomas-062022-22.jpeg?format=2500w",
+     "ok": true,
+     "width": 2000,
+     "height": 3000,
+     "bytes": 2137050,
      "format": "JPEG",
      "gate": "FAIL: grade HOLD: too saturated"
     },
     {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/be7dc3c3-79ae-4dc6-8123-4fa6d56d4692/HERO_V6.1.png?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1500,
-     "bytes": 6596685,
-     "format": "PNG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/669706a5f1a64d69d49bc441/d1d2fa9a-7fae-411d-8e43-6e31fdceef91/bavel-002.jpg?format=2500w",
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055696015-T3D28ZO7N1F3H5X0XYON/ChatwalLodge-JoeThomas-062022-24.jpeg?format=2500w",
      "ok": true,
      "width": 2500,
      "height": 1667,
-     "bytes": 1156140,
+     "bytes": 1701538,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055698595-93QECNXJY578IW0FUSZG/ChatwalLodge-JoeThomas-062022-26.jpeg?format=2500w",
+     "ok": true,
+     "width": 2000,
+     "height": 3000,
+     "bytes": 1353580,
      "format": "JPEG",
      "gate": "PASS"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055699921-WHFOL5OWBF8HOW38ME52/ChatwalLodge-JoeThomas-062022-27.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 516015,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055700090-JB692I9V364WCUJOL72V/ChatwalLodge-JoeThomas-062022-49.jpeg?format=2500w",
+     "ok": true,
+     "width": 2400,
+     "height": 3000,
+     "bytes": 660536,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 2.00)"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055701652-HAJYH7UQVV74JQRR1HGV/ChatwalLodge-JoeThomas-062022-51.jpeg?format=2500w",
+     "ok": true,
+     "width": 2400,
+     "height": 3000,
+     "bytes": 999889,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055702360-0958REFFES123RCPJDLA/ChatwalLodge-JoeThomas-062022-56.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1071344,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1662055704447-YM8WMGQEA3GPIEYJ5J4G/ChatwalLodge-JoeThomas-062022-57.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1425256,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
     }
    ],
    "sheets": [
-    "bavel-1.jpg"
+    "chatwal-1.jpg",
+    "chatwal-2.jpg",
+    "chatwal-3.jpg"
    ]
   },
   {
-   "id": "letrente",
+   "id": "pinewood",
    "photos": [
     {
      "n": 1,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-0200.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/1615505452902-6XD9XWGVQ8AMPT85PDXE/Reunion_PinewoodSocial_Lanes%2BBanquet.jpg?format=2500w",
      "ok": true,
-     "width": 1508,
-     "height": 1000,
-     "bytes": 651073,
+     "width": 1600,
+     "height": 1031,
+     "bytes": 341319,
+     "format": "JPEG",
+     "gate": "FAIL: too small (824x1031 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/ef4cda24-bdb6-44c3-9798-b4a80a5bef87/Reunion_PinewoodSocial_Lounge.jpg?format=2500w",
+     "ok": true,
+     "width": 1600,
+     "height": 1031,
+     "bytes": 338289,
+     "format": "JPEG",
+     "gate": "FAIL: too small (824x1031 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/ce3112e6-42ec-4d1b-8acf-4ac8c6e6944c/Reunion_PinewoodSocial_Reception.jpg?format=2500w",
+     "ok": true,
+     "width": 800,
+     "height": 1087,
+     "bytes": 133104,
      "format": "JPEG",
      "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
     },
     {
-     "n": 2,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-05-scaled.jpg",
-     "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 368418,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 55, need 60)"
-    },
-    {
-     "n": 3,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-17-scaled.jpg",
-     "ok": true,
-     "width": 2560,
-     "height": 1920,
-     "bytes": 406492,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 54, need 60)"
-    },
-    {
      "n": 4,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-19-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/fc664534-8417-4d2c-9cb4-7e7f62f2fed7/Reunion_PinewoodSocial_Wall.jpg?format=2500w",
      "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 446667,
+     "width": 800,
+     "height": 955,
+     "bytes": 199928,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.67)"
+     "gate": "FAIL: too small (764x955 after crop, need 1080x1350)"
     },
     {
      "n": 5,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-203-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/619e7780-ca33-4f40-bc83-c00e82cff272/Reunion_PinewoodSocial_BallReturn.jpg?format=2500w",
      "ok": true,
-     "width": 2560,
-     "height": 1920,
-     "bytes": 486647,
+     "width": 1600,
+     "height": 1031,
+     "bytes": 413187,
      "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 39, need 60)"
+     "gate": "FAIL: too small (824x1031 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "pinewood-1.jpg"
+   ]
+  },
+  {
+   "id": "societe",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1689964182361-9POO25MPORBW5GUZJ4KI/BHDM_HYATT_2_025+%281%29.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1875,
+     "bytes": 726952,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/afe9ad75-50b5-4b3c-80bb-d6a460781120/BHDM_HYATT_2_006+%281%29.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 628953,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.45)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/08903d4d-9cee-4e85-81b0-679e1c6133ff/BHDM_HYATT_2_016+%281%29.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 1007959,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1689964432046-HRYA8WQZS4DIOW9UNFOQ/BHDM_HYATT_2_207+%281%29.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1875,
+     "bytes": 633958,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/40e3d5a1-b27a-48fb-a7ce-e4cf6dd464a8/BHDM_HYATT_2_044+%281%29.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 1099145,
+     "format": "JPEG",
+     "gate": "PASS"
     },
     {
      "n": 6,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-21-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/0041214d-22be-4146-b62a-79bc9749b25f/BHDM_HYATT_2_203+%281%29.jpg?format=2500w",
      "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 702316,
+     "width": 2500,
+     "height": 3334,
+     "bytes": 527123,
      "format": "JPEG",
      "gate": "FAIL: compression artifacts (blockiness 1.46)"
     },
     {
      "n": 7,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-23-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1689964950942-XP0D55EOGLPG30TIGIT5/BHDM_HYATT_2_032+%281%29.jpg?format=2500w",
      "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 431043,
+     "width": 2500,
+     "height": 1875,
+     "bytes": 729294,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.66)"
+     "gate": "PASS"
     },
     {
      "n": 8,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-25-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/f3bbf6ea-cd5a-44d3-b039-3d84b2173bec/BHDM_HYATT_2_055.jpg?format=2500w",
      "ok": true,
-     "width": 2560,
-     "height": 1920,
-     "bytes": 613460,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 880794,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.47)"
+     "gate": "PASS"
     },
     {
      "n": 9,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-27-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/993c9c40-548a-496a-b56e-6c71c6bf873d/BHDM_HYATT_2_366.jpg?format=2500w",
      "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 548113,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 849046,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.57)"
+     "gate": "PASS"
     },
     {
      "n": 10,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-32-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/4ea93a66-86ab-4273-a612-cfc13e4b77aa/BHDM_HYATT_2_370.jpg?format=2500w",
      "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 626316,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 494725,
      "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 58, need 60)"
+     "gate": "FAIL: too soft (sharpness 57, need 60)"
     },
     {
      "n": 11,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-33-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/9037da38-a5e6-48b1-939b-1737746149ac/BHDM_HYATT_2_376.jpg?format=2500w",
      "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 524241,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 525104,
      "format": "JPEG",
      "gate": "FAIL: too soft (sharpness 43, need 60)"
     },
     {
      "n": 12,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-34-scaled.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/7fe84437-fb05-4526-9c36-7cc5bdab9846/BHDM_HYATT_2_369.jpg?format=2500w",
      "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 418186,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 652169,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/51f26c3c-e436-4afd-abd1-f7338eda0cb9/BHDM_HYATT_2_385.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3333,
+     "bytes": 565635,
      "format": "JPEG",
      "gate": "FAIL: grade HOLD: brightness"
     },
     {
-     "n": 13,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/TANGUY-SERGHERAERT-2026-HOTEL-MASSE-36-scaled.jpg",
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1689965416097-T8E65S4315DFE18QKQVB/BHDM_HYATT_2_287_HDR+%281%29.jpg?format=2500w",
      "ok": true,
-     "width": 1920,
-     "height": 2560,
-     "bytes": 601447,
+     "width": 2500,
+     "height": 1875,
+     "bytes": 616945,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.52)"
+     "gate": "PASS"
     }
    ],
    "sheets": [
-    "letrente-1.jpg",
-    "letrente-2.jpg",
-    "letrente-3.jpg"
+    "societe-1.jpg",
+    "societe-2.jpg",
+    "societe-3.jpg"
    ]
   },
   {
-   "id": "kissabo",
+   "id": "marion",
    "photos": [
     {
      "n": 1,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-1.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140683689-8Y52CF4TCVZ69OVV4NTV/1+Marion_Details_042.jpg?format=2500w",
      "ok": true,
      "width": 1500,
-     "height": 2000,
-     "bytes": 435895,
+     "height": 1000,
+     "bytes": 881893,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270562764-771D3X6D823D7YTC8WDZ/dyptch+1.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1001,
+     "bytes": 1646635,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1001 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140595095-PGBPZN62RJRI4NR2JYZE/4+Marion_Bar.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1581004,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270598240-NHX1CPNS5U38MX0X4G7N/dyptch+2.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1001,
+     "bytes": 1577303,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1001 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140620255-PE2G4CT9XKWB0MQHY5XC/7+Marion_Interiors_122.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1419716,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140661800-TTHAGODDDHSTYP0X8MZ3/8+Marion_Interiors_148.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1167692,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140662870-UOOXGH9UKEBG5T3D1HPJ/9+Marion_Interiors_158.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1143590,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270690811-1MMWNEJLKR27GTGZLS17/dyptch+3.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 3439734,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140617059-ACFPR02XTVNNMFQGT2Z9/12+Marion_Interiors_041.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1465924,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140609756-RT7ZI78PB0O9JIR33132/13+Marion_Interiors_078.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1506524,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140643836-5SFT20L2VMXYS39BONX9/14+Marion_Interiors_302.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1301115,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1468270869171-QTFLCRWUPKD23LCVGWI4/dyptch+4.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1001,
+     "bytes": 1843814,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1001 after crop, need 1080x1350)"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140606488-3IO7UTW4OMYPWI4YDYF9/16+Marion_Interiors_337.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1539341,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140573253-QGEIV2WKZTOYJKA5L5IL/17+Marion_Interiors_213.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1688413,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    }
+   ],
+   "sheets": [
+    "marion-1.jpg",
+    "marion-2.jpg",
+    "marion-3.jpg"
+   ]
+  },
+  {
+   "id": "newbury",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103863891-F4SWHQ645S7MCMYP6W2W/Newbury-Hotel-Boston-JoeThomas-2.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 854160,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710115402-9YJAP75SXCOIXZTJUWAR/NewburyHotel-Lifestyle-JoeThomas-072024-8.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 2868,
+     "bytes": 827185,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103861395-CG756LBZ15CSOCMJJWWX/Newbury-Hotel-Boston-JoeThomas-7.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1271062,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710117098-NV1V3VVV82IQZIFWRCS0/NewburyHotel-Lifestyle-JoeThomas-072024-16.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 3072,
+     "bytes": 671348,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103850438-NBQ1PV8W0F0LWGG2XC6I/Newbury-Hotel-Boston-JoeThomas-4.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1058609,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710120601-3M5FH3ZGROIZKB92329P/NewburyHotel-Lifestyle-JoeThomas-072024-35.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 3072,
+     "bytes": 841418,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710119350-XIO8OLSWY1B51WHDAWIP/NewburyHotel-Lifestyle-JoeThomas-072024-34.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 295305,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103853040-45D9IQ3B7RNYW09TF009/Newbury-Hotel-Boston-JoeThomas-5.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 724651,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103855771-7937YKN06MWJFAZNHR6A/Newbury-Hotel-Boston-JoeThomas-6.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1001134,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710118193-M37PESTFQUBH43KLFLG5/NewburyHotel-Lifestyle-JoeThomas-072024-23.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 2867,
+     "bytes": 448962,
      "format": "JPEG",
      "gate": "FAIL: compression artifacts (blockiness 1.39)"
     },
     {
-     "n": 2,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-10.jpg",
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103986864-GPY01IVI761YB3PSSNEM/Newbury-Hotel-Boston-JoeThomas-3.jpg?format=2500w",
      "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 237091,
+     "width": 2500,
+     "height": 3125,
+     "bytes": 1590290,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: too saturated"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710117692-ONT4LE9C2SVZ1H42AMMR/NewburyHotel-Lifestyle-JoeThomas-072024-21.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1369,
+     "bytes": 423456,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1694103858716-MF3G2AA9XITPMLPP9MQL/Newbury-Hotel-Boston-JoeThomas-1.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 1054126,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/54f89a5be4b08c1630c14c74/1727710118680-W1DI363UEEQH1IHOXG25/NewburyHotel-Lifestyle-JoeThomas-072024-32.jpg?format=2500w",
+     "ok": true,
+     "width": 2048,
+     "height": 1365,
+     "bytes": 346831,
+     "format": "JPEG",
+     "gate": "PASS"
+    }
+   ],
+   "sheets": [
+    "newbury-1.jpg",
+    "newbury-2.jpg",
+    "newbury-3.jpg"
+   ]
+  },
+  {
+   "id": "omars",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734188876-SA1NJUX6L7UDTA44G1JB/image-asset.png?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1406,
+     "bytes": 734,
+     "format": "PNG",
+     "gate": "FAIL: too soft (sharpness 0, need 60)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734240586-FNOY6LT29W0OT3LQMZ1Y/Omars-24.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 911770,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
      "n": 3,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-12.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734405532-WKMM7WQ9EG06VCIPDH0D/image-asset.png?format=2500w",
      "ok": true,
-     "width": 1541,
-     "height": 2000,
-     "bytes": 172546,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.82)"
+     "width": 2500,
+     "height": 1406,
+     "bytes": 734,
+     "format": "PNG",
+     "gate": "FAIL: too soft (sharpness 0, need 60)"
     },
     {
      "n": 4,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-13.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734553906-11HMG2850Z8E5O9VCK23/Omars-107.jpg?format=2500w",
      "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 243074,
+     "width": 2500,
+     "height": 1659,
+     "bytes": 906383,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.79)"
+     "gate": "PASS"
     },
     {
      "n": 5,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-14.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502747790536-KEV532MB1TX96VLP3GBB/image-asset.jpeg?format=2500w",
      "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 384385,
+     "width": 2500,
+     "height": 3739,
+     "bytes": 1745407,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
      "n": 6,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-16.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502734769984-UUE609R8OUYSIB9W7668/Omars-96.jpg?format=2500w",
      "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 241634,
+     "width": 2500,
+     "height": 3746,
+     "bytes": 1437941,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735808833-HTO645GKOVEK5HK92HU5/image-asset.png?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1406,
+     "bytes": 734,
+     "format": "PNG",
+     "gate": "FAIL: too soft (sharpness 0, need 60)"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735027194-36NLR4VY0WMQ1DWFOT7J/04+-+La+Ranita+4.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1667,
+     "bytes": 575025,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735102798-SX2T2Q9OD7OLVAA10YX6/image-asset.png?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1406,
+     "bytes": 734,
+     "format": "PNG",
+     "gate": "FAIL: too soft (sharpness 0, need 60)"
+    },
+    {
+     "n": 10,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735136964-C8OB5OEJKSBKA0HO7TVA/Omars-342.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 822031,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 11,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735288771-Y6OKQGBA83RQX8PMBZXU/image-asset.png?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1406,
+     "bytes": 734,
+     "format": "PNG",
+     "gate": "FAIL: too soft (sharpness 0, need 60)"
+    },
+    {
+     "n": 12,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735391323-D5IQ77G4XT244PYTLMUD/Omars-188.jpg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 1668,
+     "bytes": 650938,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 13,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735511374-PE5SBGTX9KH02UNLEKNB/image-asset.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3746,
+     "bytes": 1286751,
+     "format": "JPEG",
+     "gate": "PASS"
+    },
+    {
+     "n": 14,
+     "url": "https://images.squarespace-cdn.com/content/v1/59777eaae58c626d8561f889/1502735563633-X6O1CYRBCPLPO5VA165E/image-asset.jpeg?format=2500w",
+     "ok": true,
+     "width": 2500,
+     "height": 3724,
+     "bytes": 1308002,
+     "format": "JPEG",
+     "gate": "FAIL: grade HOLD: brightness"
+    }
+   ],
+   "sheets": [
+    "omars-1.jpg",
+    "omars-2.jpg",
+    "omars-3.jpg"
+   ]
+  },
+  {
+   "id": "straker",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/3445ffefe8ceeb999c82d8f5209fe8b453cfe725-1800x2696.jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 463145,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.51)"
+    },
+    {
+     "n": 2,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/88d9f32fab38b31d21a65bc593d2f701f02fa06c-1800x2696.jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 359535,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.76)"
+    },
+    {
+     "n": 3,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/4eaef5c16ff74ee6b5149631bc66e2f8d98560a9-1800x2696.jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 400668,
      "format": "JPEG",
      "gate": "FAIL: compression artifacts (blockiness 1.68)"
     },
     {
-     "n": 7,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-17.jpg",
+     "n": 4,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/b25007752e742695cb173c8881cc49a440a6924d-1800x2696.jpg",
      "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 354899,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 390936,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: compression artifacts (blockiness 1.50)"
+    },
+    {
+     "n": 5,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/31a386abf384b6cd9d5c5ab4feca3587bbb2d0d8-1800x2696.jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 449105,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.54)"
+    },
+    {
+     "n": 6,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/d34f06162359f0a724095e85b17c2e176847ef92-1800x2696.jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 533900,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.46)"
+    },
+    {
+     "n": 7,
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/4ff06bb87cdd5b39650529b0528f2ec18c8bc58c-1800x2696.jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 388463,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.80)"
     },
     {
      "n": 8,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-18.jpg",
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/4f167d768179aa4cc2b126714e158bb57b11977e-1800x2696.jpg",
      "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 151714,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 518821,
      "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 26, need 60)"
+     "gate": "FAIL: compression artifacts (blockiness 1.71)"
     },
     {
      "n": 9,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-19.jpg",
+     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/c0155babeb8a24481044ec7956a60ac914a6c573-1800x2696.jpg",
+     "ok": true,
+     "width": 1800,
+     "height": 2696,
+     "bytes": 467187,
+     "format": "JPEG",
+     "gate": "FAIL: compression artifacts (blockiness 1.71)"
+    }
+   ],
+   "sheets": [
+    "straker-1.jpg",
+    "straker-2.jpg"
+   ]
+  },
+  {
+   "id": "felice64",
+   "photos": [
+    {
+     "n": 1,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140188616-D3J69D2M7X1X2WIFZ645/1_A7N1233.jpg?format=2500w",
+     "ok": true,
+     "width": 1000,
+     "height": 1500,
+     "bytes": 956123,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
+    },
+    {
+     "n": 2,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140212262-GEHFQPCBKK1L2MZMBZYI/2_A7N1236.jpg?format=2500w",
+     "ok": true,
+     "width": 825,
+     "height": 1500,
+     "bytes": 663387,
+     "format": "JPEG",
+     "gate": "FAIL: too small (825x1031 after crop, need 1080x1350)"
+    },
+    {
+     "n": 3,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140175769-9UCQHBGNR2IT24DSTAGK/3_A7N1198.jpg?format=2500w",
+     "ok": true,
+     "width": 1000,
+     "height": 1500,
+     "bytes": 1073633,
+     "format": "JPEG",
+     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
+    },
+    {
+     "n": 4,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140163699-T3VS99POLO4LD9S5UQC0/4_A7N1193.jpg?format=2500w",
      "ok": true,
      "width": 1500,
-     "height": 2000,
-     "bytes": 585551,
+     "height": 1000,
+     "bytes": 1104337,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 5,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140209690-4Q8E2MK2KNAMF89ZRUZR/5_A7N1194.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 939,
+     "bytes": 727132,
+     "format": "JPEG",
+     "gate": "FAIL: too small (751x939 after crop, need 1080x1350)"
+    },
+    {
+     "n": 6,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140203093-QCGLYCNEPX4VYMTNI7AU/6_A7N1226.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 826620,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 7,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140155262-1TFVO7QP2QA7UYCM2B6S/7_A7N1200.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1039,
+     "bytes": 1146881,
+     "format": "JPEG",
+     "gate": "FAIL: too small (831x1039 after crop, need 1080x1350)"
+    },
+    {
+     "n": 8,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140182902-XX5MWJAWP6OJG500X67N/8_A7N1201.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1009401,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
+    },
+    {
+     "n": 9,
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140160713-E82QJ6W3UXQ3XRJEIBMD/9_A7N1203.jpg?format=2500w",
+     "ok": true,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1112196,
+     "format": "JPEG",
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
     },
     {
      "n": 10,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-20.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140176940-E9QQR32AW6O18SATE1LV/10_A7N1205.jpg?format=2500w",
      "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 219369,
+     "width": 1000,
+     "height": 1500,
+     "bytes": 1046876,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
     },
     {
      "n": 11,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-3.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140167380-7KVKY2U5M9MBQG7IA1NV/11_A7N1206.jpg?format=2500w",
      "ok": true,
-     "width": 2000,
-     "height": 1500,
-     "bytes": 233877,
+     "width": 1500,
+     "height": 1000,
+     "bytes": 1091407,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.96)"
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
     },
     {
      "n": 12,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-5.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140185756-E7BV93Y3EM912Q8DWMRL/15_A7N1218.jpg?format=2500w",
      "ok": true,
      "width": 1500,
-     "height": 2000,
-     "bytes": 473544,
+     "height": 1000,
+     "bytes": 969375,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
     },
     {
      "n": 13,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-6.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140202847-YV4MOPZ4T0SXHUWIXG04/12_A7N1212.jpg?format=2500w",
      "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 212614,
+     "width": 1000,
+     "height": 1500,
+     "bytes": 874680,
      "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.84)"
+     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
     },
     {
      "n": 14,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-7.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455140195190-3OFANVLQ8EOL89SMFMME/13_A7N1211.jpg?format=2500w",
      "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 519236,
+     "width": 1000,
+     "height": 1500,
+     "bytes": 900466,
      "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 15,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-8.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 166492,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.75)"
-    },
-    {
-     "n": 16,
-     "url": "https://www.ignant.com/wp-content/uploads/2026/06/ignant--kissabo-clemens-poloczek-9.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 184625,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 52, need 60)"
+     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
     }
    ],
    "sheets": [
-    "kissabo-1.jpg",
-    "kissabo-2.jpg",
-    "kissabo-3.jpg"
+    "felice64-1.jpg",
+    "felice64-2.jpg",
+    "felice64-3.jpg"
    ]
   },
   {
-   "id": "lafayette",
+   "id": "clarks",
    "photos": [
     {
      "n": 1,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/e9f9459f769223efcf9eaad4624b957f826c9cba-1920x1280.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_patio-scaled.jpg",
      "ok": true,
-     "width": 1920,
-     "height": 1280,
-     "bytes": 504481,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/4d2d2e9998b513f79ee3d6ecaaa6e8bbae37f076-1920x2881.webp",
-     "ok": true,
-     "width": 1920,
-     "height": 2881,
-     "bytes": 593173,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/516a65ab413486e32a479d9d009fb734d75b6c9f-1920x2881.webp",
-     "ok": true,
-     "width": 1920,
-     "height": 2881,
-     "bytes": 726535,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/7530c6399a1727c4d22efdb7ec97806a13a2bf04-1333x2000.jpg",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 452287,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/0097e5a52ec089ee63dfdadc13f66d606d85edee-1920x1280.jpg",
-     "ok": true,
-     "width": 1920,
-     "height": 1280,
-     "bytes": 498342,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/2cbef107ae8884e441f9dcb6016ccad9726ebb26-1333x2000.jpg",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 495693,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 7,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/fbbb65fe2b81cbb7db2c323f5216a15d9ecbbc3e-1333x2000.jpg",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 348342,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 8,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/95119ef91659fdd8d3fc2964536feab650d146a4-1333x2000.jpg",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 506018,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/5ede3a3b04ad4a0bcb39c1efa0d54f2ac3974412-1333x2000.jpg",
-     "ok": true,
-     "width": 1333,
-     "height": 2000,
-     "bytes": 457703,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://cdn.sanity.io/images/xu6tp6ce/production/629b97892b90c766749a293862653f6adf34ee12-1920x1280.jpg",
-     "ok": true,
-     "width": 1920,
-     "height": 1280,
-     "bytes": 233735,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1024x1280 after crop, need 1080x1350)"
-    }
-   ],
-   "sheets": [
-    "lafayette-1.jpg",
-    "lafayette-2.jpg"
-   ]
-  },
-  {
-   "id": "cafechelsea",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/8e45587b-fafb-4196-9090-9761e911d68c/cafechelsea_alexstaniloff-8.jpg?format=2500w",
-     "ok": true,
-     "width": 2399,
-     "height": 1600,
-     "bytes": 696190,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/2ed7ed88-4b93-47ad-8789-103e64f74187/cafechelsea_alexstaniloff-9.jpg?format=2500w",
-     "ok": true,
-     "width": 1067,
-     "height": 1600,
-     "bytes": 331295,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/779c2875-52a3-43de-b432-81265b8516d5/cafechelsea_alexstaniloff-1.jpg?format=2500w",
-     "ok": true,
-     "width": 1067,
-     "height": 1600,
-     "bytes": 324598,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/9dd30821-6a30-4a4c-9c20-2af170db5ef6/cafechelsea_alexstaniloff-2.jpg?format=2500w",
-     "ok": true,
-     "width": 1067,
-     "height": 1600,
-     "bytes": 459984,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/b04a84cf-f46e-45a9-8577-5e54034f6e87/cafechelsea_alexstaniloff-10.jpg?format=2500w",
-     "ok": true,
-     "width": 1067,
-     "height": 1600,
-     "bytes": 239403,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/67c0cacb-78a9-4a27-a0a5-c9db8c7e7ea3/cafechelsea_alexstaniloff-3.jpg?format=2500w",
-     "ok": true,
-     "width": 1067,
-     "height": 1600,
-     "bytes": 392495,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/cbdfc61a-0065-457d-9b71-f99064a6933a/cafechelsea_alexstaniloff-11.jpg?format=2500w",
-     "ok": true,
-     "width": 1067,
-     "height": 1600,
-     "bytes": 216804,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1067x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/59797484-45e8-4d2f-9f0c-7ed9f0eefc34/cafechelsea_alexstaniloff-4.jpg?format=2500w",
-     "ok": true,
-     "width": 2399,
-     "height": 1600,
-     "bytes": 464946,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/a58bd1e8-1fa4-4403-b6ef-8005f2a57913/cafechelsea_alexstaniloff-5.jpg?format=2500w",
-     "ok": true,
-     "width": 2399,
-     "height": 1600,
-     "bytes": 497856,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/da999856-bf76-423c-a473-7c8d2a466ca2/cafechelsea_alexstaniloff-6.jpg?format=2500w",
-     "ok": true,
-     "width": 2399,
-     "height": 1600,
-     "bytes": 660952,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/554003b0e4b0d65fe59d5a78/7377bdda-8585-4ba6-86cd-6500652d647b/cafechelsea_alexstaniloff-7.jpg?format=2500w",
-     "ok": true,
-     "width": 2399,
-     "height": 1600,
-     "bytes": 443016,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    }
-   ],
-   "sheets": [
-    "cafechelsea-1.jpg",
-    "cafechelsea-2.jpg"
-   ]
-  },
-  {
-   "id": "clermont",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/1617309347038-WPQA60P31F90ZQYKCLUP/1+Reunion_Clermont_Lobby.jpg?format=2500w",
-     "ok": true,
-     "width": 2400,
-     "height": 1685,
-     "bytes": 1403477,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/e267602a-9d64-4e07-bdbe-fbaffbaedd2e/CLE-L-168.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 898253,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/a4d6d249-dd69-4e8c-93b5-665d273767b4/CLE-A-510-013.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 452601,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/1e48aec8-814d-45e4-bdf6-efd9363f2c3e/CLE-A-023.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 933380,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/1615592738802-9M5T74FAZE8CGDWYSHT9/CLE-L-042.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 719715,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/4a88a1a3-c63a-4c4e-845c-06e665920e73/CLE-L-046-2.jpg?format=2500w",
-     "ok": true,
-     "width": 1920,
-     "height": 2880,
-     "bytes": 886008,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.69)"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/8c950d3f-1c75-4498-80ce-329da0a77faa/CLE-L-055.jpg?format=2500w",
-     "ok": true,
-     "width": 1920,
-     "height": 2880,
-     "bytes": 915716,
+     "width": 3600,
+     "height": 2400,
+     "bytes": 1456331,
      "format": "JPEG",
      "gate": "FAIL: compression artifacts (blockiness 1.37)"
     },
     {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/abc5b545-9f81-4a34-9fc5-7ec42245cacf/CLE-L-361.jpg?format=2500w",
+     "n": 2,
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_bar2-scaled.jpg",
      "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 641320,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/2f7902c7-4fa8-4b78-96ce-02a56a45428f/CLE-A-076.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 798869,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/27ca30d9-587b-400b-b278-8a84bff89e31/CLE-A--3.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 920155,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/09d5446b-cdd2-45d3-a75b-9c4846dc4ef9/CLE-A-508-205.jpg+.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 673233,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/604aa8050fcf281ec273d803/605d19a3-1f3b-4a03-ab20-d26dd71bcd9b/CLE-L-074.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 834987,
+     "width": 3600,
+     "height": 2412,
+     "bytes": 1102856,
      "format": "JPEG",
      "gate": "FAIL: grade HOLD: brightness"
-    }
-   ],
-   "sheets": [
-    "clermont-1.jpg",
-    "clermont-2.jpg"
-   ]
-  },
-  {
-   "id": "breakers",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Breakers_Lobby_Wide-copia.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1267,
-     "bytes": 723761,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1013x1267 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2019-117.jpg",
-     "ok": true,
-     "width": 1045,
-     "height": 567,
-     "bytes": 207286,
-     "format": "JPEG",
-     "gate": "FAIL: too small (453x567 after crop, need 1080x1350)"
     },
     {
      "n": 3,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-145.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_overallwithpeople-scaled.jpg",
      "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 593533,
+     "width": 3600,
+     "height": 2700,
+     "bytes": 1098695,
      "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
+     "gate": "FAIL: grade HOLD: brightness"
     },
     {
      "n": 4,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/HMF-The-Breakers-Palm-Beach-43.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_sashimihands-scaled.jpg",
      "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 659633,
+     "width": 3600,
+     "height": 2690,
+     "bytes": 1218448,
      "format": "JPEG",
      "gate": "PASS"
     },
     {
      "n": 5,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-148.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_tiledetail-scaled.jpg",
      "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 381884,
+     "width": 3600,
+     "height": 2285,
+     "bytes": 856540,
      "format": "JPEG",
-     "gate": "PASS"
+     "gate": "FAIL: grade HOLD: brightness, too saturated"
     },
     {
      "n": 6,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Flagler-Steakhouse-Palm-Beach-13.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 474781,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 7,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Flagler-Steakhouse-Palm-Beach-46.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 472223,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 8,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-151.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 414353,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 9,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2017-125_edit.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 683437,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2017-Seafood-Bar-161.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 635811,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-154.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 632710,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/Henrys-Palm-Beach_011.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 553148,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 13,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/pagina-156.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 499593,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 14,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2019-164-copia.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 490662,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 15,
-     "url": "https://tihanydesign.com/wp-content/uploads/2024/10/Flagler-Club-Room_Project-1.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 2117427,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 16,
-     "url": "https://tihanydesign.com/wp-content/uploads/2024/10/Flagler-Club-Room_Project-2.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 2567006,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 17,
-     "url": "https://tihanydesign.com/wp-content/uploads/2024/10/Flagler-Club-Room_Project-4.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 1984422,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 18,
-     "url": "https://tihanydesign.com/wp-content/uploads/2024/10/Flagler-Club-Room_Project-3.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 2681105,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 19,
-     "url": "https://tihanydesign.com/wp-content/uploads/2023/11/The-Breakers-WPB-2019-99.jpg",
-     "ok": true,
-     "width": 2253,
-     "height": 1413,
-     "bytes": 552227,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "breakers-1.jpg",
-    "breakers-2.jpg",
-    "breakers-3.jpg",
-    "breakers-4.jpg"
-   ]
-  },
-  {
-   "id": "ruschmeyers",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075417188-43VEOD0AKH0Y9C68YK3M/Driveway+Sign01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1318941,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075513063-DGMG1KB30MN8PP3DRI9S/Lobby+Exterior+Walkway01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1608367,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075507333-RPBNY6A39VG6KJV5KURE/Lobby+Walkway+Night03.jpg?format=2500w",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 681080,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075522484-A7MSGHPHVRLHE1EQIAGA/LOBBY01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 923341,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075522759-DDABZF5IMUSQJAYLU9SZ/LOBBY02.jpg?format=2500w",
-     "ok": true,
-     "width": 991,
-     "height": 1500,
-     "bytes": 739835,
-     "format": "JPEG",
-     "gate": "FAIL: too small (927x1158 after crop, need 1080x1350)"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075530753-0INRXXBPQZX20EF2V4SL/LOBBY04.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 925936,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075407205-JJ6O023P3ENVRSPZN19V/Door+Fronts03.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 775818,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075543413-E3GI77GC4SUHISGRH3YV/ROOM+FIVE01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 765739,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075550933-8WMZG1Z6ZF17B4H7OH1K/ROOM+FIVE03.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 719792,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075558811-U5GHIMHT37DZXQQWMAGH/RSHMYRS01.jpg?format=2500w",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 975096,
-     "format": "JPEG",
-     "gate": "FAIL: too small (970x1212 after crop, need 1080x1350)"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075568720-O5YNALXG626RCXFLK4ZL/RSHMYRS06.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 923070,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075575590-6GY2X96HFYCFC0ZVCZSG/RSHMYRS08.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 1023310,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 13,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075589062-K5RL6E0BI5LK828TD8C2/RSHMYRS14.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 964256,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 14,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075592244-XTO785NUWF4W9AHXPC7V/RSHMYRS15.jpg?format=2500w",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 1087104,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
-    },
-    {
-     "n": 15,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075599213-GCOP6K6KHKVZSNYS003J/RSHMYRS18.jpg?format=2500w",
-     "ok": true,
-     "width": 1000,
-     "height": 1500,
-     "bytes": 843586,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1000x1250 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075601385-GVOFUV4OHGFGMEC94KKO/RSHMYRS19.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 480065,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 17,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075424345-0IZO5FASL5S1J82UHEZL/Fascade02.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 135682,
-     "format": "WEBP",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    },
-    {
-     "n": 18,
-     "url": "https://images.squarespace-cdn.com/content/v1/565cfcd0e4b02e26d389800e/1455075390085-ZWO6M7I6FU2SLXJ4OBXI/Candles01.jpg?format=2500w",
-     "ok": true,
-     "width": 1500,
-     "height": 1000,
-     "bytes": 467183,
-     "format": "JPEG",
-     "gate": "FAIL: too small (800x1000 after crop, need 1080x1350)"
-    }
-   ],
-   "sheets": [
-    "ruschmeyers-1.jpg",
-    "ruschmeyers-2.jpg",
-    "ruschmeyers-3.jpg"
-   ]
-  },
-  {
-   "id": "monteleone",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/9626_241126_BienvilleHouse.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1362,
-     "bytes": 1013883,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9749.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1538,
-     "bytes": 1030959,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 3,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 2744,
-     "bytes": 1261175,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0417_241126_BienvilleHouse.jpg",
-     "ok": true,
-     "width": 1800,
-     "height": 1295,
-     "bytes": 1007743,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1036x1295 after crop, need 1080x1350)"
-    },
-    {
-     "n": 5,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0220.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1708,
-     "bytes": 951633,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 6,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A1760.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1325,
-     "bytes": 991367,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1060x1325 after crop, need 1080x1350)"
-    },
-    {
-     "n": 7,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0150_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1800,
-     "bytes": 1022781,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 8,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/9184_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1276,
-     "bytes": 1029734,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1020x1276 after crop, need 1080x1350)"
-    },
-    {
-     "n": 9,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0699_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1888,
-     "bytes": 1005818,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/Z94A1118.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1820,
-     "bytes": 999433,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0916_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 1200,
-     "height": 1698,
-     "bytes": 1012157,
-     "format": "JPEG",
-     "gate": "FAIL: held by the grade: tilt 10.9 deg is over the limit"
-    },
-    {
-     "n": 12,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A9384.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1292,
-     "bytes": 950878,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1033x1292 after crop, need 1080x1350)"
-    },
-    {
-     "n": 13,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/9436_241126_BienvilleHouse.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1333,
-     "bytes": 882971,
-     "format": "JPEG",
-     "gate": "FAIL: too small (1066x1333 after crop, need 1080x1350)"
-    },
-    {
-     "n": 14,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/DJI_0422.jpg",
-     "ok": true,
-     "width": 2000,
-     "height": 1437,
-     "bytes": 1009218,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 15,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/0930_240909_Monteleone.jpg",
-     "ok": true,
-     "width": 1800,
-     "height": 1184,
-     "bytes": 977988,
-     "format": "JPEG",
-     "gate": "FAIL: too small (947x1184 after crop, need 1080x1350)"
-    },
-    {
-     "n": 16,
-     "url": "https://www.juliesoefer.com/wp-content/uploads/2025/05/94A0557-1-scaled.jpg",
-     "ok": true,
-     "width": 1866,
-     "height": 2560,
-     "bytes": 1118068,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "monteleone-1.jpg",
-    "monteleone-2.jpg",
-    "monteleone-3.jpg"
-   ]
-  },
-  {
-   "id": "saintcecilia",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_pooldusk_NS-scaled.jpg",
+     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClarksOysterBar_entry-scaled.jpg",
      "ok": true,
      "width": 3600,
-     "height": 2400,
-     "bytes": 1597787,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too cool"
-    },
-    {
-     "n": 2,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_historicbuilding_CD-scaled.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2707,
-     "bytes": 2761897,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 3,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_bungalowinterior4_NS-scaled.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2400,
-     "bytes": 722567,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.41)"
-    },
-    {
-     "n": 4,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_bungalowrestroom_NS-scaled.jpg",
-     "ok": true,
-     "width": 2171,
-     "height": 3600,
-     "bytes": 1119667,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_suite7_NS-scaled.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2381,
-     "bytes": 897048,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_bungalowporch2_NS-scaled.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2400,
-     "bytes": 1354795,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too saturated"
-    },
-    {
-     "n": 7,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_bungalowentrance_NS-scaled.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2400,
-     "bytes": 842316,
-     "format": "JPEG",
-     "gate": "FAIL: compression artifacts (blockiness 1.43)"
-    },
-    {
-     "n": 8,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/HotelSaintCecilia_poolpatio_NS-scaled.jpg",
-     "ok": true,
-     "width": 3600,
-     "height": 2396,
-     "bytes": 1653666,
+     "height": 2425,
+     "bytes": 1631148,
      "format": "JPEG",
      "gate": "PASS"
     }
    ],
    "sheets": [
-    "saintcecilia-1.jpg",
-    "saintcecilia-2.jpg"
-   ]
-  },
-  {
-   "id": "jeffreys",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-dusk219268.jpg",
-     "ok": true,
-     "width": 2315,
-     "height": 1500,
-     "bytes": 546195,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too cool"
-    },
-    {
-     "n": 2,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-shot31971-2.jpg",
-     "ok": true,
-     "width": 1902,
-     "height": 1500,
-     "bytes": 556511,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-shot21946.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2045,
-     "bytes": 411487,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-curve2051.jpg",
-     "ok": true,
-     "width": 1500,
-     "height": 2173,
-     "bytes": 228515,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 56, need 60)"
-    },
-    {
-     "n": 5,
-     "url": "https://claytonkorte.com/wp-content/uploads/2022/02/ClaytonKorte_Jeffreys_CaseyDunn-shot11914.jpg",
-     "ok": true,
-     "width": 1978,
-     "height": 1500,
-     "bytes": 482166,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "jeffreys-1.jpg"
-   ]
-  },
-  {
-   "id": "hirschen",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/IMG_4512-scaled.jpg",
-     "ok": true,
-     "width": 1441,
-     "height": 2560,
-     "bytes": 391594,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/IMG_5020-scaled.jpg",
-     "ok": true,
-     "width": 1441,
-     "height": 2560,
-     "bytes": 432397,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/IMG_5021-scaled.jpg",
-     "ok": true,
-     "width": 1441,
-     "height": 2560,
-     "bytes": 351961,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 45, need 60)"
-    },
-    {
-     "n": 4,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/IMG_5051-scaled.jpg",
-     "ok": true,
-     "width": 1441,
-     "height": 2560,
-     "bytes": 353445,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/IMG_5064-scaled.jpg",
-     "ok": true,
-     "width": 1441,
-     "height": 2560,
-     "bytes": 157637,
-     "format": "JPEG",
-     "gate": "FAIL: too soft (sharpness 56, need 60)"
-    },
-    {
-     "n": 6,
-     "url": "https://openhouse-magazine.com/wp-content/uploads/IMG_5349.jpg",
-     "ok": true,
-     "width": 2560,
-     "height": 1440,
-     "bytes": 636910,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "hirschen-1.jpg"
-   ]
-  },
-  {
-   "id": "magnifique",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/12/G7A5686-le-magnifique-bd.jpg",
-     "ok": true,
-     "width": 2159,
-     "height": 1440,
-     "bytes": 478297,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: too cool"
-    }
-   ],
-   "sheets": [
-    "magnifique-1.jpg"
-   ]
-  },
-  {
-   "id": "thepoint",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/12/001_JC3_3195_edit.jpg",
-     "ok": true,
-     "width": 2160,
-     "height": 1440,
-     "bytes": 555216,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/12/JC3_0100.jpg",
-     "ok": true,
-     "width": 2160,
-     "height": 1440,
-     "bytes": 508482,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://cdn.galeriemagazine.com/wp-content/uploads/2026/12/JC3_0267.jpg",
-     "ok": true,
-     "width": 2160,
-     "height": 1440,
-     "bytes": 431001,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "thepoint-1.jpg"
-   ]
-  },
-  {
-   "id": "lodgeroom",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/1657231049896-I55HLIOCR93E7D1FBKPR/Lodge+_Roomt_01.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 747668,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 2,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/1f69a705-291e-4c0a-9b9f-95aa1262e52e/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_04.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 632799,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/875b56db-b359-44c7-8872-f5faf8d6e49b/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_18.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 3750,
-     "bytes": 990755,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/8c8da267-ba5e-4bc7-98fa-2a715583a396/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_20.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 421771,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 5,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/b43e858b-c03e-4924-8fab-d0bfff359dcf/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_14.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 366565,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 6,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/d3a3bc05-2a5b-440b-8cb1-892786df4cf5/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_17.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 588382,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 7,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/34e0d693-e55c-424a-aa4e-782a5dfeef9a/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_19.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 414941,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 8,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/b1b31a3e-089f-4ed6-9dca-d9ca43f7c539/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_16.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 609663,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/115cf149-7736-43cc-9eaa-5611a86684e1/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_03.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 627462,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/9ac848b2-8b8e-47e9-9682-e61770261143/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_13.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 3333,
-     "bytes": 1333025,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/f079b4a9-932a-4728-a994-de7547c51e27/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_15.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 3750,
-     "bytes": 848959,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://images.squarespace-cdn.com/content/v1/62a7bdffa920394b61e1f996/3fbf58f7-a056-49c2-9765-d87bdf20b09a/DB_Hospitality%2BRetai_Lodge+Room_Laure+Joliet_08.jpg?format=2500w",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 721321,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "lodgeroom-1.jpg",
-    "lodgeroom-2.jpg"
-   ]
-  },
-  {
-   "id": "ace",
-   "photos": [
-    {
-     "n": 1,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/eIc1LREfjDkj2iZPGU3RT/821cf42fe9acbeafff46eea8fb939404/AcePalmSprings_1.jpg?w=2500",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 633786,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 2,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/7pbq1boH0zKTs8XJwfxCNn/907a2d73b545bffe44a17bc10a8de2de/AcePalmSprings_2.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 788556,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 3,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/6U7ClhyTEyX8vV69MlqDF3/43253bcc3f3ebf513a1a4e469a96d8d3/AcePalmSprings_3.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 875387,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 4,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/4cJ9hHu1PSeCoVyXWjL28D/a80a1b9a684b41f1ecc39fca22f7e5db/AcePalmSprings_4.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 862291,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 5,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/mLcJQAxKLh5BrJLYSDieb/1f9e38c1be1b40b8d726c0d4a9660a4e/AcePalmSprings_5.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 754606,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 6,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/6o1axiN9ixrX2TBExGmEkH/cfdf46cf21c92aab9f829594712d4522/AcePalmSprings_6.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 742643,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 7,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/5460l9xcTEpiI8OzlGv2Wm/d8ef50e233088da6d7291de406f8d7ac/AcePalmSprings_7.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 708765,
-     "format": "JPEG",
-     "gate": "FAIL: grade HOLD: brightness"
-    },
-    {
-     "n": 8,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/608gtOvCxuX4Sdm5XbAOUc/f0379ce5c3f7632458536378ca377195/AcePalmSprings_8.jpg?w=2500",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 831932,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 9,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/7oWLWfnFLAuRz9IHYswbWv/035b953c13a323e7815b696d8f61f1a5/AcePalmSprings_9.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 1066105,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 10,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/6KI7GmpAvzOqYijhK32d71/80e920487d38f4eabdeed0c6d525dd9a/AcePalmSprings_10.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 1137793,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 11,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/6hAXZvHelGAzYDkT6mEBLg/7561b5a7ba195b6e5308869a6f2e97f5/AcePalmSprings_11.jpg?w=2500",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1440281,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 12,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/4fnrZodHjOcphuWA8K8DA0/6c497788e982daa2bc217fc036600fff/AcePalmSprings_12.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 901348,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 13,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/2UmjLf6IeTGJ0jl3VTvKdD/aa9dccfe22c486b63d7a0e9a4657d33a/AcePalmSprings_13.jpg?w=2500",
-     "ok": true,
-     "width": 1500,
-     "height": 2000,
-     "bytes": 744606,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 14,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/1fb3f0tVdyi7nAWRNZlpzG/c309f93f9e430f16b3a777091a1e2f2b/AcePalmSprings_14.jpg?w=2500",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1252672,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 15,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/6Zufh3YhFIRplVfu9StlHt/e2d16d06ee3efce311350c9c5652b00b/AcePalmSprings_15.jpg?w=2500",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1072229,
-     "format": "JPEG",
-     "gate": "PASS"
-    },
-    {
-     "n": 16,
-     "url": "https://images.ctfassets.net/k1tan84lsd0d/5vWOTj1NwUBmZXySqtr6UI/4b2cbaabcfbb47cb2d0728e21384e1f1/AcePalmSprings_16.jpg?w=2500",
-     "ok": true,
-     "width": 2500,
-     "height": 1667,
-     "bytes": 1195666,
-     "format": "JPEG",
-     "gate": "PASS"
-    }
-   ],
-   "sheets": [
-    "ace-1.jpg",
-    "ace-2.jpg",
-    "ace-3.jpg"
+    "clarks-1.jpg"
    ]
   }
  ]
