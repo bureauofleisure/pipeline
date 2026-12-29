@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-28T23:00:19Z",
+ "searched": "2026-12-29T07:43:23Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,26 +8,25 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 91,
-  "items_opened": 15,
+  "results": 159,
+  "items_opened": 52,
   "offtopic": 5,
   "rights": 0,
-  "size": 18,
+  "size": 3,
   "type": 1,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 52,
-  "tif_header_ok": 29,
+  "other_collections": 95,
+  "tif_header_ok": 52,
   "tif_header_misses": [
-   "bshaer/ca/ca4300/ca4353/sheet/00001u.tif: HTTP 404",
-   "bshaer/ca/ca4300/ca4352/sheet/00001u.tif: HTTP 404",
-   "vices/master/pnp/highsm/64900/64943u.tif: TimeoutError",
-   "ter/pnp/gsc/5a25000/5a25500/5a25514u.tif: TimeoutError"
+   "vices/master/pnp/highsm/38000/38068u.tif: TimeoutError",
+   "vices/master/pnp/highsm/53900/53979u.tif: TimeoutError",
+   "bshaer/az/az0600/az0682/sheet/00001u.tif: HTTP 404"
   ],
   "targets_tried": 6
  },
- "next_target": 42,
+ "next_target": 48,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -796,21 +795,9 @@
      "date": "2012-01-01",
      "source_page": "http://www.loc.gov/item/2013650804/",
      "provider": "Library of Congress"
-    },
-    {
-     "title": "Wall hat rack at Boettcher Fort Lodge at Park Range Ranch, a working cattle ranch and guest ranch, but only for hunters, fishers, and other friends of the owner, in North Park, Colorado. (Coloradans i",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/38000/38068u.tif",
-     "width": 11608,
-     "height": 8708,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2016-01-01",
-     "source_page": "http://www.loc.gov/item/2017687960/",
-     "provider": "Library of Congress"
     }
    ],
-   "count": 6
+   "count": 5
   },
   {
    "place": "Hotel Congress",
@@ -888,18 +875,6 @@
      "collection": "Carol M. Highsmith Archive, Library of Congress",
      "date": "2018-01-01",
      "source_page": "http://www.loc.gov/item/2018702014/",
-     "provider": "Library of Congress"
-    },
-    {
-     "title": "Library at the Arizona Inn, a historic resort hotel in Tucson, Arizona",
-     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/53900/53979u.tif",
-     "width": 10913,
-     "height": 6928,
-     "licence": "No known restrictions (Library of Congress)",
-     "author": "highsmith, carol m.",
-     "collection": "Carol M. Highsmith Archive, Library of Congress",
-     "date": "2018-01-01",
-     "source_page": "http://www.loc.gov/item/2018702015/",
      "provider": "Library of Congress"
     },
     {
@@ -1011,7 +986,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 16
+   "count": 15
   },
   {
    "place": "Arizona Inn",
@@ -1283,10 +1258,22 @@
      "width": 5000,
      "height": 3562,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "whittlesey, charles historic american buildings survey boucher, jack e.",
+     "author": "historic american buildings survey whittlesey, charles boucher, jack e.",
      "collection": "Historic American Buildings Survey, Library of Congress",
      "date": "",
      "source_page": "http://www.loc.gov/item/az0024/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Entrance to the El Tovar Hotel, the signature 1905 lodge at Grand Canyon National Park, which protects a large portion of a steep-sided and winding gorge carved by the Colorado River across northern i",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/54300/54367u.tif",
+     "width": 10970,
+     "height": 5705,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2018-01-01",
+     "source_page": "http://www.loc.gov/item/2018702403/",
      "provider": "Library of Congress"
     },
     {
@@ -1362,7 +1349,7 @@
      "provider": "Library of Congress"
     }
    ],
-   "count": 7
+   "count": 8
   },
   {
    "place": "Gadsden Hotel",
