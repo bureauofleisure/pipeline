@@ -139,6 +139,29 @@ def names_other_place(text, item):
     return False
 
 
+GENERIC = {"landing", "hero", "home", "homepage", "cover", "banner", "header", "bg", "background", "slide",
+           "slider", "main", "featured", "feature", "thumb", "thumbnail", "final", "copy", "image", "img", "v",
+           "png", "jpg", "jpeg", "webp", "gif", "format", "w"}
+
+
+def generic_stem(url):
+    """True for a file name made only of numbers and generic web words: '1.png', 'landing-01.png',
+    'HERO_V6.1.png'. Camera names such as IMG_1234 count too."""
+    toks = name_tokens(url.split("?")[0].rsplit("/", 1)[-1])
+    return bool(toks) and all(t.isdigit() or t in GENERIC for t in toks)
+
+
+def drop_generic(found, words):
+    """When some candidates name the place in their file name (Sisters_021.JPG, bavel-05.jpeg), the ones named
+    only '1.png' or 'landing-01.png' are the studio's landing images from other projects (2026-12-28 review:
+    Sisters and Bavel went READY on two such files each). Pages where no file names the place are untouched."""
+    def named(u):
+        return any(w in u.split("?")[0].rsplit("/", 1)[-1].lower() for w in words)
+    if not any(named(u) for u in found):
+        return found
+    return {u: v for u, v in found.items() if named(u) or not generic_stem(u)}
+
+
 def check():
     d = load()
     sources = json.load(open(os.path.join(HERE, "sources.json")))["sources"]
@@ -187,6 +210,7 @@ def check():
                     if w >= MIN_WIDE:
                         found[fu] = w
                 time.sleep(0.3)
+        found = drop_generic(found, words)
         it["last_check"] = time.strftime("%Y-%m-%d")
         it["ready_photos"] = len(found)
         cands = sorted(found)[:20]
