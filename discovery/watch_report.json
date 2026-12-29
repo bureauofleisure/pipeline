@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T15:36:55Z",
+ "checked": "2026-12-29T18:44:08Z",
  "items": [
   {
    "index": "0007",
@@ -28,8 +28,8 @@
   {
    "index": "0019",
    "place": "Sisters",
-   "status": "READY",
-   "ready_photos": 4
+   "status": "WATCHING",
+   "ready_photos": 2
   },
   {
    "index": "0021",
@@ -46,8 +46,8 @@
   {
    "index": "0046",
    "place": "Bavel",
-   "status": "READY",
-   "ready_photos": 5
+   "status": "WATCHING",
+   "ready_photos": 3
   },
   {
    "index": "0048",
