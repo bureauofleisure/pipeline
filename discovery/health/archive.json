@@ -1,15 +1,15 @@
 {
  "job": "archive",
- "at": "2026-12-30T23:39:54Z",
+ "at": "2026-12-31T07:12:28Z",
  "ok": true,
  "stats": {
   "targets": 72,
-  "targets_with_finds": 18,
-  "candidates": 91,
+  "targets_with_finds": 19,
+  "candidates": 103,
   "searches_this_run": 6,
   "blocked_this_run": false,
-  "next_target": 66,
-  "last_search_at": "2026-12-30T23:39:54Z"
+  "next_target": 0,
+  "last_search_at": "2026-12-31T07:12:28Z"
  },
  "problems": []
 }

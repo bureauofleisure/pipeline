@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-30T23:39:54Z",
+ "searched": "2026-12-31T07:12:27Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,19 +8,20 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 65,
-  "items_opened": 0,
-  "offtopic": 6,
+  "results": 40,
+  "items_opened": 12,
+  "offtopic": 0,
   "rights": 0,
-  "size": 0,
+  "size": 2,
   "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 59,
+  "other_collections": 26,
+  "tif_header_ok": 14,
   "targets_tried": 6
  },
- "next_target": 66,
+ "next_target": 0,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -1653,8 +1654,153 @@
    "city": "Palm Beach",
    "era": "1926",
    "notes": "Added 2026-12-28: built as 0072 from Tihany Design's restaurant photos; the 1926 lobby and Circle frames on tihanydesign.com are under the crop gate.",
-   "candidates": [],
-   "count": 0
+   "candidates": [
+    {
+     "title": "The Breakers Hotel, South County Road, Palm Beach, Palm Beach County, FL",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/fl/fl0100/fl0174/color/572044cu.tif",
+     "width": 4941,
+     "height": 3576,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "historical society of palm beach county wheeler, lucy pope berry, paul crisson, richard c. schultze & weaver historic american buildings survey florida board of archives and history bowman, bryan paul wilkins, woodrow w. high, richard boucher, jack e. flagler, henry morrison schultze, leonard kasparek, kate",
+     "collection": "Historic American Buildings Survey, Library of Congress",
+     "date": "",
+     "source_page": "http://www.loc.gov/item/fl0174/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "The Breakers Hotel, Cottage, South County Road, Palm Beach, Palm Beach County, FL",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/fl/fl0100/fl0175/photos/053530pu.tif",
+     "width": 5000,
+     "height": 3596,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "historical society of palm beach county wheeler, lucy pope crisson, richard c. historic american buildings survey florida board of archives and history bowman, bryan paul wilkins, woodrow w. high, richard boucher, jack e. flagler, henry morrison",
+     "collection": "Historic American Buildings Survey, Library of Congress",
+     "date": "",
+     "source_page": "http://www.loc.gov/item/fl0175/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Fountain outside The Breakers luxury beachfront resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62680u.tif",
+     "width": 14917,
+     "height": 7341,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720945/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "The Breakers luxury beachfront resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62678u.tif",
+     "width": 14591,
+     "height": 7845,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720943/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "The Breakers luxury beachfront resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62683u.tif",
+     "width": 14472,
+     "height": 8577,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720948/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Courtyard at The Breakers luxury beachfront resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62679u.tif",
+     "width": 9560,
+     "height": 10715,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720944/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "View from the front steps at The Breakers luxury beachfront resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62682u.tif",
+     "width": 14772,
+     "height": 11078,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720947/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Elaborate entrande portal at The Breakers luxury beachfront resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62684u.tif",
+     "width": 14772,
+     "height": 11078,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720949/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Elaborate entrande portal at The Breakers luxury beachfront resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62685u.tif",
+     "width": 11224,
+     "height": 10320,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720950/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Part of the golf course at The Breakers luxury resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62672u.tif",
+     "width": 14772,
+     "height": 11078,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720937/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Part of the golf course at The Breakers luxury resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62673u.tif",
+     "width": 14772,
+     "height": 11078,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720938/",
+     "provider": "Library of Congress"
+    },
+    {
+     "title": "Stone benches outside at The Breakers luxury beachfront resort in the stylish, decidedly upscale barrier island community of Palm Beach, Florida",
+     "url": "https://tile.loc.gov/storage-services/master/pnp/highsm/62600/62681u.tif",
+     "width": 14772,
+     "height": 11078,
+     "licence": "No known restrictions (Library of Congress)",
+     "author": "highsmith, carol m.",
+     "collection": "Carol M. Highsmith Archive, Library of Congress",
+     "date": "2020-01-01",
+     "source_page": "http://www.loc.gov/item/2020720946/",
+     "provider": "Library of Congress"
+    }
+   ],
+   "count": 12
   },
   {
    "place": "Hotel Clermont",
