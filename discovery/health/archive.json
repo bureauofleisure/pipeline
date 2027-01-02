@@ -1,6 +1,6 @@
 {
  "job": "archive",
- "at": "2027-01-01T20:25:12Z",
+ "at": "2027-01-02T06:59:57Z",
  "ok": true,
  "stats": {
   "targets": 72,
@@ -8,8 +8,8 @@
   "candidates": 103,
   "searches_this_run": 6,
   "blocked_this_run": false,
-  "next_target": 18,
-  "last_search_at": "2027-01-01T20:25:12Z"
+  "next_target": 24,
+  "last_search_at": "2027-01-02T06:59:57Z"
  },
  "problems": []
 }

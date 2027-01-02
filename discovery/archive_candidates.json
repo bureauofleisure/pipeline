@@ -1,5 +1,5 @@
 {
- "searched": "2027-01-01T20:25:12Z",
+ "searched": "2027-01-02T06:59:57Z",
  "provider": "Library of Congress",
  "collections": [
   "Gottscho-Schleisner Collection, Library of Congress",
@@ -8,20 +8,20 @@
  ],
  "stats": {
   "searches": 6,
-  "results": 44,
-  "items_opened": 11,
-  "offtopic": 0,
+  "results": 6,
+  "items_opened": 2,
+  "offtopic": 1,
   "rights": 0,
-  "size": 5,
+  "size": 1,
   "type": 0,
   "errors": [],
   "rights_seen": {},
   "sample_files": null,
-  "other_collections": 28,
-  "tif_header_ok": 16,
+  "tif_header_ok": 3,
+  "other_collections": 2,
   "targets_tried": 6
  },
- "next_target": 18,
+ "next_target": 24,
  "targets": [
   {
    "place": "Rainbow Room",
@@ -332,7 +332,7 @@
      "width": 7931,
      "height": 5751,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "gottscho-schleisner, inc dixon, lawrence murray",
+     "author": "dixon, lawrence murray gottscho-schleisner, inc",
      "collection": "Gottscho-Schleisner Collection, Library of Congress",
      "date": "1941-01-01",
      "source_page": "http://www.loc.gov/item/2018739011/",
@@ -344,7 +344,7 @@
      "width": 7959,
      "height": 5745,
      "licence": "No known restrictions (Library of Congress)",
-     "author": "gottscho-schleisner, inc dixon, lawrence murray",
+     "author": "dixon, lawrence murray gottscho-schleisner, inc",
      "collection": "Gottscho-Schleisner Collection, Library of Congress",
      "date": "1941-01-01",
      "source_page": "http://www.loc.gov/item/2018739009/",
